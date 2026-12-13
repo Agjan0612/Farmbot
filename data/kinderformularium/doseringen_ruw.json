@@ -1,0 +1,1514 @@
+{
+ "amoxicilline": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "50 mg/kg/dag in 3 doses. Max: 1,5 g/dag.",
+     "Range: 40-60 mg/kg/dag"
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "< 1 week en geboortegewicht < 2000 gr",
+    "dosering": [
+     "50 mg/kg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "< 1 week en geboortegewicht ≥ 2000 gr",
+    "dosering": [
+     "75 mg/kg/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 week tot 4 weken en geboortegewicht < 2000 gr",
+    "dosering": [
+     "75 mg/kg/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 week tot 4 weken en geboortegewicht ≥ 2000 gr",
+    "dosering": [
+     "100 mg/kg/dag in 4 doses."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "100 mg/kg/dag in 3 - 4 doses. Max: 12 g/dag."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "90 mg/kg/dag in 3 doses. Max: 3 g/dag."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "90 mg/kg/dag in 3 doses. Max: 6 g/dag."
+    ]
+   },
+   {
+    "indicatie": "Meningitis",
+    "route": "Intraveneus",
+    "doelgroep": "< 1 week en geboortegewicht < 2000 gr",
+    "dosering": [
+     "100 mg/kg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Meningitis",
+    "route": "Intraveneus",
+    "doelgroep": "< 1 week en geboortegewicht ≥ 2000 gr",
+    "dosering": [
+     "150 mg/kg/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Meningitis",
+    "route": "Intraveneus",
+    "doelgroep": "1 week tot 4 weken en geboortegewicht < 2000 gr",
+    "dosering": [
+     "150 mg/kg/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Meningitis",
+    "route": "Intraveneus",
+    "doelgroep": "1 week tot 4 weken en geboortegewicht ≥ 2000 gr",
+    "dosering": [
+     "200 mg/kg/dag in 4 doses."
+    ]
+   },
+   {
+    "indicatie": "Meningitis",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "200 mg/kg/dag in 3 - 4 doses. Max: 12 g/dag."
+    ]
+   },
+   {
+    "indicatie": "Verdenking neonatale bacteriele infectie (in afwezigheid van positieve kweek)",
+    "route": "Oraal",
+    "doelgroep": "Postnatale leeftijd 0-28 dagen Zwangerschapsduur ≥ 34 weken",
+    "dosering": [
+     "Na initiele behandeling met intraveneuze antibiotica: 60 mg/kg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Verdenking neonatale bacteriele infectie (in afwezigheid van positieve kweek)",
+    "route": "Intraveneus",
+    "doelgroep": "Zwangerschapsduur 25 weken tot 28 weken",
+    "dosering": [
+     "Postnatale leeftijd 0-7 dagen: 20 mg/kg/dag in 2 doses Postnatale leeftijd 8-28 dagen: 30 mg/kg/dag in 3 doses"
+    ]
+   },
+   {
+    "indicatie": "Verdenking neonatale bacteriele infectie (in afwezigheid van positieve kweek)",
+    "route": "Intraveneus",
+    "doelgroep": "Zwangerschapsduur 28 weken tot 32 weken",
+    "dosering": [
+     "Postnatale leeftijd 0-7 dagen: 30 mg/kg/dag in 2 doses Postnatale leeftijd 8-28 dagen: 50 mg/kg/dag in 3 doses"
+    ]
+   },
+   {
+    "indicatie": "Verdenking neonatale bacteriele infectie (in afwezigheid van positieve kweek)",
+    "route": "Intraveneus",
+    "doelgroep": "Zwangerschapsduur 32 weken tot 41 weken",
+    "dosering": [
+     "Postnatale leeftijd 0-7 dagen: 50 mg/kg/dag in 2 doses Postnatale leeftijd 8-28 dagen: 75 mg/kg/dag in 3 doses"
+    ]
+   },
+   {
+    "indicatie": "Infecties (zonder klinische verdenking meningitis) veroorzaakt door micro organismen die gevoelig zijn bij een verhoogde blootstelling ('I')",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar en < 40 kg",
+    "dosering": [
+     "80 - 90 mg/kg/dag in 3 doses. Max: 3 g/dag.",
+     "Klik hier voor toelichting."
+    ]
+   },
+   {
+    "indicatie": "Infecties (zonder klinische verdenking meningitis) veroorzaakt door micro organismen die gevoelig zijn bij een verhoogde blootstelling ('I')",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar en ≥ 40 kg",
+    "dosering": [
+     "1,5 - 3 g/dag in 3 doses. Zo nodig op te hogen tot max 6 g /dag.",
+     "Klik hier voor toelichting."
+    ]
+   },
+   {
+    "indicatie": "Infecties (zonder klinische verdenking meningitis) veroorzaakt door micro organismen die gevoelig zijn bij een verhoogde blootstelling ('I')",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "200 mg/kg/dag in 3 - 4 doses. Max: 12 g/dag.",
+     "Klik hier voor toelichting."
+    ]
+   },
+   {
+    "indicatie": "Eradicatie H.Pylori",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "60 - 90 mg/kg/dag in 3 doses. Max: 3 g/dag.",
+     "Als onderdeel van combinatietherapie: Bevestigde gevoeligheid voor clarithromycine PPI - Amoxicilline - Clarithromycine Bij bevestigde peniciline allergie: PPI - Metronidazol - Clarithromycine Bevestigde resistentie of onbekende gevoeligheid voor clarithromycine PPI - Amoxicilline - metronidazol - (Bismut) Bij bevestigde peniciline allergie: PPI - Metronidazol - Tetracycline - (Bismut)...lees verder"
+    ]
+   },
+   {
+    "indicatie": "Endocarditis profylaxe (ingrepen in mondholte, bovenste luchtwegen, tractus urogenitalis en tractus digestivus)",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "30-60 minuten voor de ingreep: 50 mg/kg/dosis, éénmalig. Maximale dosering per gift: 2 g/dosis.",
+     "Bij overgevoeligheid voor penicilline of behandeling met penicilline in de 7 dagen voorafgaand aan de ingreep: - bij ingrepen in de mondholte en bovenste luchtwegen: Clindamycine (voor dosis zie monografie clindamycine) - bij ingrepen in de tractus urogenitalis en tractus digestivus: Vancomycine (voor dosis zie monografie vancomycine)"
+    ]
+   },
+   {
+    "indicatie": "Endocarditis profylaxe (ingrepen in mondholte, bovenste luchtwegen, tractus urogenitalis en tractus digestivus)",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "30-60 minuten voor de ingreep: 50 mg/kg/dosis, éénmalig. Maximale dosering per gift: 2 g/dosis.",
+     "Bij overgevoeligheid voor penicilline of behandeling met penicilline in de 7 dagen voorafgaand aan de ingreep: - bij ingrepen in de mondholte en bovenste luchtwegen: Clindamycine (voor dosis zie monografie clindamycine) - bij ingrepen in de tractus urogenitalis en tractus digestivus: Vancomycine (voor dosis zie monografie vancomycine)"
+    ]
+   },
+   {
+    "indicatie": "Vroege gelokaliseerde en gedissemineerde Lymeziekte, m.u.v. meningitis en lymecarditis",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "50 mg/kg/dag in 3 doses. Max: 1,5 g/dag."
+    ]
+   },
+   {
+    "indicatie": "Postexpositieprofylaxe antrax",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "80 mg/kg/dag in 3 doses. Max: 1,5 g/dag."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/7/amoxicilline"
+ },
+ "amoxicilline-clavulaanzuur": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Amoxicilline /clavulaanzuur 8:1 50/6,25 mg/kg/dag in 3 doses. Max: 1500/187,5mg/dag. Range: 40/5 - 60/7,5 mg/kg/dag amoxicilline/clavulaanzuur Amoxicilline/clavulaanzuur 4:1 50/12,5 mg/kg/dag in 3 doses. Max: 1500/375mg/dag. Range: 40/10-60/15 mg/kg/dag amoxicilline/clavulaanzuur"
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "< 1 week en geboortegewicht < 2000 gr",
+    "dosering": [
+     "Amoxicilline/clavulaanzuur 10:1 : 50 / 5 mg/kg/dag in 2 doses"
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "< 1 week en geboortegewicht ≥ 2000 gr",
+    "dosering": [
+     "Amoxicilline/clavulaanzuur 10:1 : 75 / 7,5 mg/kg/dag in 3 doses"
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 week tot 4 weken en geboortegewicht < 2000 gr",
+    "dosering": [
+     "Amoxicilline/clavulaanzuur 10:1 : 75 / 7,5 mg/kg/dag in 3 doses"
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 week tot 4 weken en geboortegewicht ≥ 2000 gr",
+    "dosering": [
+     "Amoxicilline/clavulaanzuur 10:1 100/10 mg/kg/dag in 3 doses"
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Amoxicilline/clavulaanzuur 10:1 100/10 mg/kg/dag in 3 doses, max 12.000 mg / 600 mg per dag",
+     "Indien de maximale dosering clavulaanzuur hogere doseringen voor amoxicilline in de weg staat: overweeg amoxicilline+ clavulaanzuur af te wisselen met amoxicilline alleen (om en om)."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Amoxicilline/clavulaanzuur 8:1 : 80/10 – 90/11,25 mg/kg/dag in 3 doses. Max: 6000 mg/375 mg per dag. Amoxicilline/clavulaanzuur 4:1 80/20– 90/22,5mg/kg/dag in 3 doses. Max: 6000 mg/ 375 mg per dag.",
+     "Indien de maximale dosering clavulaanzuur hogere doseringen voor amoxicilline in de weg staat: overweeg amoxicilline+ clavulaanzuur af te wisselen met amoxicilline alleen (om en om)."
+    ]
+   },
+   {
+    "indicatie": "Infecties (zonder klinische verdenking meningitis) veroorzaakt door micro organismen die gevoelig zijn bij een verhoogde blootstelling ('I')",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Amoxicilline/clavulaanzuur 8:1 60/7,5– 90/11,25 mg/kg/dag in 3 doses. Max: 6000 mg/375 mg per dag. Amoxicilline/clavulaanzuur 4:1 60/15– 90/22,5mg/kg/dag in 3 doses. Max: 6000 mg/ 375 mg per dag.",
+     "Indien de maximale dosering clavulaanzuur hogere doseringen voor amoxicilline in de weg staat: overweeg amoxicilline+ clavulaanzuur af te wisselen met amoxicilline alleen (om en om). Klik hier voor toelichting over hogere dosering bij microorganismen die gevoelig zijn bij verhoogde blootstelling."
+    ]
+   },
+   {
+    "indicatie": "Infecties (zonder klinische verdenking meningitis) veroorzaakt door micro organismen die gevoelig zijn bij een verhoogde blootstelling ('I')",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Amoxicilline/clavulaanzuur 10:1 100/10 mg/kg/dag in 3 doses max 12.000 mg/ 600 mg/dag.",
+     "Indien de maximale dosering clavulaanzuur hogere doseringen voor amoxicilline in de weg staat: overweeg amoxicilline+ clavulaanzuur af te wisselen met amoxicilline alleen (om en om). Klik hier voor toelichting over hogere dosering bij microorganismen die gevoelig zijn bij verhoogde blootstelling."
+    ]
+   },
+   {
+    "indicatie": "Verdenking neonatale bacteriele infectie (in afwezigheid van positieve kweek)",
+    "route": "Oraal",
+    "doelgroep": "Postnatale leeftijd 0-28 dagen Zwangerschapsduur ≥ 34 weken",
+    "dosering": [
+     "Na initiele behandeling met IV antibiotica: Amoxicilline/clavulaanzuur 4:1: 60/15 mg/kg/dag in 2 doses Amoxicilline/clavulaanzuur 8:1 : 60/7.5 mg/kg/dag in 2 doses"
+    ]
+   },
+   {
+    "indicatie": "Verdenking neonatale bacteriele infectie (in afwezigheid van positieve kweek)",
+    "route": "Intraveneus",
+    "doelgroep": "Zwangerschapsduur 34 weken tot 41 weken",
+    "dosering": [
+     "Postnatale leeftijd 0-7 dagen : amoxicilline/clavulaanzuur 10:1 50/5 mg/kg/dag in 2 doses Postnatale leeftijd 8-28 dagen: amoxicilline/clavulaanzuur 10:1 75/7,5 mg/kg/dag in 3 doses"
+    ]
+   },
+   {
+    "indicatie": "Chirurgische profylaxe bij ingrepen < 1 uur",
+    "route": "Intraveneus",
+    "doelgroep": "≥ 40 kg",
+    "dosering": [
+     "Amoxicilline/clavulaanzuur 10:1 1000/100-2000/200 mg/dosis"
+    ]
+   },
+   {
+    "indicatie": "Chirurgische profylaxe bij ingrepen > 1 uur",
+    "route": "Intraveneus",
+    "doelgroep": "≥ 40 kg",
+    "dosering": [
+     "Amoxicilline/clavulaanzuur 10:1 1000/100-2000/200 mg/dosis. Max 3 maal herhalen in 24 uur."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/307/amoxicilline-clavulaanzuur"
+ },
+ "flucloxacilline": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "25 - 50 mg/kg/dag in 3 doses.",
+     "Bij 3 maal daags doseren een doseerinterval van 8 uur aanhouden."
+    ]
+   },
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 12 jaar",
+    "dosering": [
+     "25 - 50 mg/kg/dag in 3 doses. Max: 1.500 mg/dag.",
+     "Bij 3 maal daags doseren een doseerinterval van 8 uur aanhouden."
+    ]
+   },
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "1.500 mg/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "< 1 week en geboortegewicht < 2000 gr",
+    "dosering": [
+     "50 mg/kg/dag in 2 doses.",
+     "Bij infecties veroorzaakt door S.aureus moet de dosering opgehoogd worden tot 150 mg/kg/dag in 3 doses"
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "< 1 week en geboortegewicht ≥ 2000 gr",
+    "dosering": [
+     "75 mg/kg/dag in 3 doses.",
+     "Bij infecties veroorzaakt door S.aureus moet de dosering opgehoogd worden tot 150 mg/kg/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 week tot 4 weken en geboortegewicht < 2000 gr",
+    "dosering": [
+     "75 mg/kg/dag in 3 doses.",
+     "Bij infecties veroorzaakt door S.aureus moet de dosering opgehoogd worden tot 150 mg/kg/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 week tot 4 weken en geboortegewicht ≥ 2000 gr",
+    "dosering": [
+     "100 mg/kg/dag in 4 doses.",
+     "Bij infecties veroorzaakt door S.aureus moet de dosering opgehoogd worden tot 150 mg/kg/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 12 jaar",
+    "dosering": [
+     "100 mg/kg/dag in 4 doses. In het geval van therapie falen of een verhoogde renale klaring, ophogen tot max: 200mg/kg/dag in 6 doses, maar niet hoger dan 12 g/dag. Maximale dosering per gift: 2 g/dosis.",
+     "In het geval van hypoalbuminemie kan de vrije fractie van flucloxacilline verhoogd zijn, met een verhoogde effectiviteit tot gevolg. Dosisverlaging kan nodig zijn."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "6 g/dag in 4 doses. Maximale dosering per gift: 2 g/dosis. In het geval van therapie falen of een verhoogde renale klaring, ophogen tot max 12 g/dag in 6 doses.",
+     "In het geval van hypoalbuminemie kan de vrije fractie van flucloxacilline verhoogd zijn, met een verhoogde effectiviteit tot gevolg. Dosisverlaging kan nodig zijn."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "100 mg/kg/dag in 3 doses.",
+     "Bij 3 maal daags doseren een doseerinterval van 8 uur aanhouden."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar en < 30 kg",
+    "dosering": [
+     "100 mg/kg/dag in 3 doses.",
+     "Bij 3 maal daags doseren een doseerinterval van 8 uur aanhouden."
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar en ≥ 30 kg",
+    "dosering": [
+     "3.000 mg/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Infecties bij Cystic Fibrosis",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "50 - 100 mg/kg/dag in 3 - 4 doses. Max: 6 g/dag."
+    ]
+   },
+   {
+    "indicatie": "Infecties bij Cystic Fibrosis",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "150 - 200 mg/kg/dag in 4 - 6 doses. Max: 12 g/dag."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/319/flucloxacilline"
+ },
+ "feneticilline": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Niet ernstige infecties",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "62,5 mg/dosis 3 dd."
+    ]
+   },
+   {
+    "indicatie": "Niet ernstige infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 2 jaar",
+    "dosering": [
+     "62,5 mg/dosis 3 dd."
+    ]
+   },
+   {
+    "indicatie": "Niet ernstige infecties",
+    "route": "Oraal",
+    "doelgroep": "2 jaar tot 10 jaar",
+    "dosering": [
+     "125 mg/dosis 3 dd."
+    ]
+   },
+   {
+    "indicatie": "Niet ernstige infecties",
+    "route": "Oraal",
+    "doelgroep": "≥ 10 jaar",
+    "dosering": [
+     "250 mg/dosis 3 dd."
+    ]
+   },
+   {
+    "indicatie": "Matig ernstige infecties",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "125 mg/dosis 3-6 dd."
+    ]
+   },
+   {
+    "indicatie": "Matig ernstige infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 2 jaar",
+    "dosering": [
+     "125 mg/dosis 3-6 dd."
+    ]
+   },
+   {
+    "indicatie": "Matig ernstige infecties",
+    "route": "Oraal",
+    "doelgroep": "2 jaar tot 10 jaar",
+    "dosering": [
+     "250 mg/dosis 3-6 dd."
+    ]
+   },
+   {
+    "indicatie": "Matig ernstige infecties",
+    "route": "Oraal",
+    "doelgroep": "≥ 10 jaar",
+    "dosering": [
+     "500 mg/dosis 3-6 dd."
+    ]
+   },
+   {
+    "indicatie": "Primaire preventie groep A streptokokken bij patienten met acuut reuma",
+    "route": "Oraal",
+    "doelgroep": "< 28 kg",
+    "dosering": [
+     "375 mg/dag in 3 doses.",
+     "Behandelduur: 10 dagen"
+    ]
+   },
+   {
+    "indicatie": "Primaire preventie groep A streptokokken bij patienten met acuut reuma",
+    "route": "Oraal",
+    "doelgroep": "≥ 28 kg",
+    "dosering": [
+     "750 mg/dag in 3 doses.",
+     "Behandelduur: 10 dagen"
+    ]
+   },
+   {
+    "indicatie": "Secundaire profylaxe groep A streptokokken bij patienten met acuut reuma",
+    "route": "Oraal",
+    "doelgroep": "< 28 kg",
+    "dosering": [
+     "250 mg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Secundaire profylaxe groep A streptokokken bij patienten met acuut reuma",
+    "route": "Oraal",
+    "doelgroep": "≥ 28 kg",
+    "dosering": [
+     "500 mg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Profylaxe infectie bij sikkelcelziekte/asplenie",
+    "route": "Oraal",
+    "doelgroep": "4 maanden tot 12 maanden",
+    "dosering": [
+     "15 mg/kg/dag in 2 doses.",
+     "Alternatief: 150 mg/dag in 2 doses"
+    ]
+   },
+   {
+    "indicatie": "Profylaxe infectie bij sikkelcelziekte/asplenie",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 5 jaar",
+    "dosering": [
+     "250 mg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Profylaxe infectie bij sikkelcelziekte/asplenie",
+    "route": "Oraal",
+    "doelgroep": "5 jaar tot 12 jaar",
+    "dosering": [
+     "Alleen profylaxe bij relevante comorbiditeit of wanneer on-demand antibiotische behandeling niet mogelijk is: 500 mg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Profylaxe infectie bij sikkelcelziekte/asplenie",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "Alleen profylaxe bij relevante comorbiditeit of wanneer on-demand antibiotische behandeling niet haalbaar is. 500 mg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Profylaxe Streptococcus viridans infectie bij behandeling van AML met hoge doses cytarabine",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "50 mg/kg/dag in 3 doses. Max: 1.500 mg/dag."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/318/feneticilline"
+ },
+ "azitromycine": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "10 mg/kg/dag in 1 dosis. Max: 500 mg/dag.",
+     "Behandelduur: 3 dagen",
+     "Alternatief behandelschema: 10 mg/kg/dag, max 500 mg/dag op dag 1 gevolgd door 5 mg/kg/dag, max 250 mg/dag op dag 2-5."
+    ]
+   },
+   {
+    "indicatie": "Onderhoudstherapie infectie met P. Aeruginosa bij cystic fibrosis",
+    "route": "Oraal",
+    "doelgroep": "< 25 kg",
+    "dosering": [
+     "10 mg/kg/dosis 3 maal per week: Ma-Wo-Vrij."
+    ]
+   },
+   {
+    "indicatie": "Onderhoudstherapie infectie met P. Aeruginosa bij cystic fibrosis",
+    "route": "Oraal",
+    "doelgroep": "25 tot 40 kg",
+    "dosering": [
+     "250 mg/dosis 3 maal per week: Ma-Wo-Vrij."
+    ]
+   },
+   {
+    "indicatie": "Onderhoudstherapie infectie met P. Aeruginosa bij cystic fibrosis",
+    "route": "Oraal",
+    "doelgroep": "≥ 40 kg",
+    "dosering": [
+     "500 mg/dosis 3 maal per week: Ma-Wo-Vrij."
+    ]
+   },
+   {
+    "indicatie": "Vroege gelokaliseerde lymeziekte (erythema migrans of lymfocytoom)",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "10 mg/kg/dag in 1 dosis. Max: 500 mg/dag.",
+     "Behandelduur: 5 dagen"
+    ]
+   },
+   {
+    "indicatie": "Profylaxe na een tekenbeet",
+    "route": "Oraal",
+    "doelgroep": "< 8 jaar",
+    "dosering": [
+     "10 mg/kg/dosis, éénmalig. Maximale dosering per gift: 500 mg/dosis.",
+     "> 8 jaar: doxycycline Profylaxe kan overwogen worden indien de teek langer dan 24 uur op de huid heeft gezeten en profylaxe gestart wordt binnen 72 uur na verwijderen van de teek."
+    ]
+   },
+   {
+    "indicatie": "Streptokokken faryngitis",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "10 - 20 mg/kg/dag in 1 dosis. Max: 500 mg/dag.",
+     "Behandelduur: 3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Chlamydia trachomatis",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "20 mg/kg/dag in 1 dosis",
+     "Behandelduur: 3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Chlamydia trachomatis",
+    "route": "Oraal",
+    "doelgroep": "≥ 1 maand en < 45 kg",
+    "dosering": [
+     "10 mg/kg/dag in 1 dosis",
+     "Behandelduur: 5 dagen"
+    ]
+   },
+   {
+    "indicatie": "Chlamydia trachomatis",
+    "route": "Oraal",
+    "doelgroep": "≥ 1 maand en ≥ 45 kg",
+    "dosering": [
+     "1.000 mg/dosis, éénmalig."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/309/azitromycine"
+ },
+ "claritromycine": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat en ≥ 2000 gr",
+    "dosering": [
+     "15 mg/kg/dag in 2 doses. Max: 500 mg/dag. Bij ernstige infecties tot max 1000 mg/dag."
+    ]
+   },
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "15 mg/kg/dag in 2 doses. Max: 500 mg/dag. Bij ernstige infecties tot max 1000 mg/dag."
+    ]
+   },
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "500 - 1.000 mg/dag in 1 dosis. Max: 1.000 mg/dag."
+    ]
+   },
+   {
+    "indicatie": "Infecties bij cystische fibrose",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "15 mg/kg/dag in 2 doses. Max: 1 g/dag."
+    ]
+   },
+   {
+    "indicatie": "Eradicatie H.Pylori",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "20 - 30 mg/kg/dag in 2 doses. Max: 1 g/dag.",
+     "Behandelduur: 14 dagen",
+     "Als onderdeel van combinatie therapie: Bij goede clarithromycine gevoelligheid: triple therapie met PPI-amoxicilline-clarithromycine"
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/311/claritromycine"
+ },
+ "cotrimoxazol-sulfamethoxazol-trimethoprim": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 6/30 mg/kg/dag in 2 doses, max: 320/1.600/mg/dag",
+     "Als langduriger behandeling geindiceerd is na 14 dagen de dosering halveren."
+    ]
+   },
+   {
+    "indicatie": "Bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 6/30 mg/kg/dag in 2 doses, max 320/1.600 mg/dag"
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 9/45 mg/kg/dag in 2 doses, max: 480/2.400 mg/dag"
+    ]
+   },
+   {
+    "indicatie": "Ernstige bacteriele infecties",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 9/45 mg/kg/dag in 2 doses, max: 480/2.400 mg/dag"
+    ]
+   },
+   {
+    "indicatie": "Infecties (zonder klinische verdenking meningitis) veroorzaakt door micro organismen die gevoelig zijn bij een verhoogde blootstelling ('I')",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 9/45 mg/kg/dag in 3 doses, max 480/2.400 mg/dag",
+     "Klik hier voor toelichting."
+    ]
+   },
+   {
+    "indicatie": "Infecties (zonder klinische verdenking meningitis) veroorzaakt door micro organismen die gevoelig zijn bij een verhoogde blootstelling ('I')",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 9/45 mg/kg/dag in 3 doses, max 480/2.400 mg/dag",
+     "Klik hier voor toelichting."
+    ]
+   },
+   {
+    "indicatie": "Infecties bij cystic fibrosis: Normale dosering",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 6/30 mg/kg/dag in 2 doses, max: 320/1.600 mg/dag"
+    ]
+   },
+   {
+    "indicatie": "Infecties bij cystic fibrosis: Normale dosering",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 6/30 mg/kg/dag in 2 doses, max: 320/1.600 mg/dag"
+    ]
+   },
+   {
+    "indicatie": "Infecties bij cystic fibrosis: Hoge tot zeer hoge dosering",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 12/60 - 18/90 mg/kg/dag in 3 doses, max: 960/4.800 mg/dag"
+    ]
+   },
+   {
+    "indicatie": "Infecties bij cystic fibrosis: Hoge tot zeer hoge dosering",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 12/60 - 18/90 mg/kg/dag in 3 doses, max: 960/4.800 mg/dag"
+    ]
+   },
+   {
+    "indicatie": "Behandeling Pneumocystis Jiroveci Pneumonie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 20/100 mg/kg/dag in 3-4 doses, max 960/4.800 mg/dag",
+     "Behandelduur: zie behandelprotocol per indicatie. De behandelduur kan variëren van 14-21 dagen",
+     "Bij HIV geïnfecteerde kinderen gedurende 21 dagen, bij andere oorzaken van immuunsuppressie gedurende 14 – 17 dagen"
+    ]
+   },
+   {
+    "indicatie": "Behandeling Pneumocystis Jiroveci Pneumonie",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 20/100 mg/kg/dag in 3-4 doses, max: 960/4.800 mg/dag",
+     "Behandelduur: zie behandelprotocol per indicatie. De behandelduur kan variëren van 14-21 dagen",
+     "In ernstige gevallen aanvankelijk intraveneus als infusie en na 7 – 10 dagen overgaan op orale toediening."
+    ]
+   },
+   {
+    "indicatie": "Profylaxe Pneumocystis Jiroveci Pneumonie (PCP)",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 3/15-5/25 mg/kg/dag in 1 dosis, max: 160/800 mg/dag",
+     "Advies inname/toediening: 3 keer per week op achtereenvolgende dagen"
+    ]
+   },
+   {
+    "indicatie": "Profylaxe van recidiverende urineweginfecties/luchtweginfecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "trimethoprim/sulfamethoxazol: 3/15 - 5/25 mg/kg/dag in 1 dosis, max: 160/800 mg/dag"
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/314/cotrimoxazol-sulfamethoxazol-trimethoprim"
+ },
+ "nitrofurantoine": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Behandeling ongecompliceerde urineweginfectie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Macrokristallijne formulering: 5 - 6 mg/kg/dag in 4 doses. Max: 200 mg/dag."
+    ]
+   },
+   {
+    "indicatie": "Behandeling ongecompliceerde urineweginfectie",
+    "route": "Oraal",
+    "doelgroep": "≥ 12 jaar",
+    "dosering": [
+     "200 mg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Profylaxe van recidiverende urineweginfecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Macrokristallijne formulering: 2 mg/kg/dag in 1 dosis. Max: 100 mg/dag.",
+     "Behandelduur: 6 maanden Uitsluitend langer dan 6 maanden behandelen na een zorgvuldige afweging van de baten en risico's ( antibioticaresistentie en ernstige bijwerkingen (m.n. lever- en longtoxiciteit))",
+     "Advies inname/toediening: 's Avonds innemen."
+    ]
+   },
+   {
+    "indicatie": "Kortdurende profylaxe bij ingrepen aan de urinewegen (katheterisatie of diagnostiek)",
+    "route": "Oraal",
+    "doelgroep": "≥ 12 jaar",
+    "dosering": [
+     "Macrokristallijne formulering: 200 mg/dag in 4 doses."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/328/nitrofurantoine"
+ },
+ "trimethoprim": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Ongecompliceerde urineweginfecties",
+    "route": "Oraal",
+    "doelgroep": "3 maanden tot 5 jaar",
+    "dosering": [
+     "6 - 9 mg/kg/dag in 2 doses.",
+     "Behandelduur: zie behandelprotocol. De behandelduur kan variëren van 3-5 dagen."
+    ]
+   },
+   {
+    "indicatie": "Ongecompliceerde urineweginfecties",
+    "route": "Oraal",
+    "doelgroep": "5 jaar tot 12 jaar",
+    "dosering": [
+     "6 - 9 mg/kg/dag in 1 - 2 doses.",
+     "Behandelduur: zie behandelprotocol. De behandelduur kan variëren van 3-5 dagen.",
+     "Advies inname/toediening: Bij eenmaaldaagse dosering: innemen in de avond."
+    ]
+   },
+   {
+    "indicatie": "Ongecompliceerde urineweginfecties",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "300 mg/dag in 1 dosis",
+     "Behandelduur: zie behandelprotocol. De behandelduur kan variëren van 3-5 dagen.",
+     "Advies inname/toediening: 's Avonds innemen"
+    ]
+   },
+   {
+    "indicatie": "Bovenste luchtweg infectie",
+    "route": "Oraal",
+    "doelgroep": "3 maanden tot 5 jaar",
+    "dosering": [
+     "6 - 9 mg/kg/dag in 2 doses.",
+     "Behandelduur: zie behandelprotocol. De behandelduur kan variëren van 7-10 dagen."
+    ]
+   },
+   {
+    "indicatie": "Bovenste luchtweg infectie",
+    "route": "Oraal",
+    "doelgroep": "5 jaar tot 12 jaar",
+    "dosering": [
+     "6 - 9 mg/kg/dag in 1 - 2 doses.",
+     "Behandelduur: zie behandelprotocol. De behandelduur kan variëren van 7-10 dagen."
+    ]
+   },
+   {
+    "indicatie": "Bovenste luchtweg infectie",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "400 mg/dag in 2 doses.",
+     "Behandelduur: zie behandelprotocol. De behandelduur kan variëren van 7-10 dagen."
+    ]
+   },
+   {
+    "indicatie": "Onderhoudsbehandeling chronische en profylaxe recidiverende urineweginfecties, profylaxe vesico-ureterale reflux (VUR), neurogene blaas, blaasledigingsstoornissen en urinewegobstructie",
+    "route": "Oraal",
+    "doelgroep": "< 5 jaar",
+    "dosering": [
+     "2 mg/kg/dag in 1 dosis. Max: 50 mg/dag.",
+     "Advies inname/toediening: 's Avonds innemen"
+    ]
+   },
+   {
+    "indicatie": "Onderhoudsbehandeling chronische en profylaxe recidiverende urineweginfecties, profylaxe vesico-ureterale reflux (VUR), neurogene blaas, blaasledigingsstoornissen en urinewegobstructie",
+    "route": "Oraal",
+    "doelgroep": "5 jaar tot 12 jaar",
+    "dosering": [
+     "50 mg/dag in 1 dosis",
+     "Advies inname/toediening: 's Avonds innemen"
+    ]
+   },
+   {
+    "indicatie": "Onderhoudsbehandeling chronische en profylaxe recidiverende urineweginfecties, profylaxe vesico-ureterale reflux (VUR), neurogene blaas, blaasledigingsstoornissen en urinewegobstructie",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "100 mg/dag in 1 dosis",
+     "Advies inname/toediening: 's Avonds innemen"
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/336/trimethoprim"
+ },
+ "ondansetron": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Acute gastro-enteritis met braken met dehydratie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "0,1 mg/kg/dosis, zo nodig max 3 dd met een interval van 4 uur. Maximale dosering per gift: 8 mg/dosis."
+    ]
+   },
+   {
+    "indicatie": "Acute gastro-enteritis met braken met dehydratie",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "0,1 mg/kg/dosis, zo nodig max 3 dd met een interval van 4 uur. Maximale dosering per gift: 8 mg/dosis."
+    ]
+   },
+   {
+    "indicatie": "Misselijkheid en braken, postoperatief",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "0,1 mg/kg/dosis, zo nodig max 3 dd met een interval van 4 uur. Maximale dosering per gift: 4 mg/dosis.",
+     "Alleen oraal toedienen wanneer intraveneus niet mogelijk of wenselijk is"
+    ]
+   },
+   {
+    "indicatie": "Misselijkheid en braken, postoperatief",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "0,1 mg/kg/dosis, zo nodig max 3 dd met een interval van 4 uur. Maximale dosering per gift: 4 mg/dosis."
+    ]
+   },
+   {
+    "indicatie": "Misselijkheid en braken bij LAAG EMETOGENE chemotherapie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "10 mg/m²/dosis, éénmalig. Maximale dosering per gift: 8 mg/dosis.",
+     "Zo nodig kan een tweede dosis van 5 mg/m2 gegeven worden 10 mg/m2 komt overeen met 0,3 mg/kg In combinatie met andere anti-emetica, zie www.skion.nl"
+    ]
+   },
+   {
+    "indicatie": "Misselijkheid en braken bij LAAG EMETOGENE chemotherapie",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "10 mg/m²/dosis, éénmalig. Maximale dosering per gift: 8 mg/dosis.",
+     "Zo nodig kan een tweede dosis van 5 mg/m2 gegeven worden 10 mg/m2 komt overeen met 0,3 mg/kg In combinatie met andere anti-emetica, zie www.skion.nl"
+    ]
+   },
+   {
+    "indicatie": "MIsselijkheid en braken in MATIG TOT HOOG EMETOGENE chemotherapie",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "15 mg/m²/dag in 3 doses. Maximale dosering per gift: 16 mg/dosis.",
+     "15 mg/m2/dag komt overeen met 0,45 mg/kg/dag 15 minuten voorafgaand aan kuur geven. In combinatie met andere anti-emetica, zie www.skion.nl"
+    ]
+   },
+   {
+    "indicatie": "MIsselijkheid en braken in MATIG TOT HOOG EMETOGENE chemotherapie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "15 mg/m²/dag in 3 doses. Maximale dosering per gift: 8 mg/dosis.",
+     "15 mg/m2/dag komt overeen met 0,45 mg/kg/dag 15 minuten voorafgaand aan kuur geven. In combinatie met andere anti-emetica, zie www.skion.nl"
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/30/ondansetron"
+ },
+ "prednisolon": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Allergische reacties",
+    "route": "Intraveneus / intramusculair",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 1 mg/kg/dosis, éénmalig. Maximale dosering per gift: 25 mg/dosis.",
+     "Prednisolon Na-succinaat: 1,34 mg/kg/dosis, éénmalig. Maximale dosering per gift: 33,5 mg/dosis."
+    ]
+   },
+   {
+    "indicatie": "Ernstig constitutioneel eczeem",
+    "route": "Oraal",
+    "doelgroep": "6 maanden tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 0,5 - 1 mg/kg/dag in 1 dosis Max 40 mg prednisolon per dag indien gebruikt ter overbrugging tot een immunomodulerend middel, zoals azathioprine, mycofenolaatmofetil of ciclosporine, effect laat zien. Max 60 mg prednisolon per dag indien gebruikt als stootkuur.",
+     "Als een langere behandeling na zorgvuldige afweging toch nodig is, kan een dosis om de dag overwogen worden. Afbouwen bij gebruik langer dan 14 dagen, zie indicatie: Afbouwschema. Behandeling door of na overleg met een kinderarts of dermatoloog die ervaring heeft met gebruik van prednisolon voor deze indicatie."
+    ]
+   },
+   {
+    "indicatie": "Juveniele Idiopathische Arthritis (J.I.A.); JIA geassocieerde chronische uveitis.",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 0,25 - 1 mg/kg/dag in 1 dosis",
+     "Advies inname/toediening: Innemen in de ochtend (om de groeiremmende werking te beperken)."
+    ]
+   },
+   {
+    "indicatie": "Corticosteroid therapie bij immunologische/hematologische ziekte: Hoge dosis",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 2 mg/kg/dag in 3 doses.",
+     "Afbouwen bij gebruik langer dan 14 dagen, zie indicatie: Afbouwschema"
+    ]
+   },
+   {
+    "indicatie": "Corticosteroid therapie bij immunologische/hematologische ziekte: Hoge dosis",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 2 mg/kg/dag in 3 doses.",
+     "Prednisolon Na-succinaat: 2,68 mg/kg/dag in 3 doses. Afbouwen bij gebruik langer dan 14 dagen, zie indicatie: Afbouwschema."
+    ]
+   },
+   {
+    "indicatie": "Corticosteroid therapie bij immunologische/hematologische ziekte: Lage dosis",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 0,25 - 1 mg/kg/dag in 3 doses.",
+     "Afbouwen bij gebruik langer dan 14 dagen, zie indicatie: Afbouwschema"
+    ]
+   },
+   {
+    "indicatie": "Corticosteroid therapie bij immunologische/hematologische ziekte: Lage dosis",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 0,25 - 1 mg/kg/dag in 3 doses.",
+     "Prednisolon Na-succinaat: 0,33 – 1,34 mg/kg/dag in 3 doses. Afbouwen bij gebruik langer dan 14 dagen, zie indicatie: Afbouwschema"
+    ]
+   },
+   {
+    "indicatie": "Inflammatoire darmziekten (IBD)",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 1 mg/kg/dag in 1 dosis. Max: 40 mg/dag.",
+     "Advies inname/toediening: Innemen in de ochtend.",
+     "Afbouwen bij gebruik langer dan 14 dagen, zie indicatie: Afbouwschema"
+    ]
+   },
+   {
+    "indicatie": "Status astmaticus",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 1 - 2 mg/kg/dag in 2 doses.",
+     "Behandelduur: 3-5 dagen",
+     "Advies inname/toediening: Bij voorkeur drank Indien 1e gift wordt uitgebraakt, opnieuw toedienen",
+     "Max < 2 jaar: 20 mg/dag prednisolon Max 2-5 jaar: 30 mg/dag prednisolon Max > 5 jaar: 40 mg/dag prednisolon Afbouwen niet nodig"
+    ]
+   },
+   {
+    "indicatie": "Status astmaticus",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 1 - 2 mg/kg/dag in 2 doses. Max: 40 mg/dag.",
+     "Prednisolon Na-succinaat: 1,34 – 2,68 mg/kg/dag in 2 doses. Max: 53,5 mg/dag. Afbouwen niet nodig Behandelduur: 3-5 dagen"
+    ]
+   },
+   {
+    "indicatie": "Allergische Bronchopulmonale aspergillose (ABPA) bij CF",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 0,5 - 2 mg/kg/dag in 1 dosis. Max: 60 mg/dag.",
+     "Advies inname/toediening: Innemen in de ochtend.",
+     "Afbouwen bij gebruik langer dan 14 dagen, zie indicatie: Afbouwschema"
+    ]
+   },
+   {
+    "indicatie": "Idiopathische perifere aangezichtsverlamming, HB graad IV of hoger",
+    "route": "Oraal",
+    "doelgroep": "< 15 jaar",
+    "dosering": [
+     "Prednisolon: 1 mg/kg/dag in 1 dosis",
+     "Behandelduur: 7 dagen",
+     "Start behandeling binnen 72 uur na ontstaan."
+    ]
+   },
+   {
+    "indicatie": "Juveniele dermatomyositis",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 1 - 2 mg/kg/dag in 1 - 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Idiopathisch nefrotisch syndroom: 1e ziekte periode",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Startdosering: Prednisolon 60 mg/m²/dag in 1 - 3 doses. Max: 60 mg/dag. Gedurende 4 of 6 weken.",
+     "Onderhoudsdosering: Prednisolon 40 mg/m²/dosis 1 x per 2 dagen. Max: 50 mg/dag. Gedurende 4 of 6 weken.",
+     "Totale behandelduur 2 x 4 weken of 2 x 6 weken"
+    ]
+   },
+   {
+    "indicatie": "Idiopathisch nefrotisch syndroom: Recidief",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Startdosering: Prednisolon 60 mg/m²/dag in 1 dosis. Max: 60 mg/dag. totdat de urine 3 dagen lang eiwitvrij is.",
+     "Onderhoudsdosering: Prednisolon 40 mg/m²/dosis 1 x per 2 dagen. Gedurende minimaal 4 weken."
+    ]
+   },
+   {
+    "indicatie": "Stressdosering: Matige stress: lichte temperatuurverhoging tussen 38.0-39.0 graden C, milde griep infectie, vaccinatie, verdoving (tandarts).",
+    "route": "Oraal",
+    "doelgroep": "0 jaar tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 7,5 mg/m²/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Stressdosering: Matige stress: lichte temperatuurverhoging tussen 38.0-39.0 graden C, milde griep infectie, vaccinatie, verdoving (tandarts).",
+    "route": "Intraveneus",
+    "doelgroep": "0 jaar tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 7,5 mg/m²/dag in 3 doses.",
+     "Prednisolon Na-succinaat: 10 mg/m²/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Stressdosering: Ernstige stress: Temperatuur >39 graden C, braken, diarree, ernstig ziek, ongeval, operatie, narcose (zie voor peri-operatief beleid monografie prednisolon)",
+    "route": "Oraal",
+    "doelgroep": "0 jaar tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 12,5 mg/m²/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Stressdosering: Ernstige stress: Temperatuur >39 graden C, braken, diarree, ernstig ziek, ongeval, operatie, narcose (zie voor peri-operatief beleid monografie prednisolon)",
+    "route": "Intraveneus",
+    "doelgroep": "0 jaar tot 18 jaar",
+    "dosering": [
+     "Prednisolon: 12,5 mg/m²/dag in 3 doses.",
+     "Prednisolon Na-succinaat: 16,7 mg/m²/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Stressdosering: PERIOPERATIEF SUBSTITUTIESCHEMA",
+    "route": "Intraveneus",
+    "doelgroep": "0 jaar tot 18 jaar",
+    "dosering": [
+     "Onderstaande doseringsadviezen zijn slechts richtlijnen. De dosis dient altijd afgestemd te worden met de behandelend kinderarts-endocrinoloog. Bij oudere kinderen kan evt. reeds de avond voor OK een extra gift hydrocortison noodzakelijk zijn OK bij voorkeur vroeg in de ochtend plannen.Als de OK pas in de loop van de dag plaats vindt, moet de ochtend dosis hydrocortison in een 3-voudige dosis worden gegeven. Bij een late OK is vanwege risico op hypoglykemie vanaf het moment van nuchter zijn een glucose/NaCl infuus aan te bevelen. De glucocorticoïd dosering na de 1e postoperatieve dag dient te worden bepaald op geleide van de klinische toestand van de patiënt, en evt. (te verwachten) postoperatieve complicaties. Intraveneus: Prednisolon Na-succinaat Ernst van de OK Tijdstip 0-1 jaar (0.3-0.5 m2) 1-3 jaar (0.5-0.7 m2) 3-12 jaar (0.7-1.2 m2) >12 jaar (1,2-1.5 m2) Volwassenen MILD Bijv. inspectie onder narcose, trommelvliesbuisjes plaatsen Bij inleiding anaesthesie 2.5 mg prednisolon IV 5 mg prednisolon IV 7,5 mg prednisolon IV 10 mg prednisolon IV 20 mg prednisolon IV MILD Rest van de OK dag 2-3 voudige dosis hydrocortison oraal 2-3 voudige dosis hydrocortison oraal 2-3 voudige dosis hydrocortsison oraal 2-3 voudige dosis hydrocortsison oraal 2-3 voudige dosis hydrocortsison oraal MILD 1e post-op dag Normale substitutiedosis hydrocortison Normale substitutiedosis hydrocortison Normale substitutiedosis hydrocortison Normale substitutiedosis hydrocortison Normale substitutiedosis hydrocortison MATIG Bijv. hernia inguinalis, tonsillectomie, adenotomie. Bij inleiding anaesthesie 2,5 mg prednisolon IV 5 mg prednisolon IV 7,5 mg prednisolon IV 10 mg prednisolon IV 20 mg prednisolon IV MATIG Rest van OK dag (verdeeld over de resterende 24 uur) 2 x 1,5 mg prednisolon IV 2 x 2,5 mg prednisolon IV 2 x 5 mg prednisolon IV 2 x 5 mg prednisolon IV 2 x 10 mg prednisolon IV MATIG 1e post-op dag (verdeeld over 24 uur) 3 x 1,5 mg IV of 3-voudige dosis hydrocortsion oraal 3 x 2,5 mg IV of 3-voudige dosis hydrocortison oraal 3 x 5 mg IV of 3-voudige dosis hydrocortison oraal 3 x 5 mg IV of 3-voudige dosis hydrocortison oraal 3 x 10 mg IV of 3-voudige dosis hydrocortison oraal ERNSTIG Bijv. genitoplastiek, laparotomie, craniotomie Bij inleiding anaesthesie 5 mg prednisolon IV 7,5 mg prednisolon IV 10 mg prednisolon IV 12,5 mg prednisolon IV 25 mg prednisolon IV ERNSTIG Rest van OK dag (verdeeld over resterende 24 uur) 2 x 2,5 mg prednisolon IV 2 x 3,5 mg prednisolon IV 2 x 5 mg prednisolon IV 2 x 7,5 mg prednisolon IV 2 x 12,5 mg prednisolon IV ERNSTIG 1e post-op dag (verdeeld over 24 uur) 3 x 2,5 mg prednisolon IV 3 x 3,5 mg prednisolon IV 3 x 5 mg prednisolon IV 3 x 7,5 mg prednisolon IV 3 x 12,5 mg prednisolon IV"
+    ]
+   },
+   {
+    "indicatie": "Afbouwschema",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Prednisolon/Prednison AFBOUWSCHEMA (bij gebruik langer dan 14 dagen) Zolang de onderliggende ziekte dit toelaat de dosering met 5 mg/week verminderen tot een dosering van 2,5 mg/m2/dag in 1 dosis in de ochtend."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/149/prednisolon"
+ },
+ "ibuprofen": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Pijnbestrijding en ontstekingsremming (onder andere bij Juveniele Idiopathische Arthritis (JIA)); Koorts",
+    "route": "Oraal",
+    "doelgroep": "3 maanden tot 12 jaar",
+    "dosering": [
+     "7 - 10 mg/kg/dosis, zo nodig tot 3-4 x per dag. Max: 30 mg/kg/dag, maar niet hoger dan 1.600 mg/dag. Maximale dosering per gift: 400 mg/dosis.",
+     "Jonge kinderen hebben veelal doseringen aan de bovenkant van de doseerrange nodig"
+    ]
+   },
+   {
+    "indicatie": "Pijnbestrijding en ontstekingsremming (onder andere bij Juveniele Idiopathische Arthritis (JIA)); Koorts",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "200 - 400 mg/dosis, zo nodig max 6 x per dag. Max: 30 mg/kg/dag, maar niet hoger dan 1.600 mg/dag. Gewrichtsaandoeningen: in ernstige gevallen kortdurend maximaal 600 mg/dosis, maximaal 4 x per dag."
+    ]
+   },
+   {
+    "indicatie": "Pijnbestrijding en ontstekingsremming (onder andere bij Juveniele Idiopathische Arthritis (JIA)); Koorts",
+    "route": "Rectaal",
+    "doelgroep": "3 maanden tot 12 jaar",
+    "dosering": [
+     "7 - 10 mg/kg/dosis, zo nodig tot 3-4 x per dag. Max: 30 mg/kg/dag."
+    ]
+   },
+   {
+    "indicatie": "Pijnbestrijding en ontstekingsremming (onder andere bij Juveniele Idiopathische Arthritis (JIA)); Koorts",
+    "route": "Intraveneus",
+    "doelgroep": "3 maanden tot 12 jaar",
+    "dosering": [
+     "10 mg/kg/dosis, zo nodig tot 4 x per dag. Max: 40 mg/kg/dag Maximale dosering per gift: 400 mg/dosis.",
+     "Er zijn bijna geen gegevens beschikbaar over i.v. ibuprofen gebruik voor indicaties van pijn of koorts bij kinderen jonger dan 6 maanden."
+    ]
+   },
+   {
+    "indicatie": "Pijnbestrijding en ontstekingsremming (onder andere bij Juveniele Idiopathische Arthritis (JIA)); Koorts",
+    "route": "Intraveneus",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "400 mg/dosis, zo nodig max 6 x per dag. Max: 30 mg/kg/dag, maar niet hoger dan 2.400 mg/dag."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/18/ibuprofen"
+ },
+ "paracetamol": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Milde tot matige pijn; koorts",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "10 - 15 mg/kg/dosis, zo nodig max 3 dd. Max: 45 mg/kg/dag.",
+     "Let op: sommige vloeibare doseervormenbevatten toxische hulpstoffen en zijn daarom niet geschikt voor toepassing bij neonaten (zie rubriek toedieningvormen en hulpstoffen)"
+    ]
+   },
+   {
+    "indicatie": "Milde tot matige pijn; koorts",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "10 - 15 mg/kg/dosis, zo nodig max 4dd. Max: 60 mg/kg/dag, maar niet hoger dan 4 g/dag."
+    ]
+   },
+   {
+    "indicatie": "Milde tot matige pijn; koorts",
+    "route": "Rectaal",
+    "doelgroep": "a terme neonaat en ≥ 3 kg",
+    "dosering": [
+     "10 - 20 mg/kg/dosis, zo nodig max 3-4 maal daags. Max: 60 mg/kg/dag."
+    ]
+   },
+   {
+    "indicatie": "Milde tot matige pijn; koorts",
+    "route": "Rectaal",
+    "doelgroep": "1 maand tot 18 jaar en ≥ 3 kg",
+    "dosering": [
+     "10 - 20 mg/kg/dosis, zo nodig 3 -4 dd. Max: 60 mg/kg/dag, maar niet hoger dan 4 g/dag."
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Oraal",
+    "doelgroep": "Prematuren Postconceptionele leeftijd 28 weken tot 33 weken",
+    "dosering": [
+     "30 mg/kg/dag in 3 doses.",
+     "Behandelduur: Kortdurend gebruik, maximaal 2-3 dagen",
+     "Let op: sommige vloeibare doseervormen bevatten toxische hulpstoffen en zijn daarom niet geschikt voor toepassing bij neonaten (zie rubriek toedieningvormen en hulpstoffen)"
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Oraal",
+    "doelgroep": "Prematuren Postconceptionele leeftijd 33 weken tot 37 weken",
+    "dosering": [
+     "45 mg/kg/dag in 3 doses.",
+     "Behandelduur: kortdurend gebruik, maximaal 2-3 dagen",
+     "Let op: sommige vloeibare doseervormen bevatten toxische hulpstoffen en zijn daarom niet geschikt voor toepassing bij neonaten (zie rubriek toedieningvormen en hulpstoffen) Omwille van de eenvoud van het dosisadvies en het gebrek aan wetenschappelijke bewijsvoering naar de effectiviteit van een orale oplaaddosering, wordt er geen oplaaddosering aanbevolen."
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "60 mg/kg/dag in 4 doses.",
+     "Behandelduur: kortdurend gebruik, maximaal 2-3 dagen. Indien na deze periode nog pijnstilling nodig is, de dosering verlagen naar dosis voor milde tot matige pijn.",
+     "Let op: sommige vloeibare doseervormen bevatten toxische hulpstoffen en zijn daarom niet geschikt voor toepassing bij neonaten (zie rubriek toedieningvormen en hulpstoffen) Omwille van de eenvoud van het dosisadvies en het gebrek aan wetenschappelijke bewijsvoering naar de effectiviteit van een orale oplaaddosering, wordt er geen oplaaddosering aanbevolen."
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 6 maanden",
+    "dosering": [
+     "60 mg/kg/dag in 4 doses.",
+     "Behandelduur: kortdurend gebruik, maximaal 2-3 dagen. Indien na deze periode nog pijnstilling nodig is, de dosis verlagen naar 10 mg/kg/dosis, zo nodig, max 40 mg/kg/dag.",
+     "Omwille van de eenvoud van het dosisadvies en het gebrek aan wetenschappelijke bewijsvoering naar de effectiviteit van een orale oplaaddosering, wordt er geen oplaaddosering aanbevolen."
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Oraal",
+    "doelgroep": "6 maanden tot 18 jaar",
+    "dosering": [
+     "90 mg/kg/dag in 4 doses. Max: 4 g/dag. Maximale dosering per gift: 1 g/dosis.",
+     "Behandelduur: kortdurend gebruik, maximaal 2-3 dagen. Indien na deze periode nog pijnstilling nodig is, de dosis verlagen naar de dosering voor milde tot matige pijn.",
+     "Omwille van de eenvoud van het dosisadvies en het gebrek aan wetenschappelijke bewijsvoering naar de effectiviteit van een orale oplaaddosering, wordt er geen oplaaddosering aanbevolen."
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Rectaal",
+    "doelgroep": "Prematuren Postconceptionele leeftijd 28 weken tot 32 weken en ≥ 1,5 kg",
+    "dosering": [
+     "Startdosering: 20 mg/kg/dosis, éénmalig.",
+     "Onderhoudsdosering: 40 mg/kg/dag in 2 doses.",
+     "Behandelduur: kortdurend gebruik, maximaal 2-3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Rectaal",
+    "doelgroep": "Prematuren Postconceptionele leeftijd 32 weken tot 36 weken",
+    "dosering": [
+     "Startdosering: 30 mg/kg/dosis, éénmalig.",
+     "Onderhoudsdosering: 40 mg/kg/dag in 2 doses.",
+     "Behandelduur: kortdurend gebruik, maximaal 2-3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Rectaal",
+    "doelgroep": "Prematuur Postconceptionele leeftijd 36 weken tot 37 weken",
+    "dosering": [
+     "Startdosering: 30 mg/kg/dosis, éénmalig.",
+     "Onderhoudsdosering: 60 mg/kg/dag in 3 doses.",
+     "Behandelduur: kortdurend gebruik, maximaal 2-3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Rectaal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "Startdosering: 30 mg/kg/dosis, éénmalig.",
+     "Onderhoudsdosering: 60 mg/kg/dag in 3 doses.",
+     "Behandelduur: kortdurend gebruik, maximaal 2-3 dagen. Indien na deze periode nog pijnstilling nodig is, de dosering verlagen naar de dosering (onderkant doseerrange) voor milde tot matige pijn."
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Rectaal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Startdosering: 40 mg/kg/dosis, éénmalig. Maximale dosering per gift: 1 g/dosis.",
+     "Onderhoudsdosering: 90 mg/kg/dag in 3 - 4 doses. Max: 4 g/dag. Maximale dosering per gift: 1 g/dosis.",
+     "Behandelduur: Kortdurend gebruik, maximaal 2-3 dagen. Indien na deze periode nog pijnstilling nodig is de dosis verlagen naar de dosis voor milde tot matige pijn."
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Intraveneus",
+    "doelgroep": "Premature neonaten Postmenstruele leeftijd < 32 weken",
+    "dosering": [
+     "Startdosering: 12 mg/kg/dosis, éénmalig.",
+     "Onderhoudsdosering: 24 mg/kg/dag in 4 doses.",
+     "De paracetamol intraveneuze oplossing wordt toegediend als een 15-minuten intraveneus infuus. Het minimum interval tussen 2 toedieningen is 4 uur, maximaal aantal toedieningen per dag is 4."
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Intraveneus",
+    "doelgroep": "Premature neonaten Postmenstruele leeftijd 32 weken tot 44 weken",
+    "dosering": [
+     "Startdosering: 20 mg/kg/dosis, éénmalig.",
+     "Onderhoudsdosering: 40 mg/kg/dag in 4 doses.",
+     "De paracetamol intraveneuze oplossing wordt toegediend als een 15-minuten intraveneus infuus. Het minimum interval tussen 2 toedieningen is 4 uur; maximaal aantal toedieningen per dag is 4."
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Intraveneus",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "Startdosering: 20 mg/kg/dosis, éénmalig.",
+     "Onderhoudsdosering: 40 mg/kg/dag in 4 doses.",
+     "De paracetamol intraveneuze oplossing wordt toegediend als een 15-minuten intraveneus infuus. Het minimum interval tussen iedere toediening dient 4 uur te zijn. Maximaal aantal toedieningen per dag is 4."
+    ]
+   },
+   {
+    "indicatie": "Pijn, acuut/post-operatief",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Startdosering: 20 mg/kg/dosis, éénmalig. Maximale dosering per gift: 1 g/dosis.",
+     "Onderhoudsdosering: 60 mg/kg/dag in 4 doses. Max: 4 g/dag. Maximale dosering per gift: 1 g/dosis.",
+     "De paracetamol intraveneuze oplossing wordt toegediend als een 15-minuten intraveneus infuus. Het minimum interval tussen iedere toediening dient 4 uur te zijn. Het maximum aantal toedieningen per dag is 4."
+    ]
+   },
+   {
+    "indicatie": "Chronische pijn",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "60 mg/kg/dag in 3 - 4 doses. Max: 3 g/dag. Maximale dosering per gift: 1 g/dosis.",
+     "Bij chronische pijn wordt overleg met een pijnspecialist aanbevolen."
+    ]
+   },
+   {
+    "indicatie": "Chronische pijn",
+    "route": "Rectaal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "60 mg/kg/dag in 3 - 4 doses. Max: 3 g/dag. Maximale dosering per gift: 1 g/dosis.",
+     "Bij chronische pijn wordt overleg met een pijnspecialist aanbevolen"
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/21/paracetamol"
+ }
+}

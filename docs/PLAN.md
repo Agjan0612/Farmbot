@@ -166,17 +166,19 @@ leeftijd, gewicht (optioneel) en voorgeschreven dosering (optioneel, voor contro
   paracetamol, ibuprofen, prednisolon/dexamethason, antihistaminica, macrogol, mebendazol, …).
   Een apotheker stelt die op en valideert hem aan de hand van het Kinderformularium. Elke regel
   krijgt een link naar de monografie en een datum van laatste controle.
-- **Geschat gewicht op leeftijd** volgens de **Denekamp-schaal** zoals die op het
-  Kinderformularium staat. Farmbot neemt die tabel letterlijk over, met een bronvermelding en een
-  datum van laatste controle; de projectapotheker valideert hem.
+- **Geschat gewicht op leeftijd** volgens de tabel "Schatten van gewicht op basis van leeftijd"
+  van het Kinderformularium: mediane waarden per leeftijd en geslacht (TNO/LUMC-groeidiagrammen
+  2010). De tabel staat in `data/kinderformularium/gewicht_naar_leeftijd.csv`.
   - Een bekend gewicht gaat altijd voor. Farmbot vraagt daarom eerst naar het gewicht en schat
     alleen als het echt niet bekend is.
-  - Een geschat gewicht is altijd zichtbaar gemarkeerd als **GESCHAT (Denekamp, leeftijd x)**, in
+  - Een geschat gewicht is altijd zichtbaar gemarkeerd als **GESCHAT (mediaan, leeftijd x)**, in
     het scherm en in de kopieerbare tekst voor Sanday.
-  - Leeftijd wordt uitgerekend uit jaren en maanden (bij jonge kinderen telt elke maand), volgens
-    de indeling van de tabel.
+  - Leeftijd wordt uitgerekend uit jaren en maanden, volgens de indeling van de tabel (0–6
+    maanden per maand, daarna 9, 12 en 18 maanden, en vanaf 2 jaar per jaar).
   - Bij een geschat gewicht toont Farmbot een hint: "vraag het gewicht na bij de ouder als dat
     kan".
+  - **Let op:** het NKFK schrijft dat deze tabel bedoeld is voor de *controle* van
+    kinderdoseringen door de apotheker, en niet om de dosis te berekenen. Zie de open vraag in §9.
 
 **Rekenlogica:** mg/kg/dag × gewicht, dan begrenzen op de maximale (dag)dosis, verdelen over het
 aantal giften en omrekenen naar ml. Is er een voorgeschreven dosering, dan controleert Farmbot die
@@ -199,18 +201,19 @@ gebeurd is.
 **Voorbeelduitvoer** (ter illustratie, niet gevalideerd):
 
 ```
-Amoxicilline susp 50 mg/ml – indicatie: acute otitis media
-Gewicht: 14 kg (GESCHAT, Denekamp-schaal, leeftijd 3 jaar – illustratieve waarde)
-Dosering: 40 mg/kg/dag in 3 giften (bron: Kinderformularium, gecontroleerd 01-12-2026)
-Bandbreedte: 40–60 mg/kg/dag (voorbeeld)
-Berekening: 40 × 14 = 560 mg/dag → 186,7 mg per gift → 3,7 ml per gift (185 mg)
+Amoxicilline susp 250 mg/5 ml (50 mg/ml) – indicatie: bacteriële infectie
+Gewicht: 14,5 kg (GESCHAT, mediaan meisje 3 jaar)
+Dosering: 50 mg/kg/dag in 3 doses, max 1,5 g/dag; range 40–60 mg/kg/dag
+          (bron: Kinderformularium, amoxicilline, oraal, 1 maand tot 18 jaar)
+Berekening: 50 × 14,5 = 725 mg/dag → 241,7 mg per gift → 4,83 ml per gift
 
-Op 0,1 ml:  3 maal daags 3,7 ml (= 185 mg; 39,6 mg/kg/dag)
+Op 0,1 ml:  3 maal daags 4,8 ml (= 240 mg; 49,7 mg/kg/dag)
 Afronden op 0,5 ml:
-  3,5 ml → 37,5 mg/kg/dag (−6%)  ✗ onder de bandbreedte
-  4,0 ml → 42,9 mg/kg/dag (+7%)  ✓ binnen de bandbreedte, onder de maximale dosis
-Suggestie etiket: 3 maal daags 4 ml (= 200 mg)
+  4,5 ml → 46,6 mg/kg/dag (−7%)  ✓ binnen range
+  5,0 ml → 51,7 mg/kg/dag (+3%)  ✓ binnen range, onder max 1,5 g/dag – dichtst bij berekend
+Suggestie etiket: 3 maal daags 5 ml (= 250 mg)
 ```
+_(Rekenvoorbeeld met de conceptregel uit de doseertabel; nog niet gevalideerd.)_
 
 **Belangrijk:** deze module is een hulpmiddel bij het Kinderformularium en vraagt de meeste
 zorgvuldigheid (zie §7). Er staan alleen middelen in die de projectapotheker heeft gevalideerd. Bij
@@ -380,6 +383,12 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
 6. 🟡 Kindermiddelen: ✅ bepaald uit 3 maanden verstrekkingen (`docs/kinderdosering-focuslijst.md`):
    13 stoffen met prioriteit 1, 11 met prioriteit 2. ⏳ Nog per stof de indicaties vaststellen.
    Validatie: de projectapotheker ✅.
+7a. ⏳ **Geschat gewicht:** het NKFK schrijft dat de gewicht-naar-leeftijdtabel bedoeld is voor
+   de *controle* van doseringen, niet om de dosis te berekenen. Mag Farmbot bij een onbekend
+   gewicht toch een dosis voorstellen op basis van het geschatte gewicht (duidelijk gemarkeerd),
+   of alleen een voorgeschreven dosis controleren?
+7b. ⏳ **Doseertabel valideren:** `data/kinderformularium/doseertabel_ter_validatie.xlsx`
+   (39 conceptregels, 13 stoffen).
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
    kan (regels in §4.2). ⏳ Nog bevestigen: de grens van 10% afwijking, en hoe de bandbreedte
    werkt als het Kinderformularium één vaste dosis noemt in plaats van een bereik.
