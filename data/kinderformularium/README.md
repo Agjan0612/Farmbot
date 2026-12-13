@@ -58,7 +58,7 @@ Deze regels neemt Farmbot over in de berekening:
 De pagina "Schatten van gewicht op basis van leeftijd" geeft **mediane** waarden voor gewicht,
 lengte en lichaamsoppervlak, per leeftijd en per geslacht. Als bron noemt de pagina:
 TNO/LUMC, Groeidiagram jongens/meisjes, 0–15 maanden en 1–21 jaar, 2010. Lichaamsoppervlak volgens
-Mosteller. De term "Denekamp-schaal" staat niet op die pagina.
+Mosteller. Dit is de schaal die de apotheek gebruikt (bevestigd 13-12-2026).
 
 **Let op:** het NKFK schrijft er nadrukkelijk bij dat deze tabellen bedoeld zijn **voor de
 controle van kinderdoseringen door apothekers**, en *niet* om de dosis voor een kind te

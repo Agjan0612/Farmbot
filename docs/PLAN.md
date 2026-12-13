@@ -129,6 +129,7 @@ een kopieerbare etikettekst of notitie. De hele lijst is te exporteren als werkl
   dubbele regels (gliclazide Mylan twee keer). Farmbot ontdubbelt de lijst en zet de
   niet-geneesmiddelen in een aparte groep.
 - De pictogrammen (koelen, opmerking, gevaarlijke stof) neemt Farmbot over als waarschuwing.
+- Er staat geen verzekeraar op de lijst (zie hieronder).
 - De uitsnede bevat geen patiëntgegevens. Dat is de werkwijze die we aanhouden.
 
 *Zoekresultaten Mosadex ("Assortiment raadplegen")*
@@ -139,8 +140,19 @@ een kopieerbare etikettekst of notitie. De hele lijst is te exporteren als werkl
   leverbaar)**, categorie, leverancier, **KNMP-nummer (= ZI-nummer)** en **verwachte leverdatum**.
 - Elke zoekopdracht heeft een knop **"Excel versie"**. Farmbot leest bij voorkeur dat bestand in
   plaats van de webpagina: gestructureerde data, dus betrouwbaarder.
-- De P-status zegt niet bij **welke** verzekeraar het product preferent is. De preferentielijsten
-  per verzekeraar blijven dus nodig, en ook de verzekeraar per recept.
+- De P-status zegt niet bij **welke** verzekeraar het product preferent is. In de Excel-versie
+  ontbreekt de P zelfs helemaal (kolom Status is leeg). Farmbot bepaalt de preferentie daarom zelf,
+  via het KNMP-nummer en de preferentielijsten (`scripts/mosadex/zoekresultaat.py`).
+- De Excel-versie heeft de kolommen Art.nr., Status, Omschrijving, Inhoud, Voorraad, Categorie,
+  Leverancier, KNMP nr., Minikaartnr. en Verw. leverdat. Voorbeeld:
+  `tests/fixtures/mosadex/zoekresultaat_esomeprazol_20mg.xlsx`.
+
+*Geen verzekeraar op de nazendingenlijst (bevestigd 13-12-2026)*
+- De nazendingenlijst uit Sanday bevat geen verzekeraar. Farmbot toont daarom per regel het advies
+  **naast elkaar voor Menzis, VGZ en Zilveren Kruis**, plus een kolom "overige verzekeraars"
+  (alleen leverbaarheid, zonder preferentiecheck). De assistent kiest de kolom die bij de patiënt
+  hoort. Optioneel kan de assistent per regel de verzekeraar aanklikken; dan toont Farmbot alleen
+  dat advies.
 
 *Voorbeeld: esomeprazol 20 mg*
 Alle vijf de artikelen staan op N, ook de twee preferente (Sun, verwacht 28-12-2026 en
