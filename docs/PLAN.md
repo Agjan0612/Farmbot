@@ -420,14 +420,21 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    (13-12-2026). ✅ Tabel 4 en tabel 8 uit de NHG-Standaard Pijn M106 overgenomen
    (`data/nhg/`). **Bevinding:** ook de NHG geeft alleen mg/kg, geen vaste dosis per leeftijd
    (paracetamol 60 mg/kg/dag in 3-4 giften, max 4 g; ibuprofen 20 mg/kg/dag in 3-4 giften, max
-   30 mg/kg/dag en 1200 mg/dag). ⏳ Nog beslissen:
-   - waar de vaste leeftijdscategorieën vandaan komen: (a) Farmbot leidt ze af uit mg/kg, het
-     mediane gewicht en de beschikbare sterktes; (b) de bijsluiter of SmPC; (c) een eigen AG-tabel;
-   - beschikbare sterktes staan in `data/kinderformularium/sterktes_eerste_lijn.csv` (o.a.
-     paracetamolzetpil 60 mg, toegevoegd 13-12-2026);
-   - maximum ibuprofen per dag: NHG 1200 mg tegenover Kinderformularium 1600 mg (regel 36);
-   - paracetamol oraal in 3 giften: NHG staat tot 20 mg/kg per gift toe, het Kinderformularium
-     tot 15 mg/kg per gift.
+   30 mg/kg/dag en 1200 mg/dag).
+   ✅ Besloten 13-12-2026:
+   - **Farmbot leidt de vaste dosis per leeftijd zelf af** (optie a). Dat gebeurt uit de
+     mg/kg-grenzen van het Kinderformularium, het mediane gewicht (TNO/LUMC) en de beschikbare
+     sterktes (`data/kinderformularium/sterktes_eerste_lijn.csv`, o.a. paracetamolzetpil 60 mg).
+     Script: `scripts/kinderformularium/vaste_dosis_per_leeftijd.py`, uitvoer
+     `vaste_dosis_per_leeftijd.xlsx` (49 conceptregels).
+   - **Het maximum is hard, het minimum is zacht.** Als niets binnen de range past, mag de dosis tot
+     10% onder het minimum, met de markering LET OP. Zo krijgt bijvoorbeeld ook een kind van 7 jaar
+     een zetpil (240 mg).
+   - **Ibuprofen max 1200 mg/dag** (NHG). Regels 36–37 van de doseertabel zijn aangepast en moeten
+     opnieuw gevalideerd worden.
+   - **Paracetamol oraal: de grens van het Kinderformularium** (10–15 mg/kg per gift).
+   ⏳ Valideren: regels 36–39 van de doseertabel, en de 49 regels met vaste dosis per leeftijd.
+   ⏳ Bevestigen: de sterktes 120/240/500/1000 mg zetpil en 500 mg tablet.
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
    kan (regels in §4.2). ⏳ Nog bevestigen: de grens van 10% afwijking, en hoe de bandbreedte
    werkt als het Kinderformularium één vaste dosis noemt in plaats van een bereik.
