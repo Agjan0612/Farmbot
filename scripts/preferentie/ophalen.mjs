@@ -34,7 +34,8 @@ const BRONNEN = [
   {
     verzekeraar: 'zk',
     pagina: 'https://www.zilverenkruis.nl/zorgaanbieders/zorgsoort/extramurale-farmacie/preferente-geneesmiddelen',
-    patroon: /(preferent-assortiment-met-artikelnummers|lijst-vervangende-preferente-middelen)[^/]*\.xls[xm]/i,
+    // Excel-lijsten, plus de bijlage met de regels bij niet-leverbaarheid (pdf).
+    patroon: /((preferent-assortiment-met-artikelnummers|lijst-vervangende-preferente-middelen)[^/]*\.xls[xm]|bijlagen-overeenkomst-farmaceutische-zorg[^/]*\.pdf)$/i,
   },
 ];
 
