@@ -211,8 +211,10 @@ veilig kan. Een 0,5 ml-stap (de dichtstbijzijnde omlaag of omhoog) geldt als vei
 2. de maximale dosis per gift en per dag niet wordt overschreden;
 3. de afwijking ten opzichte van de berekende dosis maximaal 10% is;
 4. afronden voor deze stof is toegestaan in de doseertabel. De apotheker kan het per stof
-   uitzetten. **Noemt de doseertabel een vaste dosis (geen range), dan rondt Farmbot niet af**
-   (besloten 13-12-2026). Dat geldt ook voor één waarde per kg, zoals azitromycine 10 mg/kg/dag.
+   uitzetten. **Noemt de doseertabel een vaste dosis in mg (bijvoorbeeld desloratadine 2,5 mg of
+   feneticilline 125 mg per keer), dan rondt Farmbot niet af** (besloten 13-12-2026). Een dosis per
+   kg wordt wel afgerond. Heeft die dosis geen range (bijvoorbeeld azitromycine 10 mg/kg/dag), dan
+   vervalt voorwaarde 1 en gelden voorwaarden 2 t/m 4: maximaal 10% afwijking en onder de maxima.
 
 Voldoen beide stappen, dan kiest Farmbot de dichtstbijzijnde (bij gelijke afstand de lagere).
 Voldoet geen van beide, dan meldt Farmbot dat afronden niet veilig is en waarom. Het etiket toont
@@ -446,8 +448,8 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    ✅ Sterktes bevestigd: zetpil 60, 120, 240, 500 en 1000 mg; tablet 500 mg, ook als halve tablet
    (250 mg). ⏳ 4 nieuwe regels voor de halve tablet paracetamol valideren.
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
-   kan (regels in §4.2). ✅ Bevestigd 13-12-2026: maximaal 10% afwijking; bij een vaste dosis (geen
-   range in de doseertabel) wordt niet afgerond.
+   kan (regels in §4.2). ✅ Bevestigd 13-12-2026: maximaal 10% afwijking; een vaste dosis in mg wordt
+   niet afgerond, een dosis per kg wel (ook zonder range, dan binnen 10% en onder de maxima).
 
 **Organisatie en IT**
 8. ✅ Akkoord van de Apothekersgroep / IT voor hosting en het gebruik van de Claude API.

@@ -38,8 +38,9 @@ valt een wijziging in een monografie altijd op.
 - `type` zegt hoe de dosis werkt: `mg/kg/dag` (verdelen over de giften), `mg/kg/dosis`, `mg/dag`
   of `mg/dosis` (vast).
 - `dosis` is het standaardadvies, `dosis_min` en `dosis_max` zijn de range. Die range is de
-  bandbreedte voor de veilige afronding op 0,5 ml. Zonder range (een vaste dosis) staat
-  `afronden_0_5_ml` op nee: dan rondt Farmbot niet af (besluit AG 13-12-2026).
+  bandbreedte voor de veilige afronding op 0,5 ml. Bij een vaste dosis in mg (`type`
+  mg/dag of mg/dosis) staat `afronden_0_5_ml` op nee: dan rondt Farmbot niet af. Een dosis per kg
+  zonder range mag wel worden afgerond, binnen 10% en onder de maxima (besluit AG 13-12-2026).
 - Maxima: `max_per_gift_mg`, `max_per_dag_mg` en `max_per_dag_mg_kg`. Bij ibuprofen en
   paracetamol gelden zowel een maximum per kg als een absoluut maximum.
 - Bij combinatiepreparaten (amoxicilline/clavulaanzuur, cotrimoxazol) gaat de dosis over de

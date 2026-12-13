@@ -272,8 +272,9 @@ def main():
             type=v["type"], dosis=v.get("dosis", ""), dosis_min=v.get("dmin", ""), dosis_max=v.get("dmax", ""),
             giften=v["giften"], max_per_gift_mg=v.get("max_gift", ""), max_per_dag_mg=v.get("max_dag", ""), max_per_dag_mg_kg=v.get("max_dag_kg", ""),
             behandelduur=v.get("duur", ""), opmerking=v.get("opm", ""),
-            # Afronden op 0,5 ml alleen bij een range; bij een vaste dosis niet (besluit AG 13-12-2026).
-            afronden_0_5_ml="ja" if v.get("dmin", "") != "" and v.get("dmax", "") != "" else "nee",
+            # Een vaste dosis in mg (bijv. 2,5 mg desloratadine) wordt niet afgerond; een dosis per kg
+            # wel, ook als er geen range is (besluit AG 13-12-2026).
+            afronden_0_5_ml="nee" if v["type"] in ("mg/dag", "mg/dosis") else "ja",
             status="CONCEPT", gevalideerd_door="", gevalideerd_op="", vingerafdruk="",
             kf_url=mono["url"], kf_indicatie=b["indicatie"], kf_doelgroep=b["doelgroep"],
             bron_tekst=" // ".join(b["dosering"])))
