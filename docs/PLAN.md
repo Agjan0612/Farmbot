@@ -166,8 +166,17 @@ leeftijd, gewicht (optioneel) en voorgeschreven dosering (optioneel, voor contro
   paracetamol, ibuprofen, prednisolon/dexamethason, antihistaminica, macrogol, mebendazol, …).
   Een apotheker stelt die op en valideert hem aan de hand van het Kinderformularium. Elke regel
   krijgt een link naar de monografie en een datum van laatste controle.
-- **Geschat gewicht op leeftijd** volgens dezelfde methode als het Kinderformularium (Nederlandse
-  groeicurves, P50). Dit staat in een tabel en wordt altijd gemarkeerd als *geschat*.
+- **Geschat gewicht op leeftijd** volgens de **Denekamp-schaal** zoals die op het
+  Kinderformularium staat. Farmbot neemt die tabel letterlijk over, met een bronvermelding en een
+  datum van laatste controle; de projectapotheker valideert hem.
+  - Een bekend gewicht gaat altijd voor. Farmbot vraagt daarom eerst naar het gewicht en schat
+    alleen als het echt niet bekend is.
+  - Een geschat gewicht is altijd zichtbaar gemarkeerd als **GESCHAT (Denekamp, leeftijd x)**, in
+    het scherm en in de kopieerbare tekst voor Sanday.
+  - Leeftijd wordt uitgerekend uit jaren en maanden (bij jonge kinderen telt elke maand), volgens
+    de indeling van de tabel.
+  - Bij een geschat gewicht toont Farmbot een hint: "vraag het gewicht na bij de ouder als dat
+    kan".
 
 **Rekenlogica:** mg/kg/dag × gewicht, dan begrenzen op de maximale (dag)dosis, verdelen over het
 aantal giften en omrekenen naar ml. Is er een voorgeschreven dosering, dan controleert Farmbot die
@@ -191,7 +200,7 @@ gebeurd is.
 
 ```
 Amoxicilline susp 50 mg/ml – indicatie: acute otitis media
-Gewicht: 14 kg (GESCHAT o.b.v. leeftijd 3 jaar, P50)
+Gewicht: 14 kg (GESCHAT, Denekamp-schaal, leeftijd 3 jaar – illustratieve waarde)
 Dosering: 40 mg/kg/dag in 3 giften (bron: Kinderformularium, gecontroleerd 01-12-2026)
 Bandbreedte: 40–60 mg/kg/dag (voorbeeld)
 Berekening: 40 × 14 = 560 mg/dag → 186,7 mg per gift → 3,7 ml per gift (185 mg)
