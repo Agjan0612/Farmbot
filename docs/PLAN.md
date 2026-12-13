@@ -142,10 +142,10 @@ een kopieerbare etikettekst of notitie. De hele lijst is te exporteren als werkl
 *Voorbeeld: esomeprazol 20 mg*
 Alle vijf de artikelen staan op N, ook de twee preferente (Sun, verwacht 28-12-2026 en
 04-01-2027). Een halve capsule van 40 mg kan niet, want een MSR-capsule mag niet gedeeld worden.
-Nexium 20 mg staat zelf ook op de nazendingenlijst. Farmbot zou hier dus voorstellen: (1) wachten
-tot de preferente Sun-variant weer leverbaar is (28-12-2026), met een kleine voorraad uit een
-leverbaar alternatief als de patiënt zonder komt te zitten, als de regels van de verzekeraar dat
-toestaan; (2) anders overleggen met de voorschrijver.
+Nexium 20 mg staat zelf ook op de nazendingenlijst. Er is dus geen enkele esomeprazol 20 mg
+leverbaar. Farmbot zou hier voorstellen: (1) als de patiënt genoeg heeft tot 28-12-2026, wachten op
+de preferente Sun-variant; (2) anders overleggen met de voorschrijver over een tijdelijk andere
+maagzuurremmer, met een kant-en-klare tekst voor dat verzoek.
 
 > De bestaande logica uit het project "Levertekorten / alternatieven binnen dezelfde stof"
 > (Mosadex) kan hier grotendeels worden hergebruikt.
