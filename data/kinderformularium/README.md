@@ -38,7 +38,8 @@ valt een wijziging in een monografie altijd op.
 - `type` zegt hoe de dosis werkt: `mg/kg/dag` (verdelen over de giften), `mg/kg/dosis`, `mg/dag`
   of `mg/dosis` (vast).
 - `dosis` is het standaardadvies, `dosis_min` en `dosis_max` zijn de range. Die range is de
-  bandbreedte voor de veilige afronding op 0,5 ml.
+  bandbreedte voor de veilige afronding op 0,5 ml. Zonder range (een vaste dosis) staat
+  `afronden_0_5_ml` op nee: dan rondt Farmbot niet af (besluit AG 13-12-2026).
 - Maxima: `max_per_gift_mg`, `max_per_dag_mg` en `max_per_dag_mg_kg`. Bij ibuprofen en
   paracetamol gelden zowel een maximum per kg als een absoluut maximum.
 - Bij combinatiepreparaten (amoxicilline/clavulaanzuur, cotrimoxazol) gaat de dosis over de
@@ -50,6 +51,8 @@ valt een wijziging in een monografie altijd op.
     **OPNIEUW VALIDEREN** en rekent Farmbot niet meer met die regel.
   - Stand 13-12-2026: alle 39 regels gevalideerd door A. Janse (projectapotheker). Ook de 49
     regels met vaste dosis per leeftijd zijn gevalideerd.
+  - Validaties zijn gekoppeld aan de inhoud van een regel (vingerafdruk), niet aan het
+    regelnummer. Komt er een regel bij, dan blijven de andere regels gevalideerd.
   - Een vaste dosis per leeftijd krijgt de status BRONREGEL NIET GEVALIDEERD als de regel in de
     doseertabel waar hij op steunt niet (meer) gevalideerd is. Farmbot gebruikt hem dan niet.
 
@@ -102,6 +105,8 @@ Farmbot die zelf af (keuze AG, 13-12-2026):
     keuze AG).
 - **Gewicht:** het mediane gewicht per leeftijd voor meisjes en jongens (TNO/LUMC). De dosis moet
   voor beide passen.
+- **Sterktes:** zetpil 60, 120, 240, 500 en 1000 mg; tablet 500 mg, ook als halve tablet (250 mg);
+  drank 24 mg/ml (paracetamol) en 20 mg/ml (ibuprofen); ibuprofen tablet 200 en 400 mg.
 - **Keuze:** de sterkte of het volume (in stappen van 0,5 ml) het dichtst bij het midden van de
   range, en het hoogste aantal giften per dag dat binnen het dagmaximum blijft.
 - **Maximum is hard, minimum is zacht.** Past er binnen de range geen enkele sterkte, dan mag de

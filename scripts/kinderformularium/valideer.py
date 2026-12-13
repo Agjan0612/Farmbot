@@ -5,8 +5,8 @@ Gebruik:  python3 scripts/kinderformularium/valideer.py [--tabel vaste_dosis] "<
   regels: bijvoorbeeld 1-37 of 1-5,8,10-12
   datum:  JJJJ-MM-DD, standaard vandaag
 
-Neemt per regel de huidige vingerafdruk uit doseertabel.csv over in validaties.json en draait
-daarna doseertabel_concept.py opnieuw. Draai eerst doseertabel_concept.py, zodat de csv actueel is.
+Neemt per regel de huidige vingerafdruk uit de csv over in het validatiebestand en draait daarna
+het bijbehorende script opnieuw. Draai eerst dat script, zodat de csv actueel is.
 """
 
 import csv
@@ -15,6 +15,8 @@ import json
 import subprocess
 import sys
 from pathlib import Path
+
+import validatie
 
 ROOT = Path(__file__).resolve().parents[2]
 KF = ROOT / "data/kinderformularium"
@@ -49,12 +51,13 @@ def main():
     if onbekend:
         raise SystemExit(f"Regels bestaan niet: {onbekend}")
     pad = KF / val_naam
-    val = json.loads(pad.read_text(encoding="utf-8")) if pad.exists() else {}
+    val = validatie.laad(pad)
     for n in regels:
-        val[str(n)] = {"door": door, "op": op, "vingerafdruk": tabel[n]["vingerafdruk"], "stof": tabel[n]["stof"],
-                       "omschrijving": tabel[n].get("indicatie") or f"{tabel[n]['toedieningsvorm']} {tabel[n]['leeftijd']}"}
-    pad.write_text(json.dumps(dict(sorted(val.items(), key=lambda kv: int(kv[0]))), ensure_ascii=False, indent=1) + "\n",
-                   encoding="utf-8")
+        r = tabel[n]
+        val[r["vingerafdruk"]] = {
+            "door": door, "op": op, "nr": n, "identiteit": validatie.IDENTITEIT[naam_tabel](r), "stof": r["stof"],
+            "omschrijving": r.get("indicatie") or f"{r['toedieningsvorm']} {r['leeftijd']}: {r['advies']}"}
+    validatie.bewaar(pad, val)
     print(f"{len(regels)} regels gevalideerd door {door} op {op}")
     subprocess.run([sys.executable, str(Path(__file__).with_name(script))], check=True)
 

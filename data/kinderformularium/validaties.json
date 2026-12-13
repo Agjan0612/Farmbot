@@ -1,274 +1,313 @@
 {
- "1": {
+ "7736403e57bb": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "7736403e57bb",
+  "nr": 1,
+  "identiteit": "Amoxicilline|Bacteriële infecties (o.a. otitis media, pneumonie, tonsillitis)|Oraal|1|216||",
   "stof": "Amoxicilline",
   "omschrijving": "Bacteriële infecties (o.a. otitis media, pneumonie, tonsillitis)"
  },
- "2": {
+ "1c8366204b0b": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "1c8366204b0b",
+  "nr": 2,
+  "identiteit": "Amoxicilline|Ernstige bacteriële infecties|Oraal|1|216||",
   "stof": "Amoxicilline",
   "omschrijving": "Ernstige bacteriële infecties"
  },
- "3": {
+ "4a8974ff16a7": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "4a8974ff16a7",
+  "nr": 3,
+  "identiteit": "Amoxicilline|Lymeziekte (vroeg gelokaliseerd/gedissemineerd)|Oraal|1|216||",
   "stof": "Amoxicilline",
   "omschrijving": "Lymeziekte (vroeg gelokaliseerd/gedissemineerd)"
  },
- "4": {
+ "869d476fe6a6": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "869d476fe6a6",
+  "nr": 4,
+  "identiteit": "Amoxicilline|Endocarditisprofylaxe (eenmalig, 30–60 min voor de ingreep)|Oraal|1|216||",
   "stof": "Amoxicilline",
   "omschrijving": "Endocarditisprofylaxe (eenmalig, 30–60 min voor de ingreep)"
  },
- "5": {
+ "06d64bc43799": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "06d64bc43799",
+  "nr": 5,
+  "identiteit": "Amoxicilline/clavulaanzuur|Bacteriële infecties – preparaat 4:1 (o.a. susp 250/62,5 mg/5 ml, tablet 500/125 mg)|Oraal|1|216||",
   "stof": "Amoxicilline/clavulaanzuur",
   "omschrijving": "Bacteriële infecties – preparaat 4:1 (o.a. susp 250/62,5 mg/5 ml, tablet 500/125 mg)"
  },
- "6": {
+ "2e62bea9c22c": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "2e62bea9c22c",
+  "nr": 6,
+  "identiteit": "Amoxicilline/clavulaanzuur|Bacteriële infecties – preparaat 8:1|Oraal|1|216||",
   "stof": "Amoxicilline/clavulaanzuur",
   "omschrijving": "Bacteriële infecties – preparaat 8:1"
  },
- "7": {
+ "095774d9dcbc": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "095774d9dcbc",
+  "nr": 7,
+  "identiteit": "Flucloxacilline|Bacteriële infecties (o.a. impetigo, cellulitis)|Oraal|1|144||",
   "stof": "Flucloxacilline",
   "omschrijving": "Bacteriële infecties (o.a. impetigo, cellulitis)"
  },
- "8": {
+ "3b561d20d82d": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "3b561d20d82d",
+  "nr": 8,
+  "identiteit": "Flucloxacilline|Bacteriële infecties|Oraal|144|216||",
   "stof": "Flucloxacilline",
   "omschrijving": "Bacteriële infecties"
  },
- "9": {
+ "c1db0dd3f78d": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "c1db0dd3f78d",
+  "nr": 9,
+  "identiteit": "Flucloxacilline|Ernstige bacteriële infecties|Oraal|1|216||30",
   "stof": "Flucloxacilline",
   "omschrijving": "Ernstige bacteriële infecties"
  },
- "10": {
+ "53d906da4a9c": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "53d906da4a9c",
+  "nr": 10,
+  "identiteit": "Flucloxacilline|Ernstige bacteriële infecties|Oraal|1|216|30|",
   "stof": "Flucloxacilline",
   "omschrijving": "Ernstige bacteriële infecties"
  },
- "11": {
+ "648ac0c7f842": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "648ac0c7f842",
+  "nr": 11,
+  "identiteit": "Feneticilline|Niet-ernstige infecties|Oraal|1|24||",
   "stof": "Feneticilline",
   "omschrijving": "Niet-ernstige infecties"
  },
- "12": {
+ "1181df812c9d": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "1181df812c9d",
+  "nr": 12,
+  "identiteit": "Feneticilline|Niet-ernstige infecties|Oraal|24|120||",
   "stof": "Feneticilline",
   "omschrijving": "Niet-ernstige infecties"
  },
- "13": {
+ "f1d3622733e5": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "f1d3622733e5",
+  "nr": 13,
+  "identiteit": "Feneticilline|Niet-ernstige infecties|Oraal|120|216||",
   "stof": "Feneticilline",
   "omschrijving": "Niet-ernstige infecties"
  },
- "14": {
+ "be2e9fe15c0b": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "be2e9fe15c0b",
+  "nr": 14,
+  "identiteit": "Feneticilline|Matig ernstige infecties|Oraal|1|24||",
   "stof": "Feneticilline",
   "omschrijving": "Matig ernstige infecties"
  },
- "15": {
+ "3c70730977cb": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "3c70730977cb",
+  "nr": 15,
+  "identiteit": "Feneticilline|Matig ernstige infecties|Oraal|24|120||",
   "stof": "Feneticilline",
   "omschrijving": "Matig ernstige infecties"
  },
- "16": {
+ "1dd9370a8473": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "1dd9370a8473",
+  "nr": 16,
+  "identiteit": "Feneticilline|Matig ernstige infecties|Oraal|120|216||",
   "stof": "Feneticilline",
   "omschrijving": "Matig ernstige infecties"
  },
- "17": {
+ "a70e98ee5b47": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "a70e98ee5b47",
+  "nr": 17,
+  "identiteit": "Azitromycine|Bacteriële infecties|Oraal|1|216||",
   "stof": "Azitromycine",
   "omschrijving": "Bacteriële infecties"
  },
- "18": {
+ "6bf4af31bf2e": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "6bf4af31bf2e",
+  "nr": 18,
+  "identiteit": "Azitromycine|Streptokokkenfaryngitis|Oraal|1|216||",
   "stof": "Azitromycine",
   "omschrijving": "Streptokokkenfaryngitis"
  },
- "19": {
+ "4498af2b6025": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "4498af2b6025",
+  "nr": 19,
+  "identiteit": "Azitromycine|Erythema migrans / lymfocytoom|Oraal|1|216||",
   "stof": "Azitromycine",
   "omschrijving": "Erythema migrans / lymfocytoom"
  },
- "20": {
+ "54539c0fadd0": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "54539c0fadd0",
+  "nr": 20,
+  "identiteit": "Azitromycine|Profylaxe na tekenbeet (eenmalig)|Oraal|0|96||",
   "stof": "Azitromycine",
   "omschrijving": "Profylaxe na tekenbeet (eenmalig)"
  },
- "21": {
+ "b211e078480a": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "b211e078480a",
+  "nr": 21,
+  "identiteit": "Claritromycine|Bacteriële infecties|Oraal|1|216||",
   "stof": "Claritromycine",
   "omschrijving": "Bacteriële infecties"
  },
- "22": {
+ "9a0f0bb77960": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "9a0f0bb77960",
+  "nr": 22,
+  "identiteit": "Cotrimoxazol|Bacteriële infecties|Oraal|1|216||",
   "stof": "Cotrimoxazol",
   "omschrijving": "Bacteriële infecties"
  },
- "23": {
+ "ea3a37d8dc87": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "ea3a37d8dc87",
+  "nr": 23,
+  "identiteit": "Cotrimoxazol|Profylaxe recidiverende urineweg-/luchtweginfecties|Oraal|1|216||",
   "stof": "Cotrimoxazol",
   "omschrijving": "Profylaxe recidiverende urineweg-/luchtweginfecties"
  },
- "24": {
+ "c35c47b4afe7": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "c35c47b4afe7",
+  "nr": 24,
+  "identiteit": "Nitrofurantoïne|Ongecompliceerde urineweginfectie|Oraal|1|216||",
   "stof": "Nitrofurantoïne",
   "omschrijving": "Ongecompliceerde urineweginfectie"
  },
- "25": {
+ "a64febfebb8b": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "a64febfebb8b",
+  "nr": 25,
+  "identiteit": "Nitrofurantoïne|Ongecompliceerde urineweginfectie|Oraal|144|216||",
   "stof": "Nitrofurantoïne",
   "omschrijving": "Ongecompliceerde urineweginfectie"
  },
- "26": {
+ "8634762716d7": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "8634762716d7",
+  "nr": 26,
+  "identiteit": "Nitrofurantoïne|Profylaxe recidiverende urineweginfecties|Oraal|1|216||",
   "stof": "Nitrofurantoïne",
   "omschrijving": "Profylaxe recidiverende urineweginfecties"
  },
- "27": {
+ "0b859dfb665b": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "0b859dfb665b",
+  "nr": 27,
+  "identiteit": "Trimethoprim|Ongecompliceerde urineweginfectie|Oraal|3|60||",
   "stof": "Trimethoprim",
   "omschrijving": "Ongecompliceerde urineweginfectie"
  },
- "28": {
+ "3684ed45f847": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "3684ed45f847",
+  "nr": 28,
+  "identiteit": "Trimethoprim|Ongecompliceerde urineweginfectie|Oraal|60|144||",
   "stof": "Trimethoprim",
   "omschrijving": "Ongecompliceerde urineweginfectie"
  },
- "29": {
+ "22b48f7c76aa": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "22b48f7c76aa",
+  "nr": 29,
+  "identiteit": "Trimethoprim|Ongecompliceerde urineweginfectie|Oraal|144|216||",
   "stof": "Trimethoprim",
   "omschrijving": "Ongecompliceerde urineweginfectie"
  },
- "30": {
+ "18a630f1aa11": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "18a630f1aa11",
+  "nr": 30,
+  "identiteit": "Trimethoprim|Profylaxe recidiverende urineweginfecties|Oraal|0|60||",
   "stof": "Trimethoprim",
   "omschrijving": "Profylaxe recidiverende urineweginfecties"
  },
- "31": {
+ "935160d4569d": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "935160d4569d",
+  "nr": 31,
+  "identiteit": "Trimethoprim|Profylaxe recidiverende urineweginfecties|Oraal|60|144||",
   "stof": "Trimethoprim",
   "omschrijving": "Profylaxe recidiverende urineweginfecties"
  },
- "32": {
+ "3fedf57624ec": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "3fedf57624ec",
+  "nr": 32,
+  "identiteit": "Ondansetron|Acute gastro-enteritis met braken en dehydratie|Oraal|1|216||",
   "stof": "Ondansetron",
   "omschrijving": "Acute gastro-enteritis met braken en dehydratie"
  },
- "33": {
+ "c19eaff143f6": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "c19eaff143f6",
+  "nr": 33,
+  "identiteit": "Prednisolon|Astma-exacerbatie (status astmaticus)|Oraal|1|24||",
   "stof": "Prednisolon",
   "omschrijving": "Astma-exacerbatie (status astmaticus)"
  },
- "34": {
+ "b1c432e7b2fb": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "b1c432e7b2fb",
+  "nr": 34,
+  "identiteit": "Prednisolon|Astma-exacerbatie (status astmaticus)|Oraal|24|60||",
   "stof": "Prednisolon",
   "omschrijving": "Astma-exacerbatie (status astmaticus)"
  },
- "35": {
+ "714c0a2bf4b9": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "714c0a2bf4b9",
+  "nr": 35,
+  "identiteit": "Prednisolon|Astma-exacerbatie (status astmaticus)|Oraal|60|216||",
   "stof": "Prednisolon",
   "omschrijving": "Astma-exacerbatie (status astmaticus)"
  },
- "36": {
+ "5970f44fc0ae": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "5970f44fc0ae",
+  "nr": 36,
+  "identiteit": "Ibuprofen|Pijn, koorts, ontsteking|Oraal|3|144||",
   "stof": "Ibuprofen",
   "omschrijving": "Pijn, koorts, ontsteking"
  },
- "37": {
+ "87e39363626d": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "87e39363626d",
+  "nr": 37,
+  "identiteit": "Ibuprofen|Pijn, koorts, ontsteking|Rectaal|3|144||",
   "stof": "Ibuprofen",
   "omschrijving": "Pijn, koorts, ontsteking"
  },
- "38": {
+ "8f493e264f48": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "8f493e264f48",
+  "nr": 38,
+  "identiteit": "Paracetamol|Milde tot matige pijn; koorts|Oraal|1|216||",
   "stof": "Paracetamol",
   "omschrijving": "Milde tot matige pijn; koorts"
  },
- "39": {
+ "39f59449c61c": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "39f59449c61c",
+  "nr": 39,
+  "identiteit": "Paracetamol|Milde tot matige pijn; koorts|Rectaal|1|216|3|",
   "stof": "Paracetamol",
   "omschrijving": "Milde tot matige pijn; koorts"
  }

@@ -11,8 +11,8 @@ tabel; beide doseren op gewicht. Farmbot leidt de tabel daarom af (optie a):
      dus een wijziging daar werkt hier door.
   2. Per leeftijdspunt uit de TNO/LUMC-tabel neemt het script het mediane gewicht van meisjes en
      jongens. De dosis moet voor BEIDE gewichten binnen de grenzen vallen.
-  3. Kandidaten: elke sterkte uit sterktes_eerste_lijn.csv (zetpil/tablet: 1 stuk; drank: stappen
-     van 0,5 ml). Een kandidaat is geldig als
+  3. Kandidaten: elke sterkte uit sterktes_eerste_lijn.csv (zetpil/tablet: 1 stuk, en een halve
+     tablet als `halveren` = ja; drank: stappen van 0,5 ml). Een kandidaat is geldig als
        - mg/kg per gift tussen min en max ligt (lichtste én zwaarste mediaan),
        - de dosis niet boven het maximum per gift komt,
        - er een aantal giften per dag is (uit de toegestane set) waarbij het dagmaximum (per kg bij
@@ -32,9 +32,9 @@ doseertabel: python3 scripts/kinderformularium/valideer.py --tabel vaste_dosis "
 """
 
 import csv
-import hashlib
-import json
 from pathlib import Path
+
+import validatie
 
 ROOT = Path(__file__).resolve().parents[2]
 KF = ROOT / "data/kinderformularium"
@@ -90,6 +90,8 @@ def kandidaten(stof, vormen):
                 yield r["toedieningsvorm"], f"{fmt(mg)} mg/ml", mg * ml, ml
         else:
             yield r["toedieningsvorm"], f"{fmt(mg)} mg", mg, None
+            if r.get("halveren") == "ja":
+                yield r["toedieningsvorm"], f"{fmt(mg)} mg", mg / 2, "½"
 
 
 ZACHTE_ONDERGRENS = 0.9  # mag tot 10% onder het minimum per gift, alleen als niets binnen de range past
@@ -141,7 +143,7 @@ def leeftijd_label(van, tot):
 def vingerafdruk(r):
     velden = [k for k in KOLOMMEN if k not in ("nr", "status", "gevalideerd_door", "gevalideerd_op", "vingerafdruk",
                                                 "doseertabel_status")]
-    return hashlib.sha256("|".join(str(r[k]) for k in velden).encode("utf-8")).hexdigest()[:12]
+    return validatie.vingerafdruk(r, velden)
 
 
 def main():
@@ -181,7 +183,10 @@ def main():
                          waarschuwing=" ".join(w for w in (WAARSCHUWINGEN.get(stof), WAARSCHUWINGEN.get((stof, vorm))) if w))
                 if b:
                     _, _, sterkte, mg, ml, n, onder = b
-                    eenheid = f"{fmt(ml)} ml ({fmt(mg)} mg)" if ml else f"1 {vorm} {fmt(mg)} mg"
+                    if ml == "½":
+                        eenheid, ml = f"½ {vorm} {sterkte} ({fmt(mg)} mg)", None
+                    else:
+                        eenheid = f"{fmt(ml)} ml ({fmt(mg)} mg)" if ml else f"1 {vorm} {fmt(mg)} mg"
                     advies = f"{eenheid}, zo nodig max {n}x per dag"
                     if onder:
                         advies += (f" | LET OP: bij {fmt(g['zwaar'])} kg {fmt(mg / g['zwaar'])} mg/kg/gift, net onder "
@@ -196,18 +201,11 @@ def main():
                              mg_kg_per_gift="", mg_kg_per_dag_bij_max="")
                 uit.append(r)
 
-    validaties = {}
-    pad_val = KF / "validaties_vaste_dosis.json"
-    if pad_val.exists():
-        validaties = {int(k): v for k, v in json.loads(pad_val.read_text(encoding="utf-8")).items()}
     for i, r in enumerate(uit, 1):
         r["nr"] = i
         r["vingerafdruk"] = vingerafdruk(r)
-        r["status"], r["gevalideerd_door"], r["gevalideerd_op"] = "CONCEPT", "", ""
-        v = validaties.get(i)
-        if v:
-            r["gevalideerd_door"], r["gevalideerd_op"] = v["door"], v["op"]
-            r["status"] = "GEVALIDEERD" if v["vingerafdruk"] == r["vingerafdruk"] else "OPNIEUW VALIDEREN"
+    validatie.pas_toe(uit, KF / "validaties_vaste_dosis.json", validatie.IDENTITEIT["vaste_dosis"])
+    for r in uit:
         # Een vaste dosis is alleen bruikbaar als de bronregel in de doseertabel ook gevalideerd is.
         if r["status"] == "GEVALIDEERD" and r["doseertabel_status"] != "GEVALIDEERD":
             r["status"] = "BRONREGEL NIET GEVALIDEERD"

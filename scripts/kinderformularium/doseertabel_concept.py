@@ -11,8 +11,8 @@ kolom `bron_tekst`. Bestaat de bronregel niet (meer), dan stopt het script, zoda
 in het Kinderformularium niet ongemerkt blijft.
 
 Validatie: Farmbot rekent alleen met regels die de apotheker heeft gevalideerd. De validaties staan
-in VALIDATIE hieronder, per regelnummer, samen met een vingerafdruk (hash) van de inhoud van de
-regel op het moment van valideren. Verandert de regel daarna (door een aanpassing hier of doordat
+in validaties.json, gekoppeld aan een vingerafdruk (hash) van de inhoud van de regel op het moment
+van valideren (zie validatie.py). Verandert de regel daarna (door een aanpassing hier of doordat
 de tekst in het Kinderformularium wijzigt), dan klopt de vingerafdruk niet meer. De status wordt
 dan OPNIEUW VALIDEREN en Farmbot rekent er niet mee.
 
@@ -32,9 +32,10 @@ Begrippen:
 """
 
 import csv
-import hashlib
 import json
 from pathlib import Path
+
+import validatie
 
 ROOT = Path(__file__).resolve().parents[2]
 KF = ROOT / "data/kinderformularium"
@@ -205,9 +206,8 @@ REGELS = [
 ]
 
 
-# Validaties staan in data/kinderformularium/validaties.json:
-#   {"<nr>": {"door": ..., "op": "JJJJ-MM-DD", "vingerafdruk": ...}}
-# Een nieuwe validatie vastleggen: zie scripts/kinderformularium/valideer.py.
+# Validaties staan in data/kinderformularium/validaties.json, gekoppeld aan de vingerafdruk van de
+# regel (zie validatie.py). Een nieuwe validatie vastleggen: scripts/kinderformularium/valideer.py.
 VALIDATIE_BESTAND = KF / "validaties.json"
 
 # Velden die meetellen voor de vingerafdruk: alles wat de dosis of de bron bepaalt.
@@ -216,8 +216,7 @@ VINGERAFDRUK_VELDEN = [k for k in KOLOMMEN if k not in (
 
 
 def vingerafdruk(regel):
-    tekst = "|".join(str(regel[k]) for k in VINGERAFDRUK_VELDEN)
-    return hashlib.sha256(tekst.encode("utf-8")).hexdigest()[:12]
+    return validatie.vingerafdruk(regel, VINGERAFDRUK_VELDEN)
 
 
 def schrijf_excel(uit, pad, kolommen=None):
@@ -258,9 +257,6 @@ def schrijf_excel(uit, pad, kolommen=None):
 
 def main():
     ruw = json.loads((KF / "doseringen_ruw.json").read_text(encoding="utf-8"))
-    validaties = {}
-    if VALIDATIE_BESTAND.exists():
-        validaties = {int(k): v for k, v in json.loads(VALIDATIE_BESTAND.read_text(encoding="utf-8")).items()}
     uit = []
     for slug, kf_ind, route, doelgroep, v in REGELS:
         mono = ruw[slug]
@@ -275,17 +271,16 @@ def main():
             gew_min_kg=v.get("gew", ("", ""))[0], gew_max_kg=v.get("gew", ("", ""))[1],
             type=v["type"], dosis=v.get("dosis", ""), dosis_min=v.get("dmin", ""), dosis_max=v.get("dmax", ""),
             giften=v["giften"], max_per_gift_mg=v.get("max_gift", ""), max_per_dag_mg=v.get("max_dag", ""), max_per_dag_mg_kg=v.get("max_dag_kg", ""),
-            behandelduur=v.get("duur", ""), opmerking=v.get("opm", ""), afronden_0_5_ml="ja",
+            behandelduur=v.get("duur", ""), opmerking=v.get("opm", ""),
+            # Afronden op 0,5 ml alleen bij een range; bij een vaste dosis niet (besluit AG 13-12-2026).
+            afronden_0_5_ml="ja" if v.get("dmin", "") != "" and v.get("dmax", "") != "" else "nee",
             status="CONCEPT", gevalideerd_door="", gevalideerd_op="", vingerafdruk="",
             kf_url=mono["url"], kf_indicatie=b["indicatie"], kf_doelgroep=b["doelgroep"],
             bron_tekst=" // ".join(b["dosering"])))
         r = uit[-1]
         r["nr"] = len(uit)
         r["vingerafdruk"] = vingerafdruk(r)
-        val = validaties.get(r["nr"])
-        if val:
-            r["gevalideerd_door"], r["gevalideerd_op"] = val["door"], val["op"]
-            r["status"] = "GEVALIDEERD" if val["vingerafdruk"] == r["vingerafdruk"] else "OPNIEUW VALIDEREN"
+    validatie.pas_toe(uit, VALIDATIE_BESTAND, validatie.IDENTITEIT["doseertabel"])
     with open(KF / "doseertabel.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, KOLOMMEN)
         w.writeheader()

@@ -1,345 +1,394 @@
 {
- "1": {
+ "0dfa1dabec06": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "0dfa1dabec06",
+  "nr": 1,
+  "identiteit": "Paracetamol|Rectaal|zetpil|1|4",
   "stof": "Paracetamol",
-  "omschrijving": "zetpil 1 t/m 3 mnd"
+  "omschrijving": "zetpil 1 t/m 3 mnd: 1 zetpil 60 mg, zo nodig max 4x per dag"
  },
- "2": {
+ "2406d771e3e7": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "2406d771e3e7",
+  "nr": 2,
+  "identiteit": "Paracetamol|Rectaal|zetpil|4|9",
   "stof": "Paracetamol",
-  "omschrijving": "zetpil 4 t/m 8 mnd"
+  "omschrijving": "zetpil 4 t/m 8 mnd: 1 zetpil 120 mg, zo nodig max 3x per dag"
  },
- "3": {
+ "56298b2d7170": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "56298b2d7170",
+  "nr": 3,
+  "identiteit": "Paracetamol|Rectaal|zetpil|9|24",
   "stof": "Paracetamol",
-  "omschrijving": "zetpil 9 t/m 23 mnd"
+  "omschrijving": "zetpil 9 t/m 23 mnd: 1 zetpil 120 mg, zo nodig max 4x per dag"
  },
- "4": {
+ "64adca13c249": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "64adca13c249",
+  "nr": 4,
+  "identiteit": "Paracetamol|Rectaal|zetpil|24|48",
   "stof": "Paracetamol",
-  "omschrijving": "zetpil 2 t/m 3 jaar"
+  "omschrijving": "zetpil 2 t/m 3 jaar: 1 zetpil 240 mg, zo nodig max 3x per dag"
  },
- "5": {
+ "3321bbb88625": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "3321bbb88625",
+  "nr": 5,
+  "identiteit": "Paracetamol|Rectaal|zetpil|48|84",
   "stof": "Paracetamol",
-  "omschrijving": "zetpil 4 t/m 6 jaar"
+  "omschrijving": "zetpil 4 t/m 6 jaar: 1 zetpil 240 mg, zo nodig max 4x per dag"
  },
- "6": {
+ "27c1614cd884": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "27c1614cd884",
+  "nr": 6,
+  "identiteit": "Paracetamol|Rectaal|zetpil|84|96",
   "stof": "Paracetamol",
-  "omschrijving": "zetpil 7 jaar"
+  "omschrijving": "zetpil 7 jaar: 1 zetpil 240 mg, zo nodig max 4x per dag | LET OP: bij 24,5 kg 9,8 mg/kg/gift, net onder het minimum van 10 (max 10% eronder; geen sterkte past binnen de range)"
  },
- "7": {
+ "fd6841e49b0e": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "fd6841e49b0e",
+  "nr": 7,
+  "identiteit": "Paracetamol|Rectaal|zetpil|96|120",
   "stof": "Paracetamol",
-  "omschrijving": "zetpil 8 t/m 9 jaar"
+  "omschrijving": "zetpil 8 t/m 9 jaar: 1 zetpil 500 mg, zo nodig max 3x per dag"
  },
- "8": {
+ "36348f21bf82": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "36348f21bf82",
+  "nr": 8,
+  "identiteit": "Paracetamol|Rectaal|zetpil|120|156",
   "stof": "Paracetamol",
-  "omschrijving": "zetpil 10 t/m 12 jaar"
+  "omschrijving": "zetpil 10 t/m 12 jaar: 1 zetpil 500 mg, zo nodig max 4x per dag"
  },
- "9": {
+ "05fe0f30bea7": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "05fe0f30bea7",
+  "nr": 9,
+  "identiteit": "Paracetamol|Oraal|drank|1|2",
   "stof": "Paracetamol",
-  "omschrijving": "drank 1 mnd"
+  "omschrijving": "drank 1 mnd: 2 ml (48 mg), zo nodig max 4x per dag"
  },
- "10": {
+ "2301fa978a14": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "2301fa978a14",
+  "nr": 10,
+  "identiteit": "Paracetamol|Oraal|drank|2|3",
   "stof": "Paracetamol",
-  "omschrijving": "drank 2 mnd"
+  "omschrijving": "drank 2 mnd: 2,5 ml (60 mg), zo nodig max 4x per dag"
  },
- "11": {
+ "df09ec36b845": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "df09ec36b845",
+  "nr": 11,
+  "identiteit": "Paracetamol|Oraal|drank|3|4",
   "stof": "Paracetamol",
-  "omschrijving": "drank 3 mnd"
+  "omschrijving": "drank 3 mnd: 3 ml (72 mg), zo nodig max 4x per dag"
  },
- "12": {
+ "8013dc08ebcc": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "8013dc08ebcc",
+  "nr": 12,
+  "identiteit": "Paracetamol|Oraal|drank|4|6",
   "stof": "Paracetamol",
-  "omschrijving": "drank 4 t/m 5 mnd"
+  "omschrijving": "drank 4 t/m 5 mnd: 3,5 ml (84 mg), zo nodig max 4x per dag"
  },
- "13": {
+ "ee2d431632f1": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "ee2d431632f1",
+  "nr": 13,
+  "identiteit": "Paracetamol|Oraal|drank|6|9",
   "stof": "Paracetamol",
-  "omschrijving": "drank 6 t/m 8 mnd"
+  "omschrijving": "drank 6 t/m 8 mnd: 4 ml (96 mg), zo nodig max 4x per dag"
  },
- "14": {
+ "3ff0074fc20a": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "3ff0074fc20a",
+  "nr": 14,
+  "identiteit": "Paracetamol|Oraal|drank|9|12",
   "stof": "Paracetamol",
-  "omschrijving": "drank 9 t/m 11 mnd"
+  "omschrijving": "drank 9 t/m 11 mnd: 4,5 ml (108 mg), zo nodig max 4x per dag"
  },
- "15": {
+ "08b771ec01a8": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "08b771ec01a8",
+  "nr": 15,
+  "identiteit": "Paracetamol|Oraal|drank|12|18",
   "stof": "Paracetamol",
-  "omschrijving": "drank 12 t/m 17 mnd"
+  "omschrijving": "drank 12 t/m 17 mnd: 5 ml (120 mg), zo nodig max 4x per dag"
  },
- "16": {
+ "4d5ecfcf873f": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "4d5ecfcf873f",
+  "nr": 16,
+  "identiteit": "Paracetamol|Oraal|drank|18|24",
   "stof": "Paracetamol",
-  "omschrijving": "drank 18 t/m 23 mnd"
+  "omschrijving": "drank 18 t/m 23 mnd: 6 ml (144 mg), zo nodig max 4x per dag"
  },
- "17": {
+ "9104cfdb4465": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "9104cfdb4465",
+  "nr": 17,
+  "identiteit": "Paracetamol|Oraal|drank|24|36",
   "stof": "Paracetamol",
-  "omschrijving": "drank 2 jaar"
+  "omschrijving": "drank 2 jaar: 6,5 ml (156 mg), zo nodig max 4x per dag"
  },
- "18": {
+ "39c2d9e331e3": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "39c2d9e331e3",
+  "nr": 18,
+  "identiteit": "Paracetamol|Oraal|drank|36|48",
   "stof": "Paracetamol",
-  "omschrijving": "drank 3 jaar"
+  "omschrijving": "drank 3 jaar: 7,5 ml (180 mg), zo nodig max 4x per dag"
  },
- "19": {
+ "6efcc4403045": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "6efcc4403045",
+  "nr": 19,
+  "identiteit": "Paracetamol|Oraal|drank|48|60",
   "stof": "Paracetamol",
-  "omschrijving": "drank 4 jaar"
+  "omschrijving": "drank 4 jaar: 9 ml (216 mg), zo nodig max 4x per dag"
  },
- "20": {
+ "325f2a089947": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "325f2a089947",
+  "nr": 20,
+  "identiteit": "Paracetamol|Oraal|drank|60|72",
   "stof": "Paracetamol",
-  "omschrijving": "drank 5 jaar"
+  "omschrijving": "drank 5 jaar: 10 ml (240 mg), zo nodig max 4x per dag"
  },
- "21": {
+ "138cee0d43d9": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "138cee0d43d9",
+  "nr": 21,
+  "identiteit": "Paracetamol|Oraal|drank|72|84",
   "stof": "Paracetamol",
-  "omschrijving": "drank 6 jaar"
+  "omschrijving": "drank 6 jaar: 11,5 ml (276 mg), zo nodig max 4x per dag"
  },
- "22": {
+ "709ea9026254": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "709ea9026254",
+  "nr": 22,
+  "identiteit": "Paracetamol|Oraal|drank|84|96",
   "stof": "Paracetamol",
-  "omschrijving": "drank 7 jaar"
+  "omschrijving": "drank 7 jaar: 12,5 ml (300 mg), zo nodig max 4x per dag"
  },
- "23": {
+ "a58f96ce5e90": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "a58f96ce5e90",
+  "nr": 23,
+  "identiteit": "Paracetamol|Oraal|drank|96|108",
   "stof": "Paracetamol",
-  "omschrijving": "drank 8 jaar"
+  "omschrijving": "drank 8 jaar: 14 ml (336 mg), zo nodig max 4x per dag"
  },
- "24": {
+ "7076dfc40b1a": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "7076dfc40b1a",
+  "nr": 24,
+  "identiteit": "Paracetamol|Oraal|drank|108|120",
   "stof": "Paracetamol",
-  "omschrijving": "drank 9 jaar"
+  "omschrijving": "drank 9 jaar: 15,5 ml (372 mg), zo nodig max 4x per dag"
  },
- "25": {
+ "ceab5a268816": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "ceab5a268816",
+  "nr": 25,
+  "identiteit": "Paracetamol|Oraal|drank|120|132",
   "stof": "Paracetamol",
-  "omschrijving": "drank 10 jaar"
+  "omschrijving": "drank 10 jaar: 17,5 ml (420 mg), zo nodig max 4x per dag"
  },
- "26": {
+ "1fcd45e235c4": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "1fcd45e235c4",
+  "nr": 26,
+  "identiteit": "Paracetamol|Oraal|drank|132|144",
   "stof": "Paracetamol",
-  "omschrijving": "drank 11 jaar"
+  "omschrijving": "drank 11 jaar: 20 ml (480 mg), zo nodig max 4x per dag"
  },
- "27": {
+ "1ddd61b90d6c": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "1ddd61b90d6c",
+  "nr": 27,
+  "identiteit": "Paracetamol|Oraal|drank|144|156",
   "stof": "Paracetamol",
-  "omschrijving": "drank 12 jaar"
+  "omschrijving": "drank 12 jaar: 22 ml (528 mg), zo nodig max 4x per dag"
  },
- "28": {
+ "80859cfa15b1": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "80859cfa15b1",
+  "nr": 28,
+  "identiteit": "Paracetamol|Oraal|tablet|1|120",
   "stof": "Paracetamol",
-  "omschrijving": "tablet 1 mnd t/m 9 jaar"
+  "omschrijving": "tablet 1 mnd t/m 9 jaar: GEEN passende tablet: doseer op gewicht of kies een andere vorm"
  },
- "29": {
+ "fa347487c723": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "fa347487c723",
+  "nr": 29,
+  "identiteit": "Paracetamol|Oraal|tablet|120|156",
   "stof": "Paracetamol",
-  "omschrijving": "tablet 10 t/m 12 jaar"
+  "omschrijving": "tablet 10 t/m 12 jaar: 1 tablet 500 mg, zo nodig max 4x per dag"
  },
- "30": {
+ "b8f3a7144374": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "b8f3a7144374",
+  "nr": 30,
+  "identiteit": "Ibuprofen|Oraal|drank|3|5",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 3 t/m 4 mnd"
+  "omschrijving": "drank 3 t/m 4 mnd: 2,5 ml (50 mg), zo nodig max 3x per dag"
  },
- "31": {
+ "7d5a676b3c6c": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "7d5a676b3c6c",
+  "nr": 31,
+  "identiteit": "Ibuprofen|Oraal|drank|5|9",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 5 t/m 8 mnd"
+  "omschrijving": "drank 5 t/m 8 mnd: 3 ml (60 mg), zo nodig max 3x per dag"
  },
- "32": {
+ "842c37e9996a": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "842c37e9996a",
+  "nr": 32,
+  "identiteit": "Ibuprofen|Oraal|drank|9|12",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 9 t/m 11 mnd"
+  "omschrijving": "drank 9 t/m 11 mnd: 3,5 ml (70 mg), zo nodig max 3x per dag"
  },
- "33": {
+ "b9972f76559d": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "b9972f76559d",
+  "nr": 33,
+  "identiteit": "Ibuprofen|Oraal|drank|12|18",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 12 t/m 17 mnd"
+  "omschrijving": "drank 12 t/m 17 mnd: 4 ml (80 mg), zo nodig max 3x per dag"
  },
- "34": {
+ "fde3f3f508d4": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "fde3f3f508d4",
+  "nr": 34,
+  "identiteit": "Ibuprofen|Oraal|drank|18|24",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 18 t/m 23 mnd"
+  "omschrijving": "drank 18 t/m 23 mnd: 5 ml (100 mg), zo nodig max 3x per dag"
  },
- "35": {
+ "6918430ee039": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "6918430ee039",
+  "nr": 35,
+  "identiteit": "Ibuprofen|Oraal|drank|24|36",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 2 jaar"
+  "omschrijving": "drank 2 jaar: 5,5 ml (110 mg), zo nodig max 3x per dag"
  },
- "36": {
+ "5515c88abcfe": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "5515c88abcfe",
+  "nr": 36,
+  "identiteit": "Ibuprofen|Oraal|drank|36|48",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 3 jaar"
+  "omschrijving": "drank 3 jaar: 6,5 ml (130 mg), zo nodig max 3x per dag"
  },
- "37": {
+ "c1a3e770c000": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "c1a3e770c000",
+  "nr": 37,
+  "identiteit": "Ibuprofen|Oraal|drank|48|60",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 4 jaar"
+  "omschrijving": "drank 4 jaar: 7 ml (140 mg), zo nodig max 3x per dag"
  },
- "38": {
+ "f01d6dc3b69b": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "f01d6dc3b69b",
+  "nr": 38,
+  "identiteit": "Ibuprofen|Oraal|drank|60|72",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 5 jaar"
+  "omschrijving": "drank 5 jaar: 8 ml (160 mg), zo nodig max 3x per dag"
  },
- "39": {
+ "2b39c1d53e82": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "2b39c1d53e82",
+  "nr": 39,
+  "identiteit": "Ibuprofen|Oraal|drank|72|84",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 6 jaar"
+  "omschrijving": "drank 6 jaar: 9 ml (180 mg), zo nodig max 3x per dag"
  },
- "40": {
+ "ecd085dcd893": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "ecd085dcd893",
+  "nr": 40,
+  "identiteit": "Ibuprofen|Oraal|drank|84|96",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 7 jaar"
+  "omschrijving": "drank 7 jaar: 10,5 ml (210 mg), zo nodig max 3x per dag"
  },
- "41": {
+ "ed6d643bee6d": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "ed6d643bee6d",
+  "nr": 41,
+  "identiteit": "Ibuprofen|Oraal|drank|96|108",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 8 jaar"
+  "omschrijving": "drank 8 jaar: 11,5 ml (230 mg), zo nodig max 3x per dag"
  },
- "42": {
+ "a3a149624dba": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "a3a149624dba",
+  "nr": 42,
+  "identiteit": "Ibuprofen|Oraal|drank|108|120",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 9 jaar"
+  "omschrijving": "drank 9 jaar: 12,5 ml (250 mg), zo nodig max 3x per dag"
  },
- "43": {
+ "c0eafd27f450": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "c0eafd27f450",
+  "nr": 43,
+  "identiteit": "Ibuprofen|Oraal|drank|120|132",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 10 jaar"
+  "omschrijving": "drank 10 jaar: 14,5 ml (290 mg), zo nodig max 3x per dag"
  },
- "44": {
+ "191149fdc199": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "191149fdc199",
+  "nr": 44,
+  "identiteit": "Ibuprofen|Oraal|drank|132|144",
   "stof": "Ibuprofen",
-  "omschrijving": "drank 11 jaar"
+  "omschrijving": "drank 11 jaar: 16 ml (320 mg), zo nodig max 3x per dag"
  },
- "45": {
+ "e3dcdfa164fe": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "e3dcdfa164fe",
+  "nr": 45,
+  "identiteit": "Ibuprofen|Oraal|tablet|3|72",
   "stof": "Ibuprofen",
-  "omschrijving": "tablet 3 mnd t/m 5 jaar"
+  "omschrijving": "tablet 3 mnd t/m 5 jaar: GEEN passende tablet: doseer op gewicht of kies een andere vorm"
  },
- "46": {
+ "f4f234607355": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "f4f234607355",
+  "nr": 46,
+  "identiteit": "Ibuprofen|Oraal|tablet|72|96",
   "stof": "Ibuprofen",
-  "omschrijving": "tablet 6 t/m 7 jaar"
+  "omschrijving": "tablet 6 t/m 7 jaar: 1 tablet 200 mg, zo nodig max 3x per dag"
  },
- "47": {
+ "6141e50ab0d7": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "6141e50ab0d7",
+  "nr": 47,
+  "identiteit": "Ibuprofen|Oraal|tablet|96|108",
   "stof": "Ibuprofen",
-  "omschrijving": "tablet 8 jaar"
+  "omschrijving": "tablet 8 jaar: 1 tablet 200 mg, zo nodig max 4x per dag"
  },
- "48": {
+ "ab5ae54a7f18": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "ab5ae54a7f18",
+  "nr": 48,
+  "identiteit": "Ibuprofen|Oraal|tablet|108|120",
   "stof": "Ibuprofen",
-  "omschrijving": "tablet 9 jaar"
+  "omschrijving": "tablet 9 jaar: 1 tablet 200 mg, zo nodig max 4x per dag | LET OP: bij 30 kg 6,7 mg/kg/gift, net onder het minimum van 7 (max 10% eronder; geen sterkte past binnen de range)"
  },
- "49": {
+ "6c9ac2eec5c3": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "6c9ac2eec5c3",
+  "nr": 49,
+  "identiteit": "Ibuprofen|Oraal|tablet|120|144",
   "stof": "Ibuprofen",
-  "omschrijving": "tablet 10 t/m 11 jaar"
+  "omschrijving": "tablet 10 t/m 11 jaar: GEEN passende tablet: doseer op gewicht of kies een andere vorm"
  }
 }

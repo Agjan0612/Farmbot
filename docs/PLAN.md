@@ -136,8 +136,13 @@ een kopieerbare etikettekst of notitie. De hele lijst is te exporteren als werkl
 - Zoeken kan op omschrijving (bijvoorbeeld `esomeprazol 20mg`, alle woorden moeten voorkomen) en
   waarschijnlijk ook op artikelnummer of KNMP-nummer.
 - Per artikel toont het portaal: artikelnummer, status (**P** = preferent bij één of meer
-  verzekeraars), omschrijving, pictogram "er zijn alternatieven", inhoud, **voorraad (rode N = niet
-  leverbaar)**, categorie, leverancier, **KNMP-nummer (= ZI-nummer)** en **verwachte leverdatum**.
+  verzekeraars), omschrijving, pictogram "er zijn alternatieven", inhoud, **voorraad (groene J =
+  leverbaar, rode N = niet leverbaar; bevestigd 13-12-2026)**, categorie, leverancier, **KNMP-nummer (= ZI-nummer)** en **verwachte leverdatum**.
+- Let op: in de legenda betekent een **N in de kolom Status** "nieuw in het assortiment". Dat is iets
+  anders dan de N in de kolom Voorraad.
+- Zoekopties: "Zoek ook bij Holland Pharma", "Alleen voorkeurs artikelen" en "Zoek binnen
+  resultaten". Een andere waarde dan J of N bij Voorraad behandelt Farmbot als onbekend (niet als
+  leverbaar).
 - Elke zoekopdracht heeft een knop **"Excel versie"**. Farmbot leest bij voorkeur dat bestand in
   plaats van de webpagina: gestructureerde data, dus betrouwbaarder.
 - De P-status zegt niet bij **welke** verzekeraar het product preferent is. In de Excel-versie
@@ -206,7 +211,8 @@ veilig kan. Een 0,5 ml-stap (de dichtstbijzijnde omlaag of omhoog) geldt als vei
 2. de maximale dosis per gift en per dag niet wordt overschreden;
 3. de afwijking ten opzichte van de berekende dosis maximaal 10% is;
 4. afronden voor deze stof is toegestaan in de doseertabel. De apotheker kan het per stof
-   uitzetten.
+   uitzetten. **Noemt de doseertabel een vaste dosis (geen range), dan rondt Farmbot niet af**
+   (besloten 13-12-2026). Dat geldt ook voor één waarde per kg, zoals azitromycine 10 mg/kg/dag.
 
 Voldoen beide stappen, dan kiest Farmbot de dichtstbijzijnde (bij gelijke afstand de lagere).
 Voldoet geen van beide, dan meldt Farmbot dat afronden niet veilig is en waarom. Het etiket toont
@@ -427,7 +433,7 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
      mg/kg-grenzen van het Kinderformularium, het mediane gewicht (TNO/LUMC) en de beschikbare
      sterktes (`data/kinderformularium/sterktes_eerste_lijn.csv`, o.a. paracetamolzetpil 60 mg).
      Script: `scripts/kinderformularium/vaste_dosis_per_leeftijd.py`, uitvoer
-     `vaste_dosis_per_leeftijd.xlsx` (49 conceptregels).
+     `vaste_dosis_per_leeftijd.xlsx` (nu 52 regels).
    - **Het maximum is hard, het minimum is zacht.** Als niets binnen de range past, mag de dosis tot
      10% onder het minimum, met de markering LET OP. Zo krijgt bijvoorbeeld ook een kind van 7 jaar
      een zetpil (240 mg).
@@ -437,10 +443,11 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    ✅ Alle 49 regels met vaste dosis per leeftijd gevalideerd op 13-12-2026
    (`validaties_vaste_dosis.json`). Een vaste dosis is alleen bruikbaar als de bronregel in de
    doseertabel ook gevalideerd is.
-   ⏳ Bevestigen: de sterktes 120/240/500/1000 mg zetpil en 500 mg tablet.
+   ✅ Sterktes bevestigd: zetpil 60, 120, 240, 500 en 1000 mg; tablet 500 mg, ook als halve tablet
+   (250 mg). ⏳ 4 nieuwe regels voor de halve tablet paracetamol valideren.
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
-   kan (regels in §4.2). ⏳ Nog bevestigen: de grens van 10% afwijking, en hoe de bandbreedte
-   werkt als het Kinderformularium één vaste dosis noemt in plaats van een bereik.
+   kan (regels in §4.2). ✅ Bevestigd 13-12-2026: maximaal 10% afwijking; bij een vaste dosis (geen
+   range in de doseertabel) wordt niet afgerond.
 
 **Organisatie en IT**
 8. ✅ Akkoord van de Apothekersgroep / IT voor hosting en het gebruik van de Claude API.
