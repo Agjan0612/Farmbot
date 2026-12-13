@@ -235,11 +235,14 @@ Welke route het wordt, bepalen we in week 1 aan de hand van hoe het portaal in e
 - Een dagelijkse controle test of inloggen en zoeken nog werken. Zo niet, dan krijgt de beheerder
   een melding en toont de module dat de leverbaarheid tijdelijk niet live is.
 
+**Bekend**
+- Inloggen gaat met gebruikersnaam en wachtwoord.
+- Elke apotheek heeft een eigen account, maar de leverbaarheid in het portaal is voor alle
+  apotheken gelijk. Farmbot gebruikt daarom **één account** voor de leverbaarheid. Dat geldt voor
+  alle apotheken en je hoeft in Farmbot niet te kiezen voor welke apotheek je werkt.
+
 **Nog uit te zoeken (week 1)**
-- Het adres van het portaal en hoe inloggen werkt: gebruikersnaam en wachtwoord,
-  tweestapsverificatie, captcha?
-- Geldt de leverbaarheid per klantnummer of distributiecentrum? Dan heeft elke apotheek eigen
-  inloggegevens nodig en kies je in Farmbot voor welke apotheek je werkt.
+- Het adres van het portaal.
 - Hoe je zoekt (ZI-nummer, artikelnaam of HPK) en welke informatie er per artikel staat (status,
   verwachte leverdatum, alternatieven).
 
@@ -313,9 +316,9 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
 
 **Nieuw, voor de groothandelskoppeling**
 
-12. ⏳ Het adres van het portaal en hoe inloggen werkt (wachtwoord, tweestapsverificatie, captcha?).
-13. ⏳ Eén account voor alle apotheken, of per apotheek een eigen klantnummer en inlog? Verschilt
-    de leverbaarheid per apotheek?
+12. ⏳ Het adres van het portaal. Inloggen: ✅ gebruikersnaam en wachtwoord.
+13. ✅ Elke apotheek heeft een eigen account, maar de leverbaarheid is overal gelijk. Farmbot
+    gebruikt één account.
 14. ⏳ De inloggegevens zelf: niet via de chat, maar als geheime instelling op de server. Dat
     regelen we samen zodra de hosting staat.
 
@@ -338,7 +341,6 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
 | Risico | Gevolg | Maatregel |
 |---|---|---|
 | Groothandelsportaal verandert of blokkeert automatische toegang | Leverbaarheid tijdelijk niet live | Dagelijkse controle met melding, beperkte bevraging met cache, apart account, Playwright als terugval |
-| Tweestapsverificatie of captcha op het portaal | Automatisch inloggen lastig | In week 1 uitzoeken; zo nodig een sessie die de apotheker periodiek zelf vernieuwt |
 | Fout in doseertabel | Patiëntveiligheid | Alleen gevalideerde middelen, vier-ogen, testgevallen, controledatum |
 | AI leest een foto verkeerd | Verkeerd advies | De gebruiker bevestigt de gelezen lijst altijd vóór de berekening |
 | Patiëntgegevens in uploads | AVG-incident | Weglakken in de browser, DPA, geen opslag van uploads |
