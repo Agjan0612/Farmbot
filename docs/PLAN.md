@@ -230,6 +230,19 @@ Suggestie etiket: 3 maal daags 5 ml (= 250 mg)
 ```
 _(Rekenvoorbeeld met de conceptregel uit de doseertabel; nog niet gevalideerd.)_
 
+**Paracetamol (en mogelijk ibuprofen): vaste dosis per leeftijd (13-12-2026).** In de eerste lijn
+werken we bij paracetamol meestal met een vaste dosis per leeftijdscategorie, niet met mg/kg. Het
+Kinderformularium geeft alleen mg/kg (oraal 10–15 mg/kg/dosis, rectaal 10–20 mg/kg/dosis, max
+60 mg/kg/dag en 4 g/dag). Farmbot krijgt daarom een tweede soort regel in de doseertabel:
+- **type `vast_per_leeftijd`:** leeftijdscategorie → toedieningsvorm en sterkte (zetpil 120/240/500
+  mg, drank 24 mg/ml, tablet 500 mg) → dosis per gift en giften per dag. De bron van deze tabel
+  staat nog open (zie §9, punt 7c). Getallen komen pas in de tabel als de bron vastligt.
+- **Controle tegen het Kinderformularium:** Farmbot rekent de vaste dosis om naar mg/kg met het
+  bekende of het geschatte gewicht (TNO/LUMC). Dat is precies waar het NKFK de gewichtstabel voor
+  bedoeld heeft. Valt de vaste dosis buiten 10–15 (oraal) of 10–20 (rectaal) mg/kg/dosis of boven
+  60 mg/kg/dag, dan geeft Farmbot een waarschuwing. Bij een bekend gewicht dat sterk afwijkt van
+  de mediaan (bijvoorbeeld een klein of groot kind) is dat het moment om toch per kg te doseren.
+
 **Belangrijk:** deze module is een hulpmiddel bij het Kinderformularium en vraagt de meeste
 zorgvuldigheid (zie §7). Er staan alleen middelen in die de projectapotheker heeft gevalideerd. Bij
 een onbekend middel verwijst Farmbot naar het Kinderformularium en rekent het zelf niets uit.
@@ -402,6 +415,9 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    van het geschatte gewicht, duidelijk gemarkeerd als GESCHAT.
 7b. ⏳ **Doseertabel valideren:** `data/kinderformularium/doseertabel_ter_validatie.xlsx`
    (39 conceptregels, 13 stoffen).
+7c. ⏳ **Paracetamol vaste dosis per leeftijd:** welke tabel gebruiken we als bron? Bijvoorbeeld
+   de NHG-Standaard Kinderen met koorts, de bijsluiter/SmPC van de producten die we voeren, of een
+   eigen AG-tabel. Daarna: dezelfde aanpak voor ibuprofen?
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
    kan (regels in §4.2). ⏳ Nog bevestigen: de grens van 10% afwijking, en hoe de bandbreedte
    werkt als het Kinderformularium één vaste dosis noemt in plaats van een bereik.
