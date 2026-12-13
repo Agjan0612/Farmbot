@@ -109,7 +109,10 @@ toegestaan alternatief.
    Waarschuwing bij oudere patiënten of slechte handfunctie.
 4. Is er een **ander preferent of toegestaan** product van dezelfde stof?
 5. Valt de situatie onder de **uitzonderingsregel van de verzekeraar** voor niet-leverbaarheid?
-   Dan mag een niet-preferent merk, met de bijbehorende declaratie of documentatie.
+   Dan mag een niet-preferent merk, met de bijbehorende declaratie of documentatie. Dat geldt voor
+   Zilveren Kruis ("Logistieke Noodzaak", eventueel aangewezen vervanger) en VGZ (voorgaand
+   preferent middel of goedkoopste uit de Z-index). **Bij Menzis wordt deze stap altijd
+   overgeslagen**, ook als het middel op de Menzis-lijst leveringsproblemen staat.
 6. Geen van de vorige stappen lukt: **overleg met de voorschrijver**. Farmbot stelt de tekst voor
    het verzoek op. Uitwijken naar een andere werkzame stof valt bewust buiten deze module.
 
@@ -342,10 +345,10 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    in Sanday heeft.
 
 **Kennis en afspraken**
-5. 🟡 Regels bij niet-leverbaarheid: Zilveren Kruis en VGZ uitgezocht uit hun eigen documenten.
-   Menzis: interne afspraak "nooit afwijken" (uitwijken naar andere sterkte, vorm of stof).
-   **Open vraag:** Menzis publiceert een lijst leveringsproblemen waarop staat dat je voor die
-   middelen een andere generieke variant mag leveren. Geldt de interne afspraak ook dan?
+5. ✅ Regels bij niet-leverbaarheid: Zilveren Kruis en VGZ uitgezocht uit hun eigen documenten
+   (`data/preferentie/README.md`). Menzis: nooit uitwijken naar een ander merk, ook niet bij
+   middelen op de Menzis-lijst leveringsproblemen. Alleen een andere sterkte, vorm of stof van een
+   preferent middel.
 6. ⏳ De top 15–25 kindermiddelen en indicaties die jullie het vaakst zien. Validatie: de
    projectapotheker ✅.
 7. ⏳ Welke afronding gebruiken jullie bij drankjes (op 0,1 ml, 0,25 ml of 0,5 ml, of per
