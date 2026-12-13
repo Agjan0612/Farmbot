@@ -349,8 +349,9 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    (`data/preferentie/README.md`). Menzis: nooit uitwijken naar een ander merk, ook niet bij
    middelen op de Menzis-lijst leveringsproblemen. Alleen een andere sterkte, vorm of stof van een
    preferent middel.
-6. ⏳ De top 15–25 kindermiddelen en indicaties die jullie het vaakst zien. Validatie: de
-   projectapotheker ✅.
+6. 🟡 Kindermiddelen: ✅ bepaald uit 3 maanden verstrekkingen (`docs/kinderdosering-focuslijst.md`):
+   13 stoffen met prioriteit 1, 11 met prioriteit 2. ⏳ Nog per stof de indicaties vaststellen.
+   Validatie: de projectapotheker ✅.
 7. ⏳ Welke afronding gebruiken jullie bij drankjes (op 0,1 ml, 0,25 ml of 0,5 ml, of per
    doseerspuit)?
 
