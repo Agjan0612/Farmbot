@@ -1,6 +1,7 @@
 # Farmbot: de vraagbaak voor de apotheek
 
-**Projectplan, versie 0.1 (13 december 2026)**
+**Projectplan, versie 0.2 (13 december 2026)**
+_Wijzigingen 0.2: directe groothandelskoppeling, pilot door de projectapotheker, standpunt kinderdosering (§4.2, §6, §7, §8, §9, §11)._
 Doel: binnen 2–3 weken een eerste werkende versie in één apotheek gebruiken.
 
 ---
@@ -93,7 +94,7 @@ toegestaan alternatief.
 | Bron | Waarvoor | Toegang |
 |---|---|---|
 | Preferentielijsten per verzekeraar | Welk merk is preferent, per stof en sterkte | Periodieke import (Excel/PDF) door beheerder |
-| Groothandel (Mosadex) | Actuele leverbaarheid per artikel | Zie §6, start met export of plakken |
+| Groothandel (Mosadex) | Actuele leverbaarheid per artikel | Live, automatisch via de groothandelswebsite (zie §6) |
 | Productgegevens (G-Standaard via Sanday-export) | Sterktes, deelbaarheid of breukstreep, toedieningsvorm, ZI/HPK | Export of beheertabel |
 | Regels per verzekeraar bij niet-leverbaarheid | Wat mag je bij een tekort, en hoe declareer of documenteer je | Beheertabel, opgesteld door apotheker |
 | Farmanco (KNMP) | Bekende tekorten en verwachte leverdatum | Ter info, link |
@@ -149,9 +150,9 @@ Berekening: 40 × 14 = 560 mg/dag → 187 mg per gift → 3,7 ml per gift
 Etiket: 3 maal daags 3,7 ml (= 185 mg)
 ```
 
-**Belangrijk:** deze module heeft het hoogste veiligheids- en regelgevingsrisico (zie §7). Er
-staan alleen middelen in die een apotheker in de tabel heeft gevalideerd. Bij een onbekend middel
-verwijst Farmbot naar het Kinderformularium en rekent het zelf niets uit.
+**Belangrijk:** deze module is een hulpmiddel bij het Kinderformularium en vraagt de meeste
+zorgvuldigheid (zie §7). Er staan alleen middelen in die de projectapotheker heeft gevalideerd. Bij
+een onbekend middel verwijst Farmbot naar het Kinderformularium en rekent het zelf niets uit.
 
 ### 4.3 Overbrugging herhaalservice
 
@@ -184,8 +185,9 @@ de wijziging in het herhaalprofiel in Sanday.
 | Rekenmodules | Losse TypeScript-functies met unit tests per module | Voorspelbaar, testbaar, geen AI |
 | AI | Claude API (vision voor foto's, chat met tools die de modules aanroepen) | Foto's lezen, vrije tekst begrijpen, doorverwijzen |
 | Data | Database (Postgres, bijvoorbeeld Supabase, EU-regio) voor tabellen, ideeënbus en gebruikslog | Beheerbaar via een beheerscherm |
-| Inloggen | Microsoft-account (Entra ID) van de Apothekersgroep | Alleen eigen medewerkers, geen apart wachtwoord |
-| Hosting | EU-hosting (Vercel EU of Azure) | AVG |
+| Groothandelskoppeling | Op de server: inloggen op het portaal en de eigen dataverzoeken van de site gebruiken; Playwright (onzichtbare browser) als terugval | Live leverbaarheid zonder handwerk (zie §6) |
+| Inloggen | Microsoft-account (Entra ID) van de Apothekersgroep | Alleen eigen medewerkers, geen apart wachtwoord; werkt vanaf elke laptop, ook in andere apotheken |
+| Hosting | EU-hosting (Vercel EU of Azure), akkoord van de Apothekersgroep/IT | AVG |
 
 **Module-anatomie** (zo voeg je later een idee toe):
 ```
@@ -205,17 +207,41 @@ voor één apotheek.
 
 ---
 
-## 6. Toegang tot de groothandel: aanpak in stappen
+## 6. Toegang tot de groothandel: directe koppeling
 
-Geef inloggegevens **niet** in een chat. Zet ze later als geheime instelling op de server.
+**Besluit:** Mosadex biedt geen API of export, en handmatig knippen en plakken door assistenten valt
+af. Farmbot haalt de actuele leverbaarheid daarom zelf rechtstreeks op van de groothandelswebsite,
+met de inlog van de apotheek.
 
-1. **Week 1–3 (MVP):** de assistent plakt of uploadt de beschikbaarheid (export, of een screenshot
-   van de zoekresultaten). Claude leest die uit. Dat werkt meteen en is betrouwbaar.
-2. **Parallel:** vraag Mosadex of er een **API, datafeed of dagelijkse export** van leverbaarheid
-   is. Dat is de stabiele oplossing.
-3. **Alleen als 2 niet lukt:** automatisch inloggen en opzoeken met een headless browser. Doe dat
-   alleen na toestemming van Mosadex (gebruiksvoorwaarden), en houd er rekening mee dat het breekt
-   zodra de site verandert.
+**Hoe (slimste route eerst)**
+1. **De eigen dataverzoeken van de website gebruiken.** Moderne bestelportalen halen zoekresultaten
+   en leverbaarheid achter de schermen op als gestructureerde data (JSON). Farmbot logt in zoals een
+   gebruiker en vraagt daarna precies die data op. Dat is snel (een fractie van een seconde per
+   artikel), nauwkeurig en minder gevoelig voor wijzigingen in het uiterlijk van de site.
+2. **Terugval: een onzichtbare browser (Playwright) op de server** die inlogt, zoekt en de pagina
+   uitleest. Dat werkt altijd, maar is trager en gaat eerder stuk als de site verandert.
+
+Welke route het wordt, bepalen we in week 1 aan de hand van hoe het portaal in elkaar zit.
+
+**Afspraken rond de koppeling**
+- Inloggegevens komen nooit in een chat of in de code. Ze staan als versleutelde, geheime
+  instelling op de server.
+- Farmbot vraagt alleen op wat nodig is, op het moment dat het nodig is (per artikel op de lijst),
+  met een korte cache van ongeveer 15 minuten. Er komt geen massale bevraging. De belasting blijft
+  zo vergelijkbaar met een assistent die zelf zoekt, en het account loopt geen risico op blokkering.
+- Bij voorkeur een apart account voor Farmbot, zodat herkenbaar is welk verkeer van Farmbot komt.
+- Lees de gebruiksvoorwaarden van het portaal nog even na: het is jullie account dat op het spel
+  staat.
+- Een dagelijkse controle test of inloggen en zoeken nog werken. Zo niet, dan krijgt de beheerder
+  een melding en toont de module dat de leverbaarheid tijdelijk niet live is.
+
+**Nog uit te zoeken (week 1)**
+- Het adres van het portaal en hoe inloggen werkt: gebruikersnaam en wachtwoord,
+  tweestapsverificatie, captcha?
+- Geldt de leverbaarheid per klantnummer of distributiecentrum? Dan heeft elke apotheek eigen
+  inloggegevens nodig en kies je in Farmbot voor welke apotheek je werkt.
+- Hoe je zoekt (ZI-nummer, artikelnaam of HPK) en welke informatie er per artikel staat (status,
+  verwachte leverdatum, alternatieven).
 
 Voor de preferentielijsten geldt hetzelfde: begin met een periodieke import door de beheerder. Kijk
 daarnaast of Sanday of de G-Standaard de preferentie-informatie al bevat; dan is dat de beste bron.
@@ -228,11 +254,12 @@ daarnaast of Sanday of de G-Standaard de preferentie-informatie al bevat; dan is
   eerst een kader trekken of kolommen weglakken; alleen productregels gaan naar de AI. Voor de
   Claude API sluiten we een verwerkersovereenkomst (DPA) af en kiezen we zero data retention waar
   dat kan. Het gebruikslog bevat geen patiëntgegevens.
-- **Medisch hulpmiddel (MDR):** software die per patiënt een dosis berekent, valt mogelijk onder
-  de MDR (regel 11). Voor eigen gebruik binnen een zorginstelling bestaat een in-house-uitzondering
-  (art. 5 lid 5), met voorwaarden. **Actie:** laat vóór livegang van de kinderdosering toetsen
-  (kwaliteitsfunctionaris, KNMP of jurist) of en hoe dit onder de uitzondering valt. De nazendingen-
-  en overbruggingsmodules zijn logistiek en administratief en dragen dit risico veel minder.
+- **Kinderdosering (besloten):** de module is een hulpmiddel en een verlengstuk van het
+  Kinderformularium, dat nu al handmatig wordt geraadpleegd. Er komt geen MDR-registratie. De
+  apotheek blijft eindverantwoordelijk voor de genoteerde dosering en de berekening. De
+  projectapotheker beoordeelt en valideert de doseertabel en de uitkomsten. Farmbot toont daarom
+  altijd de bron (link naar de monografie) en de volledige berekening, zodat elke uitkomst naast
+  het Kinderformularium te leggen is.
 - **Validatie:** elke rekenmodule krijgt testgevallen die een apotheker heeft nagerekend en
   goedgekeurd. Na elke wijziging draaien alle tests opnieuw.
 - **Verantwoordelijkheid:** op elk resultaat staat "Voorstel – controle door apotheker vereist".
@@ -246,42 +273,51 @@ daarnaast of Sanday of de G-Standaard de preferentie-informatie al bevat; dan is
 
 | Week | Wat | Resultaat |
 |---|---|---|
-| **1** | Basis: website, inloggen, startscherm met clusters, module-structuur. **Overbrugging herhaalservice** (bijna puur rekenwerk). Doseertabel kinderdosering opstellen, door apotheker. | Overbrugging bruikbaar; skelet staat |
-| **2** | **Kinderdosering** (eerste 10–15 middelen, getest). **Nazendingen**: upload, uitlezen, bevestigen, beslisboom met geïmporteerde preferentielijst en geplakte groothandelsdata. | Drie modules testbaar |
-| **3** | Pilot in één apotheek met 2–4 gebruikers. Feedback verwerken, ideeënbus aan, chat-assistent die doorverwijst. Go/no-go met de apotheker. | In gebruik |
-| Daarna | Groothandelskoppeling (indien beschikbaar), meer kindermiddelen, nieuwe modules uit de ideeënbus, uitrol naar andere apotheken | |
+| **1** | Basis: website, inloggen, startscherm met clusters, module-structuur. **Groothandelskoppeling verkennen en bouwen**: proefversie die de leverbaarheid van één artikel live ophaalt. **Overbrugging herhaalservice** (bijna puur rekenwerk). Doseertabel kinderdosering opstellen door de projectapotheker. | Overbrugging bruikbaar; live leverbaarheid werkt voor één artikel |
+| **2** | **Kinderdosering** (eerste 10–15 middelen, getest). **Nazendingen**: upload, uitlezen, bevestigen, beslisboom met live leverbaarheid en geïmporteerde preferentielijst. | Drie modules testbaar |
+| **3** | Pilot: de projectapotheker test op de eigen laptop in meerdere apotheken, samen met de assistenten ter plekke. Feedback verwerken, ideeënbus aan, chat-assistent die doorverwijst. | In gebruik |
+| Daarna | Meer kindermiddelen, preferentie-informatie automatisch (Sanday/G-Standaard), nieuwe modules uit de ideeënbus, breder gebruik door assistenten | |
 
-**Realistische verwachting:** na 3 weken zijn de drie modules in gebruik in een pilot, met
-handmatige import van groothandel- en preferentiedata. Volledige automatische koppelingen komen
-daarna.
+**Realistische verwachting:** na 3 weken zijn de drie modules in gebruik in de pilot, met live
+leverbaarheid van de groothandel. De preferentielijsten worden voorlopig periodiek geïmporteerd
+door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inloggen afhandelt
+(bijvoorbeeld tweestapsverificatie). Dat wordt in week 1 duidelijk.
 
 ---
 
 ## 9. Wat ik nodig heb
 
 **Voorbeelden (geanonimiseerd)**
-1. 2–3 screenshots of exports van een nazendingenlijst zoals jullie die nu zien.
-2. Een screenshot of export van hoe leverbaarheid eruitziet op de groothandelssite.
-3. De preferentielijsten van de verzekeraars die bij jullie het meest voorkomen (welke zijn dat?).
-4. 3 uitgewerkte overbruggingscasussen zoals jullie ze nu doen, en welke velden het herhaalprofiel
+1. ⏳ 2–3 screenshots of exports van een nazendingenlijst zoals jullie die nu zien.
+2. ⏳ Screenshots van de zoekflow op de groothandelssite: inlogscherm, zoeken op een artikel en hoe
+   de leverbaarheid eruitziet.
+3. ⏳ De preferentielijsten van de verzekeraars die bij jullie het meest voorkomen (welke zijn dat?).
+4. ⏳ 3 uitgewerkte overbruggingscasussen zoals jullie ze nu doen, en welke velden het herhaalprofiel
    in Sanday heeft.
 
 **Kennis en afspraken**
-5. Jullie werkafspraken of werkinstructie bij niet-leverbaarheid: wat staan de verzekeraars toe en
+5. ⏳ Jullie werkafspraken of werkinstructie bij niet-leverbaarheid: wat staan de verzekeraars toe en
    hoe declareren of documenteren jullie dat?
-6. De top 15–25 kindermiddelen en indicaties die jullie het vaakst zien, en **welke apotheker de
-   doseertabel valideert**.
-7. Welke afronding gebruiken jullie bij drankjes (op 0,1 ml, 0,25 ml of 0,5 ml, of per
+6. ⏳ De top 15–25 kindermiddelen en indicaties die jullie het vaakst zien. Validatie: de
+   projectapotheker ✅.
+7. ⏳ Welke afronding gebruiken jullie bij drankjes (op 0,1 ml, 0,25 ml of 0,5 ml, of per
    doseerspuit)?
 
 **Organisatie en IT**
-8. Akkoord van de Apothekersgroep / IT voor hosting, inloggen met het Microsoft-account en het
-   gebruik van de Claude API (verwerkersovereenkomst).
-9. Contactpersoon bij Mosadex voor de vraag over een API of export.
-10. Pilotapotheek en 2–4 pilotgebruikers.
-11. Wie toetst de MDR-vraag voor de kinderdosering?
+8. ✅ Akkoord van de Apothekersgroep / IT voor hosting en het gebruik van de Claude API.
+9. ✅ Mosadex: geen contactpersoon, geen API of export. Besluit: directe koppeling met de
+   groothandelswebsite (zie §6).
+10. ✅ Pilot: de projectapotheker test vanaf de eigen laptop in meerdere apotheken.
+11. ✅ Kinderdosering: geen MDR-registratie; hulpmiddel bij het Kinderformularium, apotheek blijft
+    eindverantwoordelijk (zie §7).
 
----
+**Nieuw, voor de groothandelskoppeling**
+
+12. ⏳ Het adres van het portaal en hoe inloggen werkt (wachtwoord, tweestapsverificatie, captcha?).
+13. ⏳ Eén account voor alle apotheken, of per apotheek een eigen klantnummer en inlog? Verschilt
+    de leverbaarheid per apotheek?
+14. ⏳ De inloggegevens zelf: niet via de chat, maar als geheime instelling op de server. Dat
+    regelen we samen zodra de hosting staat.
 
 ## 10. Ideeën voor latere modules (backlog)
 
@@ -301,9 +337,9 @@ daarna.
 
 | Risico | Gevolg | Maatregel |
 |---|---|---|
-| Groothandelsdata niet automatisch beschikbaar | Handwerk blijft | MVP met plakken of upload; Mosadex parallel benaderen |
+| Groothandelsportaal verandert of blokkeert automatische toegang | Leverbaarheid tijdelijk niet live | Dagelijkse controle met melding, beperkte bevraging met cache, apart account, Playwright als terugval |
+| Tweestapsverificatie of captcha op het portaal | Automatisch inloggen lastig | In week 1 uitzoeken; zo nodig een sessie die de apotheker periodiek zelf vernieuwt |
 | Fout in doseertabel | Patiëntveiligheid | Alleen gevalideerde middelen, vier-ogen, testgevallen, controledatum |
 | AI leest een foto verkeerd | Verkeerd advies | De gebruiker bevestigt de gelezen lijst altijd vóór de berekening |
-| MDR-status onduidelijk | Kinderdosering kan niet live | Vroeg laten toetsen; overige modules gaan wel door |
 | Patiëntgegevens in uploads | AVG-incident | Weglakken in de browser, DPA, geen opslag van uploads |
 | Te veel tegelijk willen | Niets af in 3 weken | Strikt drie modules, rest naar de ideeënbus |
