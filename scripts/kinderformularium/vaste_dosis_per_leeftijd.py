@@ -17,6 +17,8 @@ tabel; beide doseren op gewicht. Farmbot leidt de tabel daarom af (optie a):
        - de dosis niet boven het maximum per gift komt,
        - er een aantal giften per dag is (uit de toegestane set) waarbij het dagmaximum (per kg bij
          het lichtste gewicht, en absoluut) niet wordt overschreden.
+     Paracetamol oraal: past binnen de KF-range (10-15 mg/kg/gift) niets, dan geldt de NHG-grens:
+     tot 20 mg/kg/gift bij max 3 giften per dag (gemarkeerd met NHG-GRENS; besluit AG 13-12-2026).
      Het minimum is zacht: past er binnen de range niets, dan mag de dosis tot 10% onder het
      minimum per gift (gemarkeerd met LET OP). Het maximum is altijd hard.
   4. Keuze: de geldige kandidaat met mg/kg per gift (bij het gemiddelde van beide medianen) het
@@ -46,6 +48,13 @@ PRODUCTEN = [
     ("paracetamol", "Oraal", 38, ["drank", "tablet"], (3, 4), 1, 13 * 12),
     ("ibuprofen", "Oraal", 36, ["drank", "tablet"], (3, 4), 3, 12 * 12),
 ]
+
+# Ruimere bovengrens per gift als binnen de KF-range niets past (besluit AG 13-12-2026):
+# paracetamol oraal volgens de NHG-Standaard Pijn tabel 4: 60 mg/kg/dag in 3-4 giften, dus bij
+# maximaal 3 giften per dag tot 20 mg/kg per gift (Kinderformularium: 15 mg/kg per gift).
+UITBREIDING = {
+    ("paracetamol", "Oraal"): dict(dmax=20, giften=(3,), bron="NHG-Standaard Pijn M106 tabel 4"),
+}
 # Bij ibuprofen rectaal geen vaste tabel: volgens de NHG alleen bij uitzondering (magistraal).
 
 WAARSCHUWINGEN = {
@@ -97,12 +106,15 @@ def kandidaten(stof, vormen):
 ZACHTE_ONDERGRENS = 0.9  # mag tot 10% onder het minimum per gift, alleen als niets binnen de range past
 
 
-def kies(regel, giften_set, vorm_kandidaten, licht, zwaar):
-    """Geeft (score, vorm, sterkte, mg, ml, max_giften, onder_minimum) of None.
+def kies(regel, giften_set, vorm_kandidaten, licht, zwaar, uitbreiding=None):
+    """Geeft (score, vorm, sterkte, mg, ml, max_giften, markering) of None.
 
-    Het maximum (per gift, per dag, per kg per dag) is hard. Het minimum per gift is zacht: past er
-    binnen de range niets, dan mag de dosis tot 10% onder het minimum, met een markering. Een
-    lagere dosis is nooit onveilig, wel mogelijk minder effectief.
+    Stappen, de eerste die iets oplevert wint:
+      1. binnen de range van de doseertabel (Kinderformularium);
+      2. alleen als er een UITBREIDING is: tot de ruimere bovengrens per gift van die bron, met
+         minder giften per dag (markering "NHG");
+      3. zachte ondergrens: tot 10% onder het minimum per gift (markering "ONDER").
+    Het dagmaximum (per kg en absoluut) en het maximum per gift in mg zijn altijd hard.
     """
     dmin, dmax = getal(regel["dosis_min"]), getal(regel["dosis_max"])
     max_gift = getal(regel["max_per_gift_mg"])
@@ -110,20 +122,29 @@ def kies(regel, giften_set, vorm_kandidaten, licht, zwaar):
     max_dag_kg = getal(regel["max_per_dag_mg_kg"])
     midden = (dmin + dmax) / 2
     gem = (licht + zwaar) / 2
-    for ondergrens, onder_minimum in ((dmin, False), (dmin * ZACHTE_ONDERGRENS, True)):
+    stappen = [(dmin, dmax, giften_set, "")]
+    if uitbreiding:
+        stappen.append((dmin, uitbreiding["dmax"], uitbreiding["giften"], "NHG"))
+    stappen.append((dmin * ZACHTE_ONDERGRENS, dmax, giften_set, "ONDER"))
+    for ondergrens, bovengrens, giften, markering in stappen:
         beste = None
         for vorm, sterkte, mg, ml in vorm_kandidaten:
-            if mg / zwaar < ondergrens - 1e-9 or mg / licht > dmax + 1e-9:
+            if mg / zwaar < ondergrens - 1e-9 or mg / licht > bovengrens + 1e-9:
                 continue
             if max_gift and mg > max_gift:
                 continue
-            n_ok = [n for n in giften_set
+            n_ok = [n for n in giften
                     if (not max_dag_kg or n * mg / licht <= max_dag_kg + 1e-9) and (not max_dag or n * mg <= max_dag)]
             if not n_ok:
                 continue
             score = abs(mg / gem - midden)
             if beste is None or score < beste[0]:
-                beste = (score, vorm, sterkte, mg, ml, max(n_ok), onder_minimum and mg / zwaar < dmin)
+                m = markering
+                if markering == "ONDER" and mg / zwaar >= dmin:
+                    m = ""
+                if markering == "NHG" and mg / licht <= dmax:
+                    m = ""
+                beste = (score, vorm, sterkte, mg, ml, max(n_ok), m)
         if beste:
             return beste
     return None
@@ -164,7 +185,7 @@ def main():
                 if m < lft_van or m >= lft_tot:
                     continue
                 volgende = punten[i + 1][0] if i + 1 < len(punten) else 18 * 12
-                b = kies(regel, giften_set, cands, licht, zwaar)
+                b = kies(regel, giften_set, cands, licht, zwaar, UITBREIDING.get((stof, route)))
                 sleutel = (b[2], b[3], b[5], b[6]) if b else None
                 if groepen and groepen[-1]["sleutel"] == sleutel:
                     g = groepen[-1]
@@ -182,13 +203,18 @@ def main():
                          doseertabel_nr=nr, doseertabel_status=regel["status"],
                          waarschuwing=" ".join(w for w in (WAARSCHUWINGEN.get(stof), WAARSCHUWINGEN.get((stof, vorm))) if w))
                 if b:
-                    _, _, sterkte, mg, ml, n, onder = b
+                    _, _, sterkte, mg, ml, n, markering = b
                     if ml == "½":
                         eenheid, ml = f"½ {vorm} {sterkte} ({fmt(mg)} mg)", None
                     else:
                         eenheid = f"{fmt(ml)} ml ({fmt(mg)} mg)" if ml else f"1 {vorm} {fmt(mg)} mg"
                     advies = f"{eenheid}, zo nodig max {n}x per dag"
-                    if onder:
+                    if markering == "NHG":
+                        u = UITBREIDING[(stof, route)]
+                        advies += (f" | NHG-GRENS: bij {fmt(g['licht'])} kg {fmt(mg / g['licht'])} mg/kg/gift, boven het "
+                                   f"KF-maximum van {fmt(getal(regel['dosis_max']))}; toegestaan tot {fmt(u['dmax'])} "
+                                   f"mg/kg/gift bij max {max(u['giften'])}x per dag ({u['bron']})")
+                    if markering == "ONDER":
                         advies += (f" | LET OP: bij {fmt(g['zwaar'])} kg {fmt(mg / g['zwaar'])} mg/kg/gift, net onder "
                                    f"het minimum van {fmt(getal(regel['dosis_min']))} (max 10% eronder; geen sterkte past binnen de range)")
                     r.update(sterkte=sterkte, dosis_per_gift_mg=fmt(mg), volume_ml=fmt(ml),

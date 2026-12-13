@@ -441,12 +441,16 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
      een zetpil (240 mg).
    - **Ibuprofen max 1200 mg/dag** (NHG). Regels 36–37 van de doseertabel zijn aangepast en moeten
      opnieuw gevalideerd worden.
-   - **Paracetamol oraal: de grens van het Kinderformularium** (10–15 mg/kg per gift).
+   - **Paracetamol oraal:** eerst de range van het Kinderformularium (10–15 mg/kg per gift). Past
+     daarin niets, dan **de NHG-grens: tot 20 mg/kg per gift bij maximaal 3 giften per dag**
+     (60 mg/kg/dag; besloten 13-12-2026). Zo'n regel is gemarkeerd met NHG-GRENS. Voorbeeld:
+     9 jaar → 1 tablet 500 mg, zo nodig max 3× per dag.
    ✅ Alle 49 regels met vaste dosis per leeftijd gevalideerd op 13-12-2026
    (`validaties_vaste_dosis.json`). Een vaste dosis is alleen bruikbaar als de bronregel in de
    doseertabel ook gevalideerd is.
    ✅ Sterktes bevestigd: zetpil 60, 120, 240, 500 en 1000 mg; tablet 500 mg, ook als halve tablet
-   (250 mg). ⏳ 4 nieuwe regels voor de halve tablet paracetamol valideren.
+   (250 mg). ✅ Halve tablet gevalideerd. ⏳ 3 regels die door de NHG-grens zijn veranderd
+   (paracetamol tablet: 1 mnd t/m 2 jaar, 3 jaar, 8 t/m 9 jaar) valideren.
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
    kan (regels in §4.2). ✅ Bevestigd 13-12-2026: maximaal 10% afwijking; een vaste dosis in mg wordt
    niet afgerond, een dosis per kg wel (ook zonder range, dan binnen 10% en onder de maxima).

@@ -110,6 +110,9 @@ Farmbot die zelf af (keuze AG, 13-12-2026):
   drank 24 mg/ml (paracetamol) en 20 mg/ml (ibuprofen); ibuprofen tablet 200 en 400 mg.
 - **Keuze:** de sterkte of het volume (in stappen van 0,5 ml) het dichtst bij het midden van de
   range, en het hoogste aantal giften per dag dat binnen het dagmaximum blijft.
+- **Paracetamol oraal, NHG-grens:** past binnen 10–15 mg/kg per gift niets, dan mag tot 20 mg/kg
+  per gift bij maximaal 3 giften per dag (NHG-Standaard Pijn tabel 4; besluit AG 13-12-2026).
+  Gemarkeerd met NHG-GRENS.
 - **Maximum is hard, minimum is zacht.** Past er binnen de range geen enkele sterkte, dan mag de
   dosis tot 10% onder het minimum per gift, met de markering LET OP. Voorbeeld: paracetamolzetpil
   240 mg bij 7 jaar is 9,8 mg/kg per gift.

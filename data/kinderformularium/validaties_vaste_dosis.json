@@ -223,6 +223,14 @@
   "stof": "Paracetamol",
   "omschrijving": "tablet 1 mnd t/m 9 jaar: GEEN passende tablet: doseer op gewicht of kies een andere vorm"
  },
+ "fdc0c6acdab5": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-13",
+  "nr": 28,
+  "identiteit": "Paracetamol|Oraal|tablet|1|48",
+  "stof": "Paracetamol",
+  "omschrijving": "tablet 1 mnd t/m 3 jaar: GEEN passende tablet: doseer op gewicht of kies een andere vorm"
+ },
  "fa347487c723": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
@@ -230,6 +238,14 @@
   "identiteit": "Paracetamol|Oraal|tablet|120|156",
   "stof": "Paracetamol",
   "omschrijving": "tablet 10 t/m 12 jaar: 1 tablet 500 mg, zo nodig max 4x per dag"
+ },
+ "90e62d390f47": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-13",
+  "nr": 29,
+  "identiteit": "Paracetamol|Oraal|tablet|48|96",
+  "stof": "Paracetamol",
+  "omschrijving": "tablet 4 t/m 7 jaar: ½ tablet 500 mg (250 mg), zo nodig max 4x per dag"
  },
  "b8f3a7144374": {
   "door": "A. Janse (projectapotheker)",
@@ -239,6 +255,14 @@
   "stof": "Ibuprofen",
   "omschrijving": "drank 3 t/m 4 mnd: 2,5 ml (50 mg), zo nodig max 3x per dag"
  },
+ "e6f6287c8080": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-13",
+  "nr": 30,
+  "identiteit": "Paracetamol|Oraal|tablet|96|108",
+  "stof": "Paracetamol",
+  "omschrijving": "tablet 8 jaar: ½ tablet 500 mg (250 mg), zo nodig max 4x per dag | LET OP: bij 27,5 kg 9,1 mg/kg/gift, net onder het minimum van 10 (max 10% eronder; geen sterkte past binnen de range)"
+ },
  "7d5a676b3c6c": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
@@ -246,6 +270,14 @@
   "identiteit": "Ibuprofen|Oraal|drank|5|9",
   "stof": "Ibuprofen",
   "omschrijving": "drank 5 t/m 8 mnd: 3 ml (60 mg), zo nodig max 3x per dag"
+ },
+ "f92d7cc00f62": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-13",
+  "nr": 31,
+  "identiteit": "Paracetamol|Oraal|tablet|108|120",
+  "stof": "Paracetamol",
+  "omschrijving": "tablet 9 jaar: GEEN passende tablet: doseer op gewicht of kies een andere vorm"
  },
  "842c37e9996a": {
   "door": "A. Janse (projectapotheker)",
