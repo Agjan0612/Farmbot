@@ -59,7 +59,7 @@ KOLOMMEN = [
     "nr", "stof", "route", "toedieningsvorm", "sterkte", "leeftijd", "lft_min_mnd", "lft_max_mnd",
     "gewicht_mediaan_kg", "dosis_per_gift_mg", "volume_ml", "max_giften_per_dag", "advies",
     "mg_kg_per_gift", "mg_kg_per_dag_bij_max", "grenzen", "waarschuwing", "doseertabel_nr",
-    "status", "gevalideerd_door", "gevalideerd_op", "vingerafdruk",
+    "doseertabel_status", "status", "gevalideerd_door", "gevalideerd_op", "vingerafdruk",
 ]
 
 
@@ -139,7 +139,8 @@ def leeftijd_label(van, tot):
 
 
 def vingerafdruk(r):
-    velden = [k for k in KOLOMMEN if k not in ("nr", "status", "gevalideerd_door", "gevalideerd_op", "vingerafdruk")]
+    velden = [k for k in KOLOMMEN if k not in ("nr", "status", "gevalideerd_door", "gevalideerd_op", "vingerafdruk",
+                                                "doseertabel_status")]
     return hashlib.sha256("|".join(str(r[k]) for k in velden).encode("utf-8")).hexdigest()[:12]
 
 
@@ -153,7 +154,7 @@ def main():
                    f"max {fmt(getal(regel['max_per_dag_mg_kg']))} mg/kg/dag"
                    + (f"; max {fmt(getal(regel['max_per_gift_mg']))} mg/gift" if regel["max_per_gift_mg"] else "")
                    + (f"; max {fmt(getal(regel['max_per_dag_mg']))} mg/dag" if regel["max_per_dag_mg"] else "")
-                   + f" (doseertabel #{nr}, status {regel['status']})")
+                   + f" (doseertabel #{nr})")
         for vorm in vormen:
             cands = [c for c in kandidaten(stof, [vorm])]
             groepen = []
@@ -176,7 +177,7 @@ def main():
                 r = dict(stof=stof.capitalize(), route=route, toedieningsvorm=vorm, leeftijd=leeftijd,
                          lft_min_mnd=g["van"], lft_max_mnd=g["tot"],
                          gewicht_mediaan_kg=f"{fmt(g['licht'])}–{fmt(g['zwaar'])}", grenzen=grenzen,
-                         doseertabel_nr=nr,
+                         doseertabel_nr=nr, doseertabel_status=regel["status"],
                          waarschuwing=" ".join(w for w in (WAARSCHUWINGEN.get(stof), WAARSCHUWINGEN.get((stof, vorm))) if w))
                 if b:
                     _, _, sterkte, mg, ml, n, onder = b
@@ -207,6 +208,9 @@ def main():
         if v:
             r["gevalideerd_door"], r["gevalideerd_op"] = v["door"], v["op"]
             r["status"] = "GEVALIDEERD" if v["vingerafdruk"] == r["vingerafdruk"] else "OPNIEUW VALIDEREN"
+        # Een vaste dosis is alleen bruikbaar als de bronregel in de doseertabel ook gevalideerd is.
+        if r["status"] == "GEVALIDEERD" and r["doseertabel_status"] != "GEVALIDEERD":
+            r["status"] = "BRONREGEL NIET GEVALIDEERD"
 
     with open(KF / "vaste_dosis_per_leeftijd.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, KOLOMMEN)
@@ -218,7 +222,7 @@ def main():
     for r in uit:
         telling[r["status"]] = telling.get(r["status"], 0) + 1
     print(f"{len(uit)} regels -> {KF / 'vaste_dosis_per_leeftijd.csv'}; status: {telling}")
-    for r in uit:
+    for r in uit if "-v" in __import__("sys").argv else []:
         print(f"{r['nr']:>2} {r['stof']:11} {r['toedieningsvorm']:7} {r['leeftijd']:24} {r['gewicht_mediaan_kg']:>10} kg  "
               f"{r['advies']:45} {r['mg_kg_per_gift']:>10} mg/kg/gift  {r['mg_kg_per_dag_bij_max']:>9} mg/kg/dag")
 

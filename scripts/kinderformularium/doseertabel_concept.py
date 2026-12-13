@@ -233,7 +233,8 @@ def schrijf_excel(uit, pad, kolommen=None):
         c.font = Font(bold=True, color="FFFFFF")
         c.fill = PatternFill("solid", fgColor="1F3864")
         c.alignment = Alignment(wrap_text=True, vertical="top")
-    kleur = {"GEVALIDEERD": "C6EFCE", "CONCEPT": "FFF2CC", "OPNIEUW VALIDEREN": "F8CBAD"}
+    kleur = {"GEVALIDEERD": "C6EFCE", "CONCEPT": "FFF2CC", "OPNIEUW VALIDEREN": "F8CBAD",
+             "BRONREGEL NIET GEVALIDEERD": "F8CBAD"}
     for r in uit:
         rij = []
         for k in kolommen:

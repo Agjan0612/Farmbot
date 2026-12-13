@@ -247,15 +247,29 @@
  "36": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "db19cdf46e35",
+  "vingerafdruk": "5970f44fc0ae",
   "stof": "Ibuprofen",
   "omschrijving": "Pijn, koorts, ontsteking"
  },
  "37": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-13",
-  "vingerafdruk": "aa00e916ff9a",
+  "vingerafdruk": "87e39363626d",
   "stof": "Ibuprofen",
   "omschrijving": "Pijn, koorts, ontsteking"
+ },
+ "38": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-13",
+  "vingerafdruk": "8f493e264f48",
+  "stof": "Paracetamol",
+  "omschrijving": "Milde tot matige pijn; koorts"
+ },
+ "39": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-13",
+  "vingerafdruk": "39f59449c61c",
+  "stof": "Paracetamol",
+  "omschrijving": "Milde tot matige pijn; koorts"
  }
 }

@@ -48,10 +48,10 @@ valt een wijziging in een monografie altijd op.
     dosis, maxima, opmerking en de letterlijke brontekst).
   - Verandert daarna iets, hier of in het Kinderformularium, dan wordt de status
     **OPNIEUW VALIDEREN** en rekent Farmbot niet meer met die regel.
-  - Stand 13-12-2026: regels 1–37 gevalideerd door A. Janse (projectapotheker). Regels 38–39
-    (paracetamol, mg/kg) staan op CONCEPT. Bij paracetamol werken we in de eerste lijn met een
-    vaste dosis per leeftijd volgens de NHG-Standaard. Die regels volgen nog (zie PLAN §9, 7c).
-    De mg/kg-regels uit het Kinderformularium blijven als controle.
+  - Stand 13-12-2026: alle 39 regels gevalideerd door A. Janse (projectapotheker). Ook de 49
+    regels met vaste dosis per leeftijd zijn gevalideerd.
+  - Een vaste dosis per leeftijd krijgt de status BRONREGEL NIET GEVALIDEERD als de regel in de
+    doseertabel waar hij op steunt niet (meer) gevalideerd is. Farmbot gebruikt hem dan niet.
 
 ## Spelregels uit het Kinderformularium zelf
 

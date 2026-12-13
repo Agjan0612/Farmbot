@@ -413,10 +413,11 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    Validatie: de projectapotheker ✅.
 7a. ✅ **Geschat gewicht:** Farmbot mag bij een onbekend gewicht een dosis voorstellen op basis
    van het geschatte gewicht, duidelijk gemarkeerd als GESCHAT.
-7b. ✅ **Doseertabel valideren:** regels 1–37 gevalideerd op 13-12-2026 door de
-   projectapotheker (`data/kinderformularium/validaties.json`). Regels 38–39 (paracetamol, mg/kg)
-   blijven CONCEPT en dienen als controle.
-7c. 🟡 **Vaste dosis per leeftijd voor paracetamol en ibuprofen.** Bron gekozen: NHG
+7b. ✅ **Doseertabel valideren:** alle 39 regels gevalideerd op 13-12-2026 door de
+   projectapotheker (`data/kinderformularium/validaties.json`). Regels 36–37 opnieuw gevalideerd
+   na de keuze voor ibuprofen max 1200 mg/dag; regels 38–39 (paracetamol mg/kg) zijn de grens
+   voor de vaste dosis per leeftijd.
+7c. ✅ **Vaste dosis per leeftijd voor paracetamol en ibuprofen.** Bron gekozen: NHG
    (13-12-2026). ✅ Tabel 4 en tabel 8 uit de NHG-Standaard Pijn M106 overgenomen
    (`data/nhg/`). **Bevinding:** ook de NHG geeft alleen mg/kg, geen vaste dosis per leeftijd
    (paracetamol 60 mg/kg/dag in 3-4 giften, max 4 g; ibuprofen 20 mg/kg/dag in 3-4 giften, max
@@ -433,7 +434,9 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    - **Ibuprofen max 1200 mg/dag** (NHG). Regels 36–37 van de doseertabel zijn aangepast en moeten
      opnieuw gevalideerd worden.
    - **Paracetamol oraal: de grens van het Kinderformularium** (10–15 mg/kg per gift).
-   ⏳ Valideren: regels 36–39 van de doseertabel, en de 49 regels met vaste dosis per leeftijd.
+   ✅ Alle 49 regels met vaste dosis per leeftijd gevalideerd op 13-12-2026
+   (`validaties_vaste_dosis.json`). Een vaste dosis is alleen bruikbaar als de bronregel in de
+   doseertabel ook gevalideerd is.
    ⏳ Bevestigen: de sterktes 120/240/500/1000 mg zetpil en 500 mg tablet.
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
    kan (regels in §4.2). ⏳ Nog bevestigen: de grens van 10% afwijking, en hoe de bandbreedte
