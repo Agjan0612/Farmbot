@@ -83,9 +83,9 @@ uitmaakt.
    otitis media, pneumonie en tonsillitis. De doseringen komen uit het Kinderformularium en jij
    valideert ze als apotheker.
 2. **Tweede stap: prioriteit 2.** Begin met macrogol en desloratadine, die komen het vaakst voor.
-3. **Afronding:** de dosering in de export staat in ml, met waarden als 3,5 ml, 3,8 ml en 2,4 ml.
-   Er wordt dus op 0,1 ml afgerond. Klopt dat als vaste regel, of hangt het af van de
-   doseerspuit?
+3. **Afronding (besloten):** Farmbot rekent op 0,1 ml nauwkeurig en stelt een afronding op 0,5 ml
+   voor als dat veilig kan: binnen de bandbreedte, onder de maximale dosis en maximaal 10%
+   afwijking. Zie `docs/PLAN.md` §4.2.
 4. **Controle op het recept:** de export heeft de voorgeschreven dosering ("3D3,5ML"). Farmbot
    kan die later naast de berekende bandbreedte leggen en laten zien of de dosering binnen,
    onder of boven de bandbreedte valt.

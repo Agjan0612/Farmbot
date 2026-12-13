@@ -170,9 +170,22 @@ leeftijd, gewicht (optioneel) en voorgeschreven dosering (optioneel, voor contro
   groeicurves, P50). Dit staat in een tabel en wordt altijd gemarkeerd als *geschat*.
 
 **Rekenlogica:** mg/kg/dag × gewicht, dan begrenzen op de maximale (dag)dosis, verdelen over het
-aantal giften, omrekenen naar ml en afronden op een afmeetbaar volume (afrondingsregel per
-doseerspuit of maatbeker). Is er een voorgeschreven dosering, dan controleert Farmbot die tegen de
-bandbreedte: binnen, onder of boven.
+aantal giften en omrekenen naar ml. Is er een voorgeschreven dosering, dan controleert Farmbot die
+tegen de bandbreedte: binnen, onder of boven.
+
+**Afronding (besloten 13-12-2026):** Farmbot rekent de dosis per gift altijd uit **op 0,1 ml
+nauwkeurig**. Daarnaast doet het een **suggestie om af te ronden op 0,5 ml**, maar alleen als dat
+veilig kan. Een 0,5 ml-stap (de dichtstbijzijnde omlaag of omhoog) geldt als veilig als:
+1. de dosis in mg/kg/dag binnen de bandbreedte uit de doseertabel blijft;
+2. de maximale dosis per gift en per dag niet wordt overschreden;
+3. de afwijking ten opzichte van de berekende dosis maximaal 10% is;
+4. afronden voor deze stof is toegestaan in de doseertabel. De apotheker kan het per stof
+   uitzetten.
+
+Voldoen beide stappen, dan kiest Farmbot de dichtstbijzijnde (bij gelijke afstand de lagere).
+Voldoet geen van beide, dan meldt Farmbot dat afronden niet veilig is en waarom. Het etiket toont
+altijd beide waarden, zodat de assistent kiest en de apotheker bij het fiatteren ziet wat er
+gebeurd is.
 
 **Voorbeelduitvoer** (ter illustratie, niet gevalideerd):
 
@@ -180,8 +193,14 @@ bandbreedte: binnen, onder of boven.
 Amoxicilline susp 50 mg/ml – indicatie: acute otitis media
 Gewicht: 14 kg (GESCHAT o.b.v. leeftijd 3 jaar, P50)
 Dosering: 40 mg/kg/dag in 3 giften (bron: Kinderformularium, gecontroleerd 01-12-2026)
-Berekening: 40 × 14 = 560 mg/dag → 187 mg per gift → 3,7 ml per gift
-Etiket: 3 maal daags 3,7 ml (= 185 mg)
+Bandbreedte: 40–60 mg/kg/dag (voorbeeld)
+Berekening: 40 × 14 = 560 mg/dag → 186,7 mg per gift → 3,7 ml per gift (185 mg)
+
+Op 0,1 ml:  3 maal daags 3,7 ml (= 185 mg; 39,6 mg/kg/dag)
+Afronden op 0,5 ml:
+  3,5 ml → 37,5 mg/kg/dag (−6%)  ✗ onder de bandbreedte
+  4,0 ml → 42,9 mg/kg/dag (+7%)  ✓ binnen de bandbreedte, onder de maximale dosis
+Suggestie etiket: 3 maal daags 4 ml (= 200 mg)
 ```
 
 **Belangrijk:** deze module is een hulpmiddel bij het Kinderformularium en vraagt de meeste
@@ -352,8 +371,9 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
 6. 🟡 Kindermiddelen: ✅ bepaald uit 3 maanden verstrekkingen (`docs/kinderdosering-focuslijst.md`):
    13 stoffen met prioriteit 1, 11 met prioriteit 2. ⏳ Nog per stof de indicaties vaststellen.
    Validatie: de projectapotheker ✅.
-7. ⏳ Welke afronding gebruiken jullie bij drankjes (op 0,1 ml, 0,25 ml of 0,5 ml, of per
-   doseerspuit)?
+7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
+   kan (regels in §4.2). ⏳ Nog bevestigen: de grens van 10% afwijking, en hoe de bandbreedte
+   werkt als het Kinderformularium één vaste dosis noemt in plaats van een bereik.
 
 **Organisatie en IT**
 8. ✅ Akkoord van de Apothekersgroep / IT voor hosting en het gebruik van de Claude API.
