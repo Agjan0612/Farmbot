@@ -177,8 +177,11 @@ leeftijd, gewicht (optioneel) en voorgeschreven dosering (optioneel, voor contro
     maanden per maand, daarna 9, 12 en 18 maanden, en vanaf 2 jaar per jaar).
   - Bij een geschat gewicht toont Farmbot een hint: "vraag het gewicht na bij de ouder als dat
     kan".
-  - **Let op:** het NKFK schrijft dat deze tabel bedoeld is voor de *controle* van
-    kinderdoseringen door de apotheker, en niet om de dosis te berekenen. Zie de open vraag in §9.
+  - Het NKFK schrijft dat deze tabel bedoeld is voor de *controle* van kinderdoseringen door de
+    apotheker, en niet om de dosis te berekenen. **Besluit (13-12-2026, projectapotheker):**
+    Farmbot mag bij een onbekend gewicht tóch een dosis voorstellen op basis van het geschatte
+    gewicht. Die dosis is dan overal duidelijk gemarkeerd als GESCHAT: in de uitkomst, in de
+    kopieerbare tekst voor Sanday en met de herinnering om het gewicht na te vragen.
 
 **Rekenlogica:** mg/kg/dag × gewicht, dan begrenzen op de maximale (dag)dosis, verdelen over het
 aantal giften en omrekenen naar ml. Is er een voorgeschreven dosering, dan controleert Farmbot die
@@ -383,10 +386,8 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
 6. 🟡 Kindermiddelen: ✅ bepaald uit 3 maanden verstrekkingen (`docs/kinderdosering-focuslijst.md`):
    13 stoffen met prioriteit 1, 11 met prioriteit 2. ⏳ Nog per stof de indicaties vaststellen.
    Validatie: de projectapotheker ✅.
-7a. ⏳ **Geschat gewicht:** het NKFK schrijft dat de gewicht-naar-leeftijdtabel bedoeld is voor
-   de *controle* van doseringen, niet om de dosis te berekenen. Mag Farmbot bij een onbekend
-   gewicht toch een dosis voorstellen op basis van het geschatte gewicht (duidelijk gemarkeerd),
-   of alleen een voorgeschreven dosis controleren?
+7a. ✅ **Geschat gewicht:** Farmbot mag bij een onbekend gewicht een dosis voorstellen op basis
+   van het geschatte gewicht, duidelijk gemarkeerd als GESCHAT.
 7b. ⏳ **Doseertabel valideren:** `data/kinderformularium/doseertabel_ter_validatie.xlsx`
    (39 conceptregels, 13 stoffen).
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig

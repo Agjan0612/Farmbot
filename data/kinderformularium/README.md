@@ -62,8 +62,11 @@ Mosteller. De term "Denekamp-schaal" staat niet op die pagina.
 
 **Let op:** het NKFK schrijft er nadrukkelijk bij dat deze tabellen bedoeld zijn **voor de
 controle van kinderdoseringen door apothekers**, en *niet* om de dosis voor een kind te
-berekenen. Het werkelijke gewicht kan flink afwijken van de mediaan. Zie de open vraag in
-`docs/PLAN.md` §9.
+berekenen. Het werkelijke gewicht kan flink afwijken van de mediaan.
+
+**Besluit (13-12-2026, projectapotheker):** Farmbot mag bij een onbekend gewicht toch een dosis
+voorstellen op basis van het geschatte gewicht. Die dosis is altijd duidelijk gemarkeerd als
+GESCHAT, ook in de tekst voor Sanday.
 
 ## Gebruik van de inhoud
 
