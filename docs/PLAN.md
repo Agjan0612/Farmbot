@@ -221,7 +221,16 @@ met de inlog van de apotheek.
 2. **Terugval: een onzichtbare browser (Playwright) op de server** die inlogt, zoekt en de pagina
    uitleest. Dat werkt altijd, maar is trager en gaat eerder stuk als de site verandert.
 
-Welke route het wordt, bepalen we in week 1 aan de hand van hoe het portaal in elkaar zit.
+**Bevinding (13 december 2026):** het portaal is een klassieke website waarvan de server elke pagina
+kant-en-klaar aanlevert. Het inlogformulier stuurt gewoon `alias` (gebruikersnaam, max. 15 tekens)
+en `pwd` (wachtwoord) mee, zonder versleuteling of extra controle in de browser. Daarna onthoudt
+het portaal de sessie met een cookie (`psessionid`). Er is een zoekpagina (`/user/stock/search`,
+zoekveld `query`). Er is ook een tweede inlogoptie via een NCONTROL-account; die gebruiken we niet.
+
+Dat betekent dat Farmbot **geen onzichtbare browser nodig heeft**. Een eenvoudige verbinding op de
+server logt in, bewaart het sessiecookie, roept de zoekpagina aan en leest de leverbaarheid uit de
+pagina. Dat is snel, licht en eenvoudig te onderhouden. Playwright blijft alleen achter de hand als
+reserve.
 
 **Afspraken rond de koppeling**
 - Inloggegevens komen nooit in een chat of in de code. Ze staan als versleutelde, geheime
