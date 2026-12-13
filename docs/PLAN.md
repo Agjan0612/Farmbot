@@ -416,10 +416,16 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
 7b. ✅ **Doseertabel valideren:** regels 1–37 gevalideerd op 13-12-2026 door de
    projectapotheker (`data/kinderformularium/validaties.json`). Regels 38–39 (paracetamol, mg/kg)
    blijven CONCEPT en dienen als controle.
-7c. 🟡 **Vaste dosis per leeftijd voor paracetamol en ibuprofen.** ✅ Bron: de NHG-Standaard
-   (besloten 13-12-2026). Ook bij ibuprofen werken we vaak met een vaste dosis per leeftijd.
-   ⏳ De doseringstabel uit de NHG-Standaard aanleveren: richtlijnen.nhg.org weert
-   geautomatiseerde bezoekers, dus Farmbot kan hem niet zelf ophalen.
+7c. 🟡 **Vaste dosis per leeftijd voor paracetamol en ibuprofen.** Bron gekozen: NHG
+   (13-12-2026). ✅ Tabel 4 en tabel 8 uit de NHG-Standaard Pijn M106 overgenomen
+   (`data/nhg/`). **Bevinding:** ook de NHG geeft alleen mg/kg, geen vaste dosis per leeftijd
+   (paracetamol 60 mg/kg/dag in 3-4 giften, max 4 g; ibuprofen 20 mg/kg/dag in 3-4 giften, max
+   30 mg/kg/dag en 1200 mg/dag). ⏳ Nog beslissen:
+   - waar de vaste leeftijdscategorieën vandaan komen: (a) Farmbot leidt ze af uit mg/kg, het
+     mediane gewicht en de beschikbare sterktes; (b) de bijsluiter of SmPC; (c) een eigen AG-tabel;
+   - maximum ibuprofen per dag: NHG 1200 mg tegenover Kinderformularium 1600 mg (regel 36);
+   - paracetamol oraal in 3 giften: NHG staat tot 20 mg/kg per gift toe, het Kinderformularium
+     tot 15 mg/kg per gift.
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
    kan (regels in §4.2). ⏳ Nog bevestigen: de grens van 10% afwijking, en hoe de bandbreedte
    werkt als het Kinderformularium één vaste dosis noemt in plaats van een bereik.

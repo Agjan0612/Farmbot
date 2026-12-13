@@ -1,0 +1,7 @@
+stof;toedieningsvorm;sterkte;leeftijd_van;leeftijd_tot;gewicht_van_kg;gewicht_tot_kg;dosis_per_keer;keer_per_dag;min_interval_uur;max_per_dag;opmerking;bron_tabel
+paracetamol;oraal (tablet, oplostablet, kauwtablet, drank);drank 24 mg/ml;> 1 maand;18 jaar;;;;3-4;;4 g/dag;Adviesdosering: 60 mg/kg/dag in 3-4 giften. Voetnoot: Sinaspril stroop niet bij < 5 jaar, Sanias drank en Daro stroop wel;NHG-Standaard Pijn M106, Tabel 4
+paracetamol;rectaal (zetpil);;> 1 maand;18 jaar;;;;3-4;;4 g/dag;Adviesdosering: 60 mg/kg/dag in 3-4 giften;NHG-Standaard Pijn M106, Tabel 4
+paracetamol;oraal (tablet, oplostablet, kauwtablet, drank);drank 24 mg/ml;> 6 maanden;;;;;3-4;;4 g/dag;Kortdurend hogere dosering bij ernstige pijn: 90 mg/kg/dag in 3-4 giften, gedurende maximaal 2-3 dagen. Voetnoot: Sinaspril stroop niet bij < 5 jaar, Sanias drank en Daro stroop wel;NHG-Standaard Pijn M106, Tabel 4
+paracetamol;rectaal (zetpil);;> 1 maand;;;;;3-4;;4 g/dag;Kortdurend hogere dosering bij ernstige pijn: 90 mg/kg/dag in 3-4 giften, gedurende maximaal 2-3 dagen;NHG-Standaard Pijn M106, Tabel 4
+ibuprofen;oraal;drank 20 mg/ml, tablet/dragee/capsule 200 mg, 400 mg;> 3 maanden;;;;;3-4;;maximaal 30 mg/kg/dag, maximaal 1200 mg/dag;20 mg/kg/dag in 3-4 giften. Bij voorkeur gedurende maximaal 3 dagen;NHG-Standaard Pijn M106, Tabel 8
+ibuprofen;rectaal;;> 3 maanden;;;;;3-4;;maximaal 30 mg/kg/dag, maximaal 1200 mg/dag;20 mg/kg/dag in 3-4 giften. Bij voorkeur gedurende maximaal 3 dagen. NB rectaal alleen bij uitzondering (magistrale bereiding, hoge kosten);NHG-Standaard Pijn M106, Tabel 8
