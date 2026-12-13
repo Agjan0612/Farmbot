@@ -93,10 +93,10 @@ toegestaan alternatief.
 **Bronnen**
 | Bron | Waarvoor | Toegang |
 |---|---|---|
-| Preferentielijsten per verzekeraar | Welk merk is preferent, per stof en sterkte | Periodieke import (Excel/PDF) door beheerder |
+| Preferentielijsten Menzis, VGZ, Zilveren Kruis | Welk merk is preferent, per stof en sterkte | Automatisch van de websites van de verzekeraars (`data/preferentie/`) |
 | Groothandel (Mosadex) | Actuele leverbaarheid per artikel | Live, automatisch via de groothandelswebsite (zie §6) |
 | Productgegevens (G-Standaard via Sanday-export) | Sterktes, deelbaarheid of breukstreep, toedieningsvorm, ZI/HPK | Export of beheertabel |
-| Regels per verzekeraar bij niet-leverbaarheid | Wat mag je bij een tekort, en hoe declareer of documenteer je | Beheertabel, opgesteld door apotheker |
+| Regels per verzekeraar bij niet-leverbaarheid | Wat mag je bij een tekort, en hoe declareer of documenteer je | Uitgezocht voor de drie verzekeraars (`data/preferentie/README.md`), vastgesteld door de apotheker |
 | Farmanco (KNMP) | Bekende tekorten en verwachte leverdatum | Ter info, link |
 
 **Rekenlogica (beslisboom, per regel)**
@@ -286,8 +286,10 @@ reserve.
 - Hoe je zoekt (ZI-nummer, artikelnaam of HPK) en welke informatie er per artikel staat (status,
   verwachte leverdatum, alternatieven).
 
-Voor de preferentielijsten geldt hetzelfde: begin met een periodieke import door de beheerder. Kijk
-daarnaast of Sanday of de G-Standaard de preferentie-informatie al bevat; dan is dat de beste bron.
+**Preferentielijsten:** Farmbot haalt de lijsten van Menzis, VGZ en Zilveren Kruis automatisch op
+van de openbare pagina's voor apotheken (`scripts/preferentie/`) en zet ze om naar één tabel
+(`data/preferentie/`). Zilveren Kruis meldt zijn preferente middelen ook in tabel 161 van de
+Z-index; mogelijk is die informatie dus ook via Sanday beschikbaar.
 
 ---
 
@@ -322,7 +324,7 @@ daarnaast of Sanday of de G-Standaard de preferentie-informatie al bevat; dan is
 | Daarna | Meer kindermiddelen, preferentie-informatie automatisch (Sanday/G-Standaard), nieuwe modules uit de ideeënbus, breder gebruik door assistenten | |
 
 **Realistische verwachting:** na 3 weken zijn de drie modules in gebruik in de pilot, met live
-leverbaarheid van de groothandel. De preferentielijsten worden voorlopig periodiek geïmporteerd
+leverbaarheid van de groothandel. De preferentielijsten worden automatisch opgehaald
 door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inloggen afhandelt
 (bijvoorbeeld tweestapsverificatie). Dat wordt in week 1 duidelijk.
 
@@ -334,13 +336,16 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
 1. ⏳ 2–3 screenshots of exports van een nazendingenlijst zoals jullie die nu zien.
 2. ⏳ Screenshots van de zoekflow op de groothandelssite: inlogscherm, zoeken op een artikel en hoe
    de leverbaarheid eruitziet.
-3. ⏳ De preferentielijsten van de verzekeraars die bij jullie het meest voorkomen (welke zijn dat?).
+3. ✅ Verzekeraars: Menzis, Zilveren Kruis en VGZ. De lijsten worden automatisch opgehaald
+   (`data/preferentie/`).
 4. ⏳ 3 uitgewerkte overbruggingscasussen zoals jullie ze nu doen, en welke velden het herhaalprofiel
    in Sanday heeft.
 
 **Kennis en afspraken**
-5. ⏳ Jullie werkafspraken of werkinstructie bij niet-leverbaarheid: wat staan de verzekeraars toe en
-   hoe declareren of documenteren jullie dat?
+5. 🟡 Regels bij niet-leverbaarheid: Zilveren Kruis en VGZ uitgezocht uit hun eigen documenten.
+   Menzis: interne afspraak "nooit afwijken" (uitwijken naar andere sterkte, vorm of stof).
+   **Open vraag:** Menzis publiceert een lijst leveringsproblemen waarop staat dat je voor die
+   middelen een andere generieke variant mag leveren. Geldt de interne afspraak ook dan?
 6. ⏳ De top 15–25 kindermiddelen en indicaties die jullie het vaakst zien. Validatie: de
    projectapotheker ✅.
 7. ⏳ Welke afronding gebruiken jullie bij drankjes (op 0,1 ml, 0,25 ml of 0,5 ml, of per

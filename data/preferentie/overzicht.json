@@ -1,0 +1,105 @@
+{
+ "peildatum": "2026-12-13",
+ "bestanden": [
+  {
+   "bestand": "menzis__leveringsproblemen-november-2026-(1).xlsx",
+   "verzekeraar": "menzis",
+   "soort": "menzis-leveringsproblemen",
+   "geldig_vanaf": "2026-11-01",
+   "rol": "niet gebruikt"
+  },
+  {
+   "bestand": "menzis__lijst-leveringsproblemen-december-2026.xlsx",
+   "verzekeraar": "menzis",
+   "soort": "menzis-leveringsproblemen",
+   "geldig_vanaf": "2026-12-01",
+   "rol": "huidig"
+  },
+  {
+   "bestand": "menzis__lijst-preferente-geneesmiddelen-menzis-1-november-2026.xlsx",
+   "verzekeraar": "menzis",
+   "soort": "menzis-preferent",
+   "geldig_vanaf": "2026-11-01",
+   "rol": "niet gebruikt"
+  },
+  {
+   "bestand": "menzis__lijst-preferente-geneesmiddelen-menzis-1-december-2026.xlsx",
+   "verzekeraar": "menzis",
+   "soort": "menzis-preferent",
+   "geldig_vanaf": "2026-12-01",
+   "rol": "huidig"
+  },
+  {
+   "bestand": "menzis__lijst-preferente-geneesmiddelen-menzis-januari-2027-versie-2.xlsx",
+   "verzekeraar": "menzis",
+   "soort": "menzis-preferent",
+   "geldig_vanaf": "2027-01-01",
+   "rol": "komend"
+  },
+  {
+   "bestand": "vgz__lijst-preferente-middelen-vanaf-1-december-2026.xlsx",
+   "verzekeraar": "vgz",
+   "soort": "vgz-preferent",
+   "geldig_vanaf": "2025-01-01",
+   "rol": "huidig"
+  },
+  {
+   "bestand": "vgz__lijst-preferente-geneesmiddelen_cvgz_2027-2028.xlsx",
+   "verzekeraar": "vgz",
+   "soort": "vgz-preferent",
+   "geldig_vanaf": "2027-01-01",
+   "rol": "komend"
+  },
+  {
+   "bestand": "zk__preferent-assortiment-met-artikelnummers-2026.xlsx",
+   "verzekeraar": "zk",
+   "soort": "zk-preferent",
+   "geldig_vanaf": "2026-10-22",
+   "rol": "huidig"
+  },
+  {
+   "bestand": "zk__preferent-assortiment-met-artikelnummers-2027.xlsx",
+   "verzekeraar": "zk",
+   "soort": "zk-preferent",
+   "geldig_vanaf": "2027-01-01",
+   "rol": "komend"
+  },
+  {
+   "bestand": "zk__lijst-vervangende-preferente-middelen-2025-2026.xlsm",
+   "verzekeraar": "zk",
+   "soort": "zk-vervangend",
+   "geldig_vanaf": "",
+   "rol": "huidig"
+  }
+ ],
+ "losse_opmerkingen": {
+  "menzis__lijst-preferente-geneesmiddelen-menzis-1-december-2026.xlsx": [
+   "De combinatieproducten van amlodipine, valsartan en hydrochloorthiazide (o.a Exforge en Exforge HCT)worden uitgesloten van vergoeding, omdat Menzis de losse producten preferent gemaakt heeft",
+   "* bicalutamide 150 mg wordt niet vergoed",
+   "wel de 50 mg 1 x daags 3 tablet.",
+   "*opmerking bij ezetimib/atorvastatine niet vergoed, losse tabletten wel",
+   "*opmerking voor rosuvastatine/ezetimibe capsules niet vergoed, losse tabletten wel",
+   "*insuline aspart Fiasp is niet als preferent middel aangewezen. Wisselen van Fiasp naar insuline aspart Novorapid kan alleen na overleg tussen patient arts en apotheker! (biosimilarregels CBG-MEB)",
+   "*perindopril: aanwijzing voor alle zouten",
+   "Deze lijst is met de grootst mogelijke zorgvuldigheid vastgesteld.",
+   "Menzis is niet verantwoordelijk voor fouten op de lijst. Er kunnen nog wijzigingen worden aangebracht.",
+   "NIEUW PER 1 SEPTEMBER 2026",
+   "brivaracetam 25,50,75 EN 100 mg tabletten Glenmark",
+   "salubutamol 100 mcg/dosis aerosol 200 doses Glenmark"
+  ],
+  "menzis__lijst-preferente-geneesmiddelen-menzis-januari-2027-versie-2.xlsx": [
+   "*De combinatieproducten van amlodipine, valsartan en hydrochloorthiazide (o.a Exforge en Exforge HCT)worden uitgesloten van vergoeding, omdat Menzis de losse producten preferent gemaakt heeft",
+   "*ezetimib/atorvastatine niet vergoed, losse tabletten wel",
+   "*rosuvastatine/ezetimibe capsules niet vergoed, losse tabletten wel",
+   "*dexamfetamine 10 en 20 mg niet vergoed, 5 mg wel",
+   "*insuline aspart Fiasp is niet als preferent middel aangewezen. Wisselen van Fiasp naar insuline aspart Novorapid kan alleen na overleg tussen patient arts en apotheker! (biosimilarregels CBG-MEB)",
+   "*Ibuprofen: aanwijzing incl sachets",
+   "* Perindopril is aanwijzin voor alle zouten (meerdere PRK)",
+   "Deze lijst is met de grootst mogelijke zorgvuldigheid vastgesteld.",
+   "Menzis is niet verantwoordelijk voor fouten op de lijst. Er kunnen nog wijzigingen worden aangebracht."
+  ],
+  "zk__preferent-assortiment-met-artikelnummers-2027.xlsx": [
+   "*De gunningen op Eltrombopag zijn vooralsnog niet van toepassing op patiënten met aplastische anemie."
+  ]
+ }
+}
