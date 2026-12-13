@@ -49,6 +49,10 @@ PRODUCTEN = [
     ("ibuprofen", "Oraal", 36, ["drank", "tablet"], (3, 4), 3, 12 * 12),
 ]
 
+# Minimale leeftijd per toedieningsvorm (maanden). Tabletten pas vanaf 6 jaar: jongere kinderen
+# krijgen alleen drank of een zetpil (besluit AG 13-12-2026).
+VORM_MIN_LEEFTIJD = {"tablet": 6 * 12}
+
 # Ruimere bovengrens per gift als binnen de KF-range niets past (besluit AG 13-12-2026):
 # paracetamol oraal volgens de NHG-Standaard Pijn tabel 4: 60 mg/kg/dag in 3-4 giften, dus bij
 # maximaal 3 giften per dag tot 20 mg/kg per gift (Kinderformularium: 15 mg/kg per gift).
@@ -182,7 +186,7 @@ def main():
             cands = [c for c in kandidaten(stof, [vorm])]
             groepen = []
             for i, (m, label, licht, zwaar) in enumerate(punten):
-                if m < lft_van or m >= lft_tot:
+                if m < max(lft_van, VORM_MIN_LEEFTIJD.get(vorm, 0)) or m >= lft_tot:
                     continue
                 volgende = punten[i + 1][0] if i + 1 < len(punten) else 18 * 12
                 b = kies(regel, giften_set, cands, licht, zwaar, UITBREIDING.get((stof, route)))

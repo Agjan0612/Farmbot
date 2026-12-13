@@ -108,6 +108,8 @@ Farmbot die zelf af (keuze AG, 13-12-2026):
   voor beide passen.
 - **Sterktes:** zetpil 60, 120, 240, 500 en 1000 mg; tablet 500 mg, ook als halve tablet (250 mg);
   drank 24 mg/ml (paracetamol) en 20 mg/ml (ibuprofen); ibuprofen tablet 200 en 400 mg.
+- **Tabletten pas vanaf 6 jaar.** Jongere kinderen krijgen alleen drank of een zetpil (besluit AG
+  13-12-2026).
 - **Keuze:** de sterkte of het volume (in stappen van 0,5 ml) het dichtst bij het midden van de
   range, en het hoogste aantal giften per dag dat binnen het dagmaximum blijft.
 - **Paracetamol oraal, NHG-grens:** past binnen 10–15 mg/kg per gift niets, dan mag tot 20 mg/kg
