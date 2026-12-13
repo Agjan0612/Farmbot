@@ -8,6 +8,9 @@ Bron: het Kinderformularium van het NKFK (<https://www.kinderformularium.nl>). O
 | Bestand | Inhoud |
 |---|---|
 | `doseertabel_ter_validatie.xlsx` | **De doseertabel in Excel, om te lezen en te valideren.** 39 regels voor de 13 stoffen met prioriteit 1. De kolom `status` is groen (gevalideerd), geel (concept) of oranje (opnieuw valideren). |
+| `vaste_dosis_per_leeftijd.xlsx` / `.csv` | **Vaste dosis per leeftijd** voor paracetamol (zetpil, drank, tablet) en ibuprofen (drank, tablet). Afgeleid door Farmbot, zie hieronder. |
+| `sterktes_eerste_lijn.csv` | De sterktes die Farmbot kent voor de vaste dosis per leeftijd. |
+| `validaties_vaste_dosis.json` | Validaties van de tabel met vaste dosis per leeftijd. |
 | `validaties.json` | Wie welke regel wanneer heeft gevalideerd, met de vingerafdruk van de regel op dat moment. |
 | `doseertabel.csv` | Dezelfde tabel als CSV, voor Farmbot. |
 | `doseringen_ruw.json` | Alle doseerregels uit de 13 monografieën (alle indicaties, toedieningswegen en doelgroepen), letterlijk zoals in het Kinderformularium. |
@@ -19,7 +22,9 @@ Bijwerken:
 ```bash
 python3 scripts/kinderformularium/ophalen.py            # haalt monografieën en gewichtstabel op
 python3 scripts/kinderformularium/doseertabel_concept.py  # stelt de doseertabel samen (csv + xlsx)
+python3 scripts/kinderformularium/vaste_dosis_per_leeftijd.py  # leidt de vaste dosis per leeftijd af
 python3 scripts/kinderformularium/valideer.py "<naam>" 1-37 2026-12-13  # legt een validatie vast
+python3 scripts/kinderformularium/valideer.py --tabel vaste_dosis "<naam>" 1-49
 ```
 
 Het tweede script stopt als een gekozen bronregel niet meer in het Kinderformularium staat. Zo
@@ -83,3 +88,30 @@ GESCHAT, ook in de tekst voor Sanday.
 De doseringen zijn eigendom van het NKFK. Dit is een interne rekenhulp die naar het
 Kinderformularium verwijst. Vraag het NKFK of dit gebruik binnen de voorwaarden valt, en of
 er een licentie of datakoppeling is (zie `docs/PLAN.md`).
+
+## Vaste dosis per leeftijd (paracetamol, ibuprofen)
+
+In de eerste lijn doseren we paracetamol en ibuprofen meestal met een vaste dosis per leeftijd.
+Het Kinderformularium en de NHG-Standaard Pijn geven geen vaste dosis per leeftijd. Daarom leidt
+Farmbot die zelf af (keuze AG, 13-12-2026):
+
+- **Grenzen:** uit de doseertabel (Kinderformularium).
+  - Paracetamol oraal: 10–15 mg/kg per gift. Rectaal: 10–20 mg/kg per gift. Altijd max
+    60 mg/kg/dag en 4 g/dag.
+  - Ibuprofen: 7–10 mg/kg per gift, max 30 mg/kg/dag, 400 mg per gift en **1200 mg/dag** (NHG,
+    keuze AG).
+- **Gewicht:** het mediane gewicht per leeftijd voor meisjes en jongens (TNO/LUMC). De dosis moet
+  voor beide passen.
+- **Keuze:** de sterkte of het volume (in stappen van 0,5 ml) het dichtst bij het midden van de
+  range, en het hoogste aantal giften per dag dat binnen het dagmaximum blijft.
+- **Maximum is hard, minimum is zacht.** Past er binnen de range geen enkele sterkte, dan mag de
+  dosis tot 10% onder het minimum per gift, met de markering LET OP. Voorbeeld: paracetamolzetpil
+  240 mg bij 7 jaar is 9,8 mg/kg per gift.
+- **Een bekend gewicht gaat voor.** Wijkt het gewicht sterk af van de mediaan, dan rekent Farmbot
+  op gewicht.
+- **Waarschuwingen (NHG):**
+  - paracetamol en NSAID niet combineren of afwisselen;
+  - geen NSAID bij waterpokken of gordelroos;
+  - Sinaspril stroop niet bij kinderen onder de 5 jaar;
+  - ibuprofen bij voorkeur maximaal 3 dagen, rectaal alleen bij uitzondering (daarom geen vaste
+    tabel voor ibuprofen rectaal).

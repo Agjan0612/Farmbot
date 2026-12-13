@@ -187,11 +187,14 @@ REGELS = [
     # ---------- Ibuprofen ----------
     ("ibuprofen", "Pijnbestrijding en ontstekingsremming", "Oraal", "3 maanden tot 12 jaar", dict(
         indicatie="Pijn, koorts, ontsteking", lft=(3, 12 * J), type="mg/kg/dosis", dmin=7, dmax=10,
-        giften="zo nodig 3-4", max_gift=400, max_dag=1600, max_dag_kg=30,
-        opm="Jonge kinderen hebben vaak de bovenkant van de range nodig.")),
+        giften="zo nodig 3-4", max_gift=400, max_dag=1200, max_dag_kg=30,
+        opm="Jonge kinderen hebben vaak de bovenkant van de range nodig. Max 1200 mg/dag volgens "
+            "NHG-Standaard Pijn M106 tabel 8 (keuze AG 13-12-2026); het Kinderformularium noemt 1600 mg/dag.")),
     ("ibuprofen", "Pijnbestrijding en ontstekingsremming", "Rectaal", "3 maanden tot 12 jaar", dict(
         indicatie="Pijn, koorts, ontsteking", lft=(3, 12 * J), type="mg/kg/dosis", dmin=7, dmax=10,
-        giften="zo nodig 3-4", max_dag_kg=30)),
+        giften="zo nodig 3-4", max_dag=1200, max_dag_kg=30,
+        opm="Max 1200 mg/dag volgens NHG-Standaard Pijn M106 tabel 8 (keuze AG 13-12-2026). "
+            "NHG: rectaal alleen bij uitzondering (magistrale bereiding).")),
     # ---------- Paracetamol ----------
     ("paracetamol", "Milde tot matige pijn; koorts", "Oraal", "1 maand tot 18 jaar", dict(
         indicatie="Milde tot matige pijn; koorts", lft=(1, 18 * J), type="mg/kg/dosis", dmin=10, dmax=15,
@@ -217,14 +220,15 @@ def vingerafdruk(regel):
     return hashlib.sha256(tekst.encode("utf-8")).hexdigest()[:12]
 
 
-def schrijf_excel(uit, pad):
+def schrijf_excel(uit, pad, kolommen=None):
+    kolommen = kolommen or KOLOMMEN
     from openpyxl import Workbook
     from openpyxl.styles import Alignment, Font, PatternFill
 
     wb = Workbook()
     ws = wb.active
     ws.title = "Doseertabel"
-    ws.append(KOLOMMEN)
+    ws.append(kolommen)
     for c in ws[1]:
         c.font = Font(bold=True, color="FFFFFF")
         c.fill = PatternFill("solid", fgColor="1F3864")
@@ -232,19 +236,21 @@ def schrijf_excel(uit, pad):
     kleur = {"GEVALIDEERD": "C6EFCE", "CONCEPT": "FFF2CC", "OPNIEUW VALIDEREN": "F8CBAD"}
     for r in uit:
         rij = []
-        for k in KOLOMMEN:
+        for k in kolommen:
             v = r[k]
             if isinstance(v, float) and v.is_integer():
                 v = int(v)
             rij.append(v)
         ws.append(rij)
-        st = ws.cell(ws.max_row, KOLOMMEN.index("status") + 1)
+        st = ws.cell(ws.max_row, kolommen.index("status") + 1)
         st.fill = PatternFill("solid", fgColor=kleur[r["status"]])
     ws.freeze_panes = "D2"
     breed = {"indicatie": 40, "opmerking": 45, "bron_tekst": 80, "kf_url": 40, "stof": 24,
-             "kf_indicatie": 30, "kf_doelgroep": 24, "giften": 14, "gevalideerd_door": 26}
+             "kf_indicatie": 30, "kf_doelgroep": 24, "giften": 14, "gevalideerd_door": 26,
+             "advies": 42, "grenzen": 60, "waarschuwing": 60, "leeftijd": 22, "gewicht_mediaan_kg": 14,
+             "mg_kg_per_gift": 13, "mg_kg_per_dag_bij_max": 13}
     from openpyxl.utils import get_column_letter
-    for i, k in enumerate(KOLOMMEN, 1):
+    for i, k in enumerate(kolommen, 1):
         ws.column_dimensions[get_column_letter(i)].width = breed.get(k, 11)
     wb.save(pad)
 
