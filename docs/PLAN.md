@@ -236,7 +236,7 @@ Kinderformularium geeft alleen mg/kg (oraal 10–15 mg/kg/dosis, rectaal 10–20
 60 mg/kg/dag en 4 g/dag). Farmbot krijgt daarom een tweede soort regel in de doseertabel:
 - **type `vast_per_leeftijd`:** leeftijdscategorie → toedieningsvorm en sterkte (zetpil 120/240/500
   mg, drank 24 mg/ml, tablet 500 mg) → dosis per gift en giften per dag. De bron is de
-  NHG-Standaard (zie §9, punt 7c). Getallen komen pas in de tabel als de bron vastligt.
+  NHG-Standaard (zie §9, punt 7c). De getallen komen in de tabel zodra de NHG-tabel is aangeleverd.
 - **Controle tegen het Kinderformularium:** Farmbot rekent de vaste dosis om naar mg/kg met het
   bekende of het geschatte gewicht (TNO/LUMC). Dat is precies waar het NKFK de gewichtstabel voor
   bedoeld heeft. Valt de vaste dosis buiten 10–15 (oraal) of 10–20 (rectaal) mg/kg/dosis of boven
