@@ -7,7 +7,8 @@ Bron: het Kinderformularium van het NKFK (<https://www.kinderformularium.nl>). O
 
 | Bestand | Inhoud |
 |---|---|
-| `doseertabel_ter_validatie.xlsx` | **De conceptversie van de doseertabel, om te valideren.** 39 regels voor de 13 stoffen met prioriteit 1. Vul per regel `gevalideerd_door` en `gevalideerd_op` in (geel). |
+| `doseertabel_ter_validatie.xlsx` | **De doseertabel in Excel, om te lezen en te valideren.** 39 regels voor de 13 stoffen met prioriteit 1. De kolom `status` is groen (gevalideerd), geel (concept) of oranje (opnieuw valideren). |
+| `validaties.json` | Wie welke regel wanneer heeft gevalideerd, met de vingerafdruk van de regel op dat moment. |
 | `doseertabel.csv` | Dezelfde tabel als CSV, voor Farmbot. |
 | `doseringen_ruw.json` | Alle doseerregels uit de 13 monografieën (alle indicaties, toedieningswegen en doelgroepen), letterlijk zoals in het Kinderformularium. |
 | `gewicht_naar_leeftijd.csv` | Mediaan gewicht, lengte en lichaamsoppervlak naar leeftijd, voor jongens en meisjes (0 maanden – 18 jaar). |
@@ -17,7 +18,8 @@ Bijwerken:
 
 ```bash
 python3 scripts/kinderformularium/ophalen.py            # haalt monografieën en gewichtstabel op
-python3 scripts/kinderformularium/doseertabel_concept.py  # stelt de concept-doseertabel samen
+python3 scripts/kinderformularium/doseertabel_concept.py  # stelt de doseertabel samen (csv + xlsx)
+python3 scripts/kinderformularium/valideer.py "<naam>" 1-37 2026-12-13  # legt een validatie vast
 ```
 
 Het tweede script stopt als een gekozen bronregel niet meer in het Kinderformularium staat. Zo
@@ -36,7 +38,15 @@ valt een wijziging in een monografie altijd op.
   paracetamol gelden zowel een maximum per kg als een absoluut maximum.
 - Bij combinatiepreparaten (amoxicilline/clavulaanzuur, cotrimoxazol) gaat de dosis over de
   component in `component`. De andere component staat in `opmerking`.
-- **Status: CONCEPT.** Farmbot rekent pas met een regel als die is gevalideerd.
+- **Status.** Farmbot rekent alleen met regels die op **GEVALIDEERD** staan.
+  - Bij het valideren wordt een vingerafdruk van de regel vastgelegd (stof, indicatie, doelgroep,
+    dosis, maxima, opmerking en de letterlijke brontekst).
+  - Verandert daarna iets, hier of in het Kinderformularium, dan wordt de status
+    **OPNIEUW VALIDEREN** en rekent Farmbot niet meer met die regel.
+  - Stand 13-12-2026: regels 1–37 gevalideerd door A. Janse (projectapotheker). Regels 38–39
+    (paracetamol, mg/kg) staan op CONCEPT. Bij paracetamol werken we in de eerste lijn met een
+    vaste dosis per leeftijd volgens de NHG-Standaard. Die regels volgen nog (zie PLAN §9, 7c).
+    De mg/kg-regels uit het Kinderformularium blijven als controle.
 
 ## Spelregels uit het Kinderformularium zelf
 

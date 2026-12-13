@@ -10,8 +10,17 @@ Kinderformularium. Het script zoekt de bijbehorende brontekst op en zet die lett
 kolom `bron_tekst`. Bestaat de bronregel niet (meer), dan stopt het script, zodat een wijziging
 in het Kinderformularium niet ongemerkt blijft.
 
-Status van alle regels: CONCEPT. Farmbot rekent pas met een regel als de apotheker die heeft
-gevalideerd (kolommen gevalideerd_door en gevalideerd_op).
+Validatie: Farmbot rekent alleen met regels die de apotheker heeft gevalideerd. De validaties staan
+in VALIDATIE hieronder, per regelnummer, samen met een vingerafdruk (hash) van de inhoud van de
+regel op het moment van valideren. Verandert de regel daarna (door een aanpassing hier of doordat
+de tekst in het Kinderformularium wijzigt), dan klopt de vingerafdruk niet meer. De status wordt
+dan OPNIEUW VALIDEREN en Farmbot rekent er niet mee.
+
+  status  CONCEPT            nog niet gevalideerd
+          GEVALIDEERD        gevalideerd, inhoud ongewijzigd
+          OPNIEUW VALIDEREN  gevalideerd, maar de inhoud is sindsdien veranderd
+
+Uitvoer ook: data/kinderformularium/doseertabel_ter_validatie.xlsx
 
 Begrippen:
   type   mg/kg/dag    dosis per kg per dag, te verdelen over `giften`
@@ -23,6 +32,7 @@ Begrippen:
 """
 
 import csv
+import hashlib
 import json
 from pathlib import Path
 
@@ -30,10 +40,10 @@ ROOT = Path(__file__).resolve().parents[2]
 KF = ROOT / "data/kinderformularium"
 
 KOLOMMEN = [
-    "stof", "component", "indicatie", "route", "lft_min_mnd", "lft_max_mnd", "gew_min_kg", "gew_max_kg",
+    "nr", "stof", "component", "indicatie", "route", "lft_min_mnd", "lft_max_mnd", "gew_min_kg", "gew_max_kg",
     "type", "dosis", "dosis_min", "dosis_max", "giften", "max_per_gift_mg", "max_per_dag_mg", "max_per_dag_mg_kg",
     "behandelduur", "opmerking", "afronden_0_5_ml", "status", "gevalideerd_door", "gevalideerd_op",
-    "kf_url", "kf_indicatie", "kf_doelgroep", "bron_tekst",
+    "vingerafdruk", "kf_url", "kf_indicatie", "kf_doelgroep", "bron_tekst",
 ]
 
 J = 12  # maanden per jaar
@@ -192,8 +202,58 @@ REGELS = [
 ]
 
 
+# Validaties staan in data/kinderformularium/validaties.json:
+#   {"<nr>": {"door": ..., "op": "JJJJ-MM-DD", "vingerafdruk": ...}}
+# Een nieuwe validatie vastleggen: zie scripts/kinderformularium/valideer.py.
+VALIDATIE_BESTAND = KF / "validaties.json"
+
+# Velden die meetellen voor de vingerafdruk: alles wat de dosis of de bron bepaalt.
+VINGERAFDRUK_VELDEN = [k for k in KOLOMMEN if k not in (
+    "nr", "status", "gevalideerd_door", "gevalideerd_op", "vingerafdruk", "afronden_0_5_ml")]
+
+
+def vingerafdruk(regel):
+    tekst = "|".join(str(regel[k]) for k in VINGERAFDRUK_VELDEN)
+    return hashlib.sha256(tekst.encode("utf-8")).hexdigest()[:12]
+
+
+def schrijf_excel(uit, pad):
+    from openpyxl import Workbook
+    from openpyxl.styles import Alignment, Font, PatternFill
+
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "Doseertabel"
+    ws.append(KOLOMMEN)
+    for c in ws[1]:
+        c.font = Font(bold=True, color="FFFFFF")
+        c.fill = PatternFill("solid", fgColor="1F3864")
+        c.alignment = Alignment(wrap_text=True, vertical="top")
+    kleur = {"GEVALIDEERD": "C6EFCE", "CONCEPT": "FFF2CC", "OPNIEUW VALIDEREN": "F8CBAD"}
+    for r in uit:
+        rij = []
+        for k in KOLOMMEN:
+            v = r[k]
+            if isinstance(v, float) and v.is_integer():
+                v = int(v)
+            rij.append(v)
+        ws.append(rij)
+        st = ws.cell(ws.max_row, KOLOMMEN.index("status") + 1)
+        st.fill = PatternFill("solid", fgColor=kleur[r["status"]])
+    ws.freeze_panes = "D2"
+    breed = {"indicatie": 40, "opmerking": 45, "bron_tekst": 80, "kf_url": 40, "stof": 24,
+             "kf_indicatie": 30, "kf_doelgroep": 24, "giften": 14, "gevalideerd_door": 26}
+    from openpyxl.utils import get_column_letter
+    for i, k in enumerate(KOLOMMEN, 1):
+        ws.column_dimensions[get_column_letter(i)].width = breed.get(k, 11)
+    wb.save(pad)
+
+
 def main():
     ruw = json.loads((KF / "doseringen_ruw.json").read_text(encoding="utf-8"))
+    validaties = {}
+    if VALIDATIE_BESTAND.exists():
+        validaties = {int(k): v for k, v in json.loads(VALIDATIE_BESTAND.read_text(encoding="utf-8")).items()}
     uit = []
     for slug, kf_ind, route, doelgroep, v in REGELS:
         mono = ruw[slug]
@@ -209,14 +269,26 @@ def main():
             type=v["type"], dosis=v.get("dosis", ""), dosis_min=v.get("dmin", ""), dosis_max=v.get("dmax", ""),
             giften=v["giften"], max_per_gift_mg=v.get("max_gift", ""), max_per_dag_mg=v.get("max_dag", ""), max_per_dag_mg_kg=v.get("max_dag_kg", ""),
             behandelduur=v.get("duur", ""), opmerking=v.get("opm", ""), afronden_0_5_ml="ja",
-            status="CONCEPT", gevalideerd_door="", gevalideerd_op="",
+            status="CONCEPT", gevalideerd_door="", gevalideerd_op="", vingerafdruk="",
             kf_url=mono["url"], kf_indicatie=b["indicatie"], kf_doelgroep=b["doelgroep"],
             bron_tekst=" // ".join(b["dosering"])))
+        r = uit[-1]
+        r["nr"] = len(uit)
+        r["vingerafdruk"] = vingerafdruk(r)
+        val = validaties.get(r["nr"])
+        if val:
+            r["gevalideerd_door"], r["gevalideerd_op"] = val["door"], val["op"]
+            r["status"] = "GEVALIDEERD" if val["vingerafdruk"] == r["vingerafdruk"] else "OPNIEUW VALIDEREN"
     with open(KF / "doseertabel.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, KOLOMMEN)
         w.writeheader()
         w.writerows(uit)
+    schrijf_excel(uit, KF / "doseertabel_ter_validatie.xlsx")
+    telling = {}
+    for r in uit:
+        telling[r["status"]] = telling.get(r["status"], 0) + 1
     print(f"{len(uit)} regels, {len({r['stof'] for r in uit})} stoffen -> {KF / 'doseertabel.csv'}")
+    print("status:", telling)
 
 
 if __name__ == "__main__":
