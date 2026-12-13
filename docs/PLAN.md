@@ -236,13 +236,13 @@ Welke route het wordt, bepalen we in week 1 aan de hand van hoe het portaal in e
   een melding en toont de module dat de leverbaarheid tijdelijk niet live is.
 
 **Bekend**
+- Portaal: `https://groothandel.mosadex.nl/perl/site.pl/user/login`
 - Inloggen gaat met gebruikersnaam en wachtwoord.
 - Elke apotheek heeft een eigen account, maar de leverbaarheid in het portaal is voor alle
   apotheken gelijk. Farmbot gebruikt daarom **één account** voor de leverbaarheid. Dat geldt voor
   alle apotheken en je hoeft in Farmbot niet te kiezen voor welke apotheek je werkt.
 
 **Nog uit te zoeken (week 1)**
-- Het adres van het portaal.
 - Hoe je zoekt (ZI-nummer, artikelnaam of HPK) en welke informatie er per artikel staat (status,
   verwachte leverdatum, alternatieven).
 
@@ -316,7 +316,8 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
 
 **Nieuw, voor de groothandelskoppeling**
 
-12. ⏳ Het adres van het portaal. Inloggen: ✅ gebruikersnaam en wachtwoord.
+12. ✅ Portaal: `https://groothandel.mosadex.nl/perl/site.pl/user/login`, inloggen met
+    gebruikersnaam en wachtwoord.
 13. ✅ Elke apotheek heeft een eigen account, maar de leverbaarheid is overal gelijk. Farmbot
     gebruikt één account.
 14. ⏳ De inloggegevens zelf: niet via de chat, maar als geheime instelling op de server. Dat
