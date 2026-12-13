@@ -116,6 +116,37 @@ toegestaan alternatief.
 **Uitvoer:** per regel het advies, de nieuwe hoeveelheid en dosering, de bron en de reden, plus
 een kopieerbare etikettekst of notitie. De hele lijst is te exporteren als werklijst.
 
+**Wat we uit de voorbeelden weten (13 december 2026)**
+
+*Nazendingenlijst in Sanday*
+- Per regel staat de etiketnaam in hoofdletters, met fabrikant, vorm en sterkte, bijvoorbeeld
+  `ESOMEPRAZOL PCH CAPSULE MSR 20MG`. Uit de naam haalt Farmbot de stof, de sterkte, de vorm en de
+  toevoegingen (MSR, MGA, retard). Die toevoegingen bepalen of delen mag.
+- Op de lijst staan ook specialités (Nexium, Levemir, Ikervis), hulpmiddelen (Attends) en
+  dubbele regels (gliclazide Mylan twee keer). Farmbot ontdubbelt de lijst en zet de
+  niet-geneesmiddelen in een aparte groep.
+- De pictogrammen (koelen, opmerking, gevaarlijke stof) neemt Farmbot over als waarschuwing.
+- De uitsnede bevat geen patiëntgegevens. Dat is de werkwijze die we aanhouden.
+
+*Zoekresultaten Mosadex ("Assortiment raadplegen")*
+- Zoeken kan op omschrijving (bijvoorbeeld `esomeprazol 20mg`, alle woorden moeten voorkomen) en
+  waarschijnlijk ook op artikelnummer of KNMP-nummer.
+- Per artikel toont het portaal: artikelnummer, status (**P** = preferent bij één of meer
+  verzekeraars), omschrijving, pictogram "er zijn alternatieven", inhoud, **voorraad (rode N = niet
+  leverbaar)**, categorie, leverancier, **KNMP-nummer (= ZI-nummer)** en **verwachte leverdatum**.
+- Elke zoekopdracht heeft een knop **"Excel versie"**. Farmbot leest bij voorkeur dat bestand in
+  plaats van de webpagina: gestructureerde data, dus betrouwbaarder.
+- De P-status zegt niet bij **welke** verzekeraar het product preferent is. De preferentielijsten
+  per verzekeraar blijven dus nodig, en ook de verzekeraar per recept.
+
+*Voorbeeld: esomeprazol 20 mg*
+Alle vijf de artikelen staan op N, ook de twee preferente (Sun, verwacht 28-12-2026 en
+04-01-2027). Een halve capsule van 40 mg kan niet, want een MSR-capsule mag niet gedeeld worden.
+Nexium 20 mg staat zelf ook op de nazendingenlijst. Farmbot zou hier dus voorstellen: (1) wachten
+tot de preferente Sun-variant weer leverbaar is (28-12-2026), met een kleine voorraad uit een
+leverbaar alternatief als de patiënt zonder komt te zitten, als de regels van de verzekeraar dat
+toestaan; (2) anders overleggen met de voorschrijver.
+
 > De bestaande logica uit het project "Levertekorten / alternatieven binnen dezelfde stof"
 > (Mosadex) kan hier grotendeels worden hergebruikt.
 
