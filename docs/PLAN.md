@@ -423,6 +423,8 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    30 mg/kg/dag en 1200 mg/dag). ⏳ Nog beslissen:
    - waar de vaste leeftijdscategorieën vandaan komen: (a) Farmbot leidt ze af uit mg/kg, het
      mediane gewicht en de beschikbare sterktes; (b) de bijsluiter of SmPC; (c) een eigen AG-tabel;
+   - beschikbare sterktes staan in `data/kinderformularium/sterktes_eerste_lijn.csv` (o.a.
+     paracetamolzetpil 60 mg, toegevoegd 13-12-2026);
    - maximum ibuprofen per dag: NHG 1200 mg tegenover Kinderformularium 1600 mg (regel 36);
    - paracetamol oraal in 3 giften: NHG staat tot 20 mg/kg per gift toe, het Kinderformularium
      tot 15 mg/kg per gift.
