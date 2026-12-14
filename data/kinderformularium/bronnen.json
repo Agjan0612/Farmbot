@@ -1,72 +1,147 @@
 [
  {
   "url": "https://www.kinderformularium.nl/gewicht-naar-leeftijd",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "rijen": 54
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/7/amoxicilline",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 25
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/307/amoxicilline-clavulaanzuur",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 13
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/319/flucloxacilline",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 14
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/318/feneticilline",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 17
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/309/azitromycine",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 10
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/311/claritromycine",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 5
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/314/cotrimoxazol-sulfamethoxazol-trimethoprim",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 14
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/328/nitrofurantoine",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 4
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/336/trimethoprim",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 9
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/30/ondansetron",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 8
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/149/prednisolon",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 21
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/18/ibuprofen",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 5
  },
  {
   "url": "https://www.kinderformularium.nl/geneesmiddel/21/paracetamol",
-  "opgehaald": "2026-12-13T21:03:51",
+  "opgehaald": "2026-12-14T16:01:00",
   "regels": 20
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/39/macrogol-3350electrolyten",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 6
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/38/macrogol-4000",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 4
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/257/desloratadine",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 4
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/373/ferrofumaraat-ijzer-oraal",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 4
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/95/nystatine",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 9
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/4387/albendazol",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 8
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/99/mebendazol",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 2
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/8/cetirizine",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 4
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/145/levocetirizine",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 3
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/40/lactulose",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 5
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/521/esomeprazol",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 16
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/98/atovaquonproguanil",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 12
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/574/mefloquine",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 2
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/16418/ivermectine-oraal",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 2
+ },
+ {
+  "url": "https://www.kinderformularium.nl/geneesmiddel/3131/ketotifen-oraal",
+  "opgehaald": "2026-12-14T16:01:00",
+  "regels": 3
  }
 ]

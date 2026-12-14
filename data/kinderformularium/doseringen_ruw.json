@@ -1510,5 +1510,841 @@
    }
   ],
   "url": "https://www.kinderformularium.nl/geneesmiddel/21/paracetamol"
+ },
+ "macrogol-3350electrolyten": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Obstipatie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "0,3 - 0,8 g/kg/dag in 1 of meerdere verdeelde doses. Max: 1,5 g/kg/dag.",
+     "De onderhoudsdosering dient afhankelijk van de individuele respons te worden ingesteld, streef naar een Bristol Stool Score 4. Hogere doseringen dan 1,5 g/kg/dag kunnen nodig zijn, overleg dan met een kindergastro-enteroloog. Zuigelingen en peuters kunnen hogere doses nodig hebben in vergelijking met oudere kinderen."
+    ]
+   },
+   {
+    "indicatie": "Faecale impactie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "1 - 1,5 g/kg/dag in 1 of meerdere verdeelde doses.",
+     "Behandeling van faecale impactie gedurende maximaal 6 dagen. Na het opheffen van de faecale impactie is het nodig om de behandeling voort te zetten om herhaling te voorkomen. Dosering volgens indicatie obstipatie."
+    ]
+   },
+   {
+    "indicatie": "Colonlavage",
+    "route": "Oraal",
+    "doelgroep": "< 5 jaar",
+    "dosering": [
+     "5,4 g/kg/dag in 2 doses.",
+     "Advies inname/toediening: Niet sneller toedienen dan 30 ml/kg/uur. Innemen de avond vóór het onderzoek in 2 halve doses met een tussenpoos van ten minste 2 uur."
+    ]
+   },
+   {
+    "indicatie": "Colonlavage",
+    "route": "Oraal",
+    "doelgroep": "5 jaar tot 9 jaar",
+    "dosering": [
+     "4,8 g/kg/dag in 2 doses.",
+     "Advies inname/toediening: Niet sneller toedienen dan 30 ml/kg/uur. Innemen de avond vóór het onderzoek in 2 halve doses met een tussenpoos van ten minste 2 uur."
+    ]
+   },
+   {
+    "indicatie": "Colonlavage",
+    "route": "Oraal",
+    "doelgroep": "≥ 10 jaar",
+    "dosering": [
+     "4,2 g/kg/dag in 2 doses.",
+     "Advies inname/toediening: Niet sneller toedienen dan 30 ml/kg/uur. Innemen de avond vóór het onderzoek in 2 halve doses met een tussenpoos van ten minste 2 uur."
+    ]
+   },
+   {
+    "indicatie": "Distaal intestinaal obstructie syndroom (DIOS) bij CF patienten",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "2 g/kg/dag in 1 dosis. Max: 100 g/dag."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/39/macrogol-3350electrolyten"
+ },
+ "macrogol-4000": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Obstipatie",
+    "route": "Oraal",
+    "doelgroep": "Premature neonaten Postmenstruele leeftijd ≥ 32 weken",
+    "dosering": [
+     "0,2 - 0,8 g/kg/dag in 1 dosis",
+     "Dosering individueel aanpassen op basis van de klinische respons"
+    ]
+   },
+   {
+    "indicatie": "Obstipatie",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "0,2 - 0,8 g/kg/dag in 1 dosis",
+     "Dosering individueel aanpassen op basis van de klinische respons"
+    ]
+   },
+   {
+    "indicatie": "Obstipatie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "0,3 - 0,8 g/kg/dag in 1 dosis. Max: 1,5 g/kg/dag.",
+     "De onderhoudsdosering dient afhankelijk van de individuele respons te worden ingesteld, streef naar een Bristol Stool Score 4. Hogere doseringen dan 1,5 g/kg/dag kunnen nodig zijn, overleg dan met een kinder gastro-enteroloog. Zuigelingen en peuters kunnen hogere doses nodig hebben in vergelijking met oudere kinderen."
+    ]
+   },
+   {
+    "indicatie": "Faecale impactie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "1 - 1,5 g/kg/dag in 1 dosis",
+     "Behandeling van faecale impactie gedurende maximaal 6 dagen. Na het opheffen van de faecale impactie is het nodig om de behandeling voort te zetten om herhaling te voorkomen. Dosering volgens indicatie obstipatie."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/38/macrogol-4000"
+ },
+ "desloratadine": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Allergische rinitis en chronische urticaria",
+    "route": "Oraal",
+    "doelgroep": "6 maanden tot 1 jaar",
+    "dosering": [
+     "1 mg/dag in 1 dosis"
+    ]
+   },
+   {
+    "indicatie": "Allergische rinitis en chronische urticaria",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 6 jaar",
+    "dosering": [
+     "1,25 mg/dag in 1 dosis"
+    ]
+   },
+   {
+    "indicatie": "Allergische rinitis en chronische urticaria",
+    "route": "Oraal",
+    "doelgroep": "6 jaar tot 12 jaar",
+    "dosering": [
+     "2,5 mg/dag in 1 dosis"
+    ]
+   },
+   {
+    "indicatie": "Allergische rinitis en chronische urticaria",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "5 mg/dag in 1 dosis"
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/257/desloratadine"
+ },
+ "ferrofumaraat-ijzer-oraal": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "IJzergebreks anemie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "Startdosering: Elementair ijzer (Fe 2+ ): 1 mg/kg/dag in 1 dosis. Max: 60 mg/dag. Zo nodig op geleide van de ernst van de anemie en klinische respons de dosering ophogen tot 3 mg/kg/dag 1 mg Fe 2+ : = 3 mg ferrofumaraat",
+     "Behandelduur: De toediening moet worden voortgezet tot het Hb-gehalte is genormaliseerd. Na normalisatie dient de therapie nog te worden voortgezet. De totale duur van de therapie dient in principe niet meer dan drie maanden te bedragen.",
+     "Het ijzerpreparaat zoveel mogelijk tussen de maaltijden in innemen, het liefst met vitamine C bevattende dranken of voedingsmiddelen en in ieder geval niet met melkproducten. De dosering is verlaagd in lijn met de richtlijnen van de Nederlandse Vereniging voor Hematologie (1 mg/kg/dag elementair ijzer (Fe2+)). Gebaseerd op de upregulatie van hepcidine na ijzersuppletie, suggereert bewijs bij volwassenen dat minder frequente en lagere doses zorgen voor een betere ijzerabsorptie in de darm en minder bijwerkingen. De hepcidineregulatie van ijzerabsorptie bij kinderen is volledig intact en vertoont waarschijnlijk een vergelijkbaar upregulatiepatroon als dat van volwassenen. Bij kinderen van 12 jaar en ouder kan een intermitterende toediening van 66 mg elementair ijzer/dosis tweemaal per week worden overwogen."
+    ]
+   },
+   {
+    "indicatie": "Suppletie van ijzer na geboorte",
+    "route": "Oraal",
+    "doelgroep": "Prematuren geboortegewicht < 2000 gr",
+    "dosering": [
+     "Vanaf 2-6 weken na de geboorte. Elementair ijzer (Fe 2+ ): 2 - 3 mg/kg/dag in 1 - 3 doses. Max: 5 mg/kg/dag. 1 mg Fe 2+ = 3 mg ferrofumaraat",
+     "Behandelduur: 6-12 maanden",
+     "Tijdens opname bij elke soort voeding, na ontslag alleen bij borstvoeding of gewone zuigelingenvoeding, niet bij post-discharge-voeding. Het is niet vastgesteld wat de optimale ijzersuppletie is voor prematuren en zuigelingen."
+    ]
+   },
+   {
+    "indicatie": "Suppletie van ijzer na geboorte",
+    "route": "Oraal",
+    "doelgroep": "Prematuren geboortegewicht 2000 tot 2500 gr",
+    "dosering": [
+     "Vanaf 2-6 weken na de geboorte, uitsluitend bij borstvoeding, tot een gecorrigeerde leeftijd van 6 maanden. Elementair ijzer (Fe 2+ ): 2 - 3 mg/kg/dag in 1 - 3 doses. Max: 5 mg/kg/dag. 1 mg Fe 2+ = 3 mg ferrofumaraat",
+     "Het is niet vastgesteld wat de optimale ijzersuppletie is voor prematuren en a terme neonaten."
+    ]
+   },
+   {
+    "indicatie": "Suppletie van ijzer na geboorte",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat en ≥ 2500 gr",
+    "dosering": [
+     "In principe geen suppletie nodig. Indien Hb < 6.0 mmol/l en ferritine < 20 μg/l op individuele indicatie Fe suppleren. Elementair ijzer (Fe 2+ ): 2 - 3 mg/kg/dag in 1 - 3 doses. Max: 5 mg/kg/dag. 1 mg Fe 2+ = 3mg ferrofumaraat",
+     "Behandelduur: De toediening moet worden voortgezet tot het Hb-gehalte is genormaliseerd. Na normalisatie dient de therapie nog te worden voortgezet. De totale duur van de therapie dient in principe niet meer dan drie maanden te bedragen.",
+     "Het is niet vastgesteld wat de optimale ijzersuppletie is voor prematuren en zuigelingen."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/373/ferrofumaraat-ijzer-oraal"
+ },
+ "nystatine": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Candidiasis van mond/keelholte; spruw",
+    "route": "Oraal",
+    "doelgroep": "Prematuren Zwangerschapsduur < 37 weken",
+    "dosering": [
+     "400.000 IE/dag in 4 doses."
+    ]
+   },
+   {
+    "indicatie": "Candidiasis van mond/keelholte; spruw",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "400.000 - 800.000 IE/dag in 4 doses. ALTERNATIEF: na elke voeding 50.000-100.000 IE, maximaal 800.000 IE/dag.",
+     "Behandelduur: Bij spruw behandelen tot 1 week nadat zichtbare laesies zijn verdwenen.(bron NHG)"
+    ]
+   },
+   {
+    "indicatie": "Candidiasis van mond/keelholte; spruw",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 1 jaar",
+    "dosering": [
+     "400.000 - 800.000 IE/dag in 4 doses. ALTERNATIEF: na elke voeding 50.000-100.000 IE/dosis, maximaal 800.000 IE/dag.",
+     "Behandelduur: Bij spruw behandelen tot 1 week nadat zichtbare laesies zijn verdwenen.(bron NHG)"
+    ]
+   },
+   {
+    "indicatie": "Candidiasis van mond/keelholte; spruw",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 18 jaar",
+    "dosering": [
+     "1.600.000 - 2.400.000 IE/dag in 4 doses.",
+     "Advies inname/toediening: De totale hoeveelheid suspensie voor oraal gebruik verdelen over beide zijden van de mondholte en, zo mogelijk, enkele minuten in de mond houden alvorens door te slikken."
+    ]
+   },
+   {
+    "indicatie": "Candidiasis van slokdarm en maagdarmkanaal (Behandeling)",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "300.000 - 400.000 IE/dag in 3 - 4 doses."
+    ]
+   },
+   {
+    "indicatie": "Candidiasis van slokdarm en maagdarmkanaal (Behandeling)",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "1.500.000 - 3.000.000 IE/dag in 3 doses."
+    ]
+   },
+   {
+    "indicatie": "Profylaxe spruw",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "100.000 IE/dag in 1 dosis"
+    ]
+   },
+   {
+    "indicatie": "Profylaxe van Candidiasis van slokdarm en maagdarmkanaal",
+    "route": "Oraal",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "450.000 - 600.000 IE/dag in 3 - 4 doses."
+    ]
+   },
+   {
+    "indicatie": "Profylaxe van Candidiasis van slokdarm en maagdarmkanaal",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 2 jaar",
+    "dosering": [
+     "450.000 - 600.000 IE/dag in 3 - 4 doses."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/95/nystatine"
+ },
+ "albendazol": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Behandeling van hydatide cysten (echinokokkose)",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 18 jaar",
+    "dosering": [
+     "15 mg/kg/dag in 2 doses. Max: 800 mg/dag.",
+     "Behandelduur: Inoperabele cysten: max 3 kuren van 28 dagen. Pre-operatief: 2 kuren van 28 dagen met een 14 dagen interval tussen de kuren voorafgaand aan de operatie. Peri- en postoperatief: 2 kuren van 28 dagen met een 14 dagen interval tussen de kuren na de operatie.",
+     "Advies inname/toediening: Innemen met de maaltijd"
+    ]
+   },
+   {
+    "indicatie": "Ascariasis, enterobiasis en mijnworminfecties",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 18 jaar",
+    "dosering": [
+     "15 mg/kg/dosis, éénmalig. Max: 400 mg/ doses.",
+     "Bij enterobiasis: dosis herhalen na 14 dagen."
+    ]
+   },
+   {
+    "indicatie": "Trichuriasis",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 18 jaar",
+    "dosering": [
+     "15 mg/kg/dag in 1 dosis. Max: 400 mg/dag.",
+     "Behandelduur: 3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Loiasis, strongyloidasis, oculaire larva migrans, (neuro) cysticercosis",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 18 jaar",
+    "dosering": [
+     "15 mg/kg/dag in 2 doses. Max: 800 mg/dag.",
+     "Behandelduur: Oculaire larva migrans: 14 dagen (Neuro) Cysticercosis: 10 dagen Loiasis: 21 dagen Strongyloidasis: 7 dagen; bij hyperinfectie of immuunsuppressie 14 dagen In overleg met kinderarts-infectioloog"
+    ]
+   },
+   {
+    "indicatie": "Giardia lamblia",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 18 jaar",
+    "dosering": [
+     "15 mg/kg/dag in 1 dosis. Max: 400 mg/dag.",
+     "Behandelduur: 5 dagen"
+    ]
+   },
+   {
+    "indicatie": "Larva migrans profundus",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 18 jaar",
+    "dosering": [
+     "15 - 20 mg/kg/dag in 2 doses. Max: 800 mg/dag.",
+     "Behandelduur: 21 dagen (in overleg met kinderarts-infectioloog)"
+    ]
+   },
+   {
+    "indicatie": "Larva migrans cutanea",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 18 jaar",
+    "dosering": [
+     "20 mg/kg/dag in 1 dosis. Max: 400 mg/dag.",
+     "Behandelduur: 5 dagen"
+    ]
+   },
+   {
+    "indicatie": "Clonorchiasis",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 18 jaar",
+    "dosering": [
+     "20 mg/kg/dag in 2 doses. Max: 800 mg/dag.",
+     "Behandelduur: 7 dagen (in overleg met kinderarts-infectioloog)"
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/4387/albendazol"
+ },
+ "mebendazol": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Enterobiasis",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "100 mg/dosis op dag 0 en dag 14. Zo nodig kuur herhalen.",
+     "Kinderen jonger dan 2 jaar alleen behandelen indien de infectie niet overgaat met uitsluitend hygienische maatregelen."
+    ]
+   },
+   {
+    "indicatie": "Ascariasis, trichuriasis, toxocariasis en mijnworminfecties",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "200 mg/dag in 2 doses.",
+     "Behandelduur: 3 dagen"
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/99/mebendazol"
+ },
+ "cetirizine": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Symptomatische behandeling van allergische rinitis (met inbegrip van persisterende allergische rinitis),chronische idiopathische urticaria en acute voedselallergie",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 2 jaar",
+    "dosering": [
+     "0,5 mg/kg/dag in 2 doses. Max: 5 mg/dag."
+    ]
+   },
+   {
+    "indicatie": "Symptomatische behandeling van allergische rinitis (met inbegrip van persisterende allergische rinitis),chronische idiopathische urticaria en acute voedselallergie",
+    "route": "Oraal",
+    "doelgroep": "2 jaar tot 6 jaar",
+    "dosering": [
+     "5 mg/dag in 1 - 2 doses.",
+     "Bij chronische idiopathische urticaria kan bij onvoldoende effect worden overwogen om de dosering op te hogen tot maximaal 4 x de dagdosering. LET OP bij toepassing van drank in hoge doseringen bij indicatie urticaria. De drank bevat propyleenglycol."
+    ]
+   },
+   {
+    "indicatie": "Symptomatische behandeling van allergische rinitis (met inbegrip van persisterende allergische rinitis),chronische idiopathische urticaria en acute voedselallergie",
+    "route": "Oraal",
+    "doelgroep": "6 jaar tot 12 jaar",
+    "dosering": [
+     "10 mg/dag in 1 - 2 doses.",
+     "Bij chronische idiopathische urticaria kan bij onvoldoende effect worden overwogen om de dosering op te hogen tot maximaal 4 x de dagdosering. LET OP bij toepassing van drank in hoge doseringen bij indicatie urticaria. De drank bevat propyleenglycol."
+    ]
+   },
+   {
+    "indicatie": "Symptomatische behandeling van allergische rinitis (met inbegrip van persisterende allergische rinitis),chronische idiopathische urticaria en acute voedselallergie",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "10 mg/dag in 1 dosis",
+     "Bij chronische idiopathische urticaria kan bij onvoldoende effect worden overwogen om de dosering op te hogen tot maximaal 4 x de dagdosering. LET OP bij toepassing van drank in hoge doseringen bij indicatie urticaria. De drank bevat propyleenglycol."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/8/cetirizine"
+ },
+ "levocetirizine": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Symptomatische behandeling van allergische rinitis (met inbegrip van persisterende allergische rinitis) en chronische idiopathische urticaria",
+    "route": "Oraal",
+    "doelgroep": "1 jaar tot 2 jaar",
+    "dosering": [
+     "0,25 mg/kg/dag in 2 doses. Max: 2,5 mg/dag."
+    ]
+   },
+   {
+    "indicatie": "Symptomatische behandeling van allergische rinitis (met inbegrip van persisterende allergische rinitis) en chronische idiopathische urticaria",
+    "route": "Oraal",
+    "doelgroep": "2 jaar tot 6 jaar",
+    "dosering": [
+     "2,5 mg/dag in 2 doses.",
+     "Bij chronische idiopathische urticaria kan bij onvoldoende effect worden overwogen om de dosering op te hogen tot maximaal 4 x de dagdosering."
+    ]
+   },
+   {
+    "indicatie": "Symptomatische behandeling van allergische rinitis (met inbegrip van persisterende allergische rinitis) en chronische idiopathische urticaria",
+    "route": "Oraal",
+    "doelgroep": "6 jaar tot 18 jaar",
+    "dosering": [
+     "5 mg/dag in 1 dosis",
+     "Bij chronische idiopathische urticaria kan bij onvoldoende effect worden overwogen om de dosering op te hogen tot maximaal 4 x de dagdosering."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/145/levocetirizine"
+ },
+ "lactulose": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Obstipatie",
+    "route": "Oraal",
+    "doelgroep": "Preterme en a terme neonaat",
+    "dosering": [
+     "350 - 700 mg/kg/dag in 1 - 2 doses.",
+     "De dosering is afhankelijk van de patiënt en kan het beste aangepast worden aan de individuele behoefte."
+    ]
+   },
+   {
+    "indicatie": "Obstipatie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 7 maanden",
+    "dosering": [
+     "350 - 700 mg/kg/dag in 1 - 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Obstipatie",
+    "route": "Oraal",
+    "doelgroep": "7 maanden tot 18 jaar",
+    "dosering": [
+     "600 - 2.000 mg/kg/dag in 1 - 2 doses. Max: 66 g/dag.",
+     "In de praktijk kunnen soms ook hogere doses gegeven worden. Als regel kan reeds na enkele dagen de dosering worden verlaagd en aangepast aan de behoefte van de patiënt."
+    ]
+   },
+   {
+    "indicatie": "Precoma / coma hepaticum",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "1.000 mg/kg/dag in 3 doses. Max: 100 g/dag.",
+     "1000 mg/kg/dag = 1,5 ml/kg/dag stroop 667 mg/ml"
+    ]
+   },
+   {
+    "indicatie": "Hyperammoniëmie",
+    "route": "Oraal",
+    "doelgroep": "0 jaar tot 18 jaar",
+    "dosering": [
+     "1.000 mg/kg/dag in 3 doses. Max: 100 g/dag.",
+     "1000 mg/kg/dag = 1,5 ml/kg/dag stroop 667 mg/ml Behandeling bij hyperammoniemie ter evacuatie van bacterien (mogelijke ammoniakbron) uit de tractus digestivus. Behandeling in overleg met een kinderarts-specialist (metabole ziekten) die ervaring heeft met gebruik van lactulose voor deze indicatie."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/40/lactulose"
+ },
+ "esomeprazol": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Gastro-oesofageale reflux ziekte",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 12 jaar en 5 tot 10 kg",
+    "dosering": [
+     "5 mg/dag in 1 dosis",
+     "LET OP: Vaste dosering ipv mg/kg dosering!"
+    ]
+   },
+   {
+    "indicatie": "Gastro-oesofageale reflux ziekte",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 12 jaar en ≥ 10 kg",
+    "dosering": [
+     "10 mg/dag in 1 dosis",
+     "Behandelduur: Tot 8 weken",
+     "Maagsapresistente granules"
+    ]
+   },
+   {
+    "indicatie": "Gastro-oesofageale reflux ziekte",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "20 mg/dag in 1 dosis",
+     "Behandelduur: Gedurende maximaal 4 weken, bij recidiverende klachten onderhoud 20 mg eenmaal per dag."
+    ]
+   },
+   {
+    "indicatie": "Gastro-oesofageale reflux ziekte",
+    "route": "Intraveneus",
+    "doelgroep": "a terme neonaat",
+    "dosering": [
+     "0,5 mg/kg/dag in 1 dosis",
+     "Advies inname/toediening: Infusie in 10-30 min, injectie in minimaal 3 minuten"
+    ]
+   },
+   {
+    "indicatie": "Gastro-oesofageale reflux ziekte",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 1 jaar",
+    "dosering": [
+     "0,5 - 1 mg/kg/dag in 1 dosis. Max: 10 mg/dag.",
+     "Advies inname/toediening: Infusie in 10-30 min, injectie in minimaal 3 minuten"
+    ]
+   },
+   {
+    "indicatie": "Gastro-oesofageale reflux ziekte",
+    "route": "Intraveneus",
+    "doelgroep": "1 jaar tot 12 jaar",
+    "dosering": [
+     "10 mg/dag in 1 dosis",
+     "Infusie in 10-30 min, injectie in minimaal 3 minuten"
+    ]
+   },
+   {
+    "indicatie": "Gastro-oesofageale reflux ziekte",
+    "route": "Intraveneus",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "20 mg/dag in 1 dosis",
+     "Infusie in 10-30 min, injectie in minimaal 3 minuten"
+    ]
+   },
+   {
+    "indicatie": "Eradicatie H.Pylori",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "1,5 - 2,5 mg/kg/dag in 2 doses. Max: 80 mg/dag.",
+     "Behandelduur: 14 dagen",
+     "Als onderdeel van combinatie therapie: Bij goede claritromycine gevoeligheid: triple therapie met PPI-amoxicilline-claritromycine Claritromycine resistent of gevoeligheid onbekend: PPI-amoxicilline-metronidazol al dan niet in combinatie met een bismut preparaat."
+    ]
+   },
+   {
+    "indicatie": "Reflux oesophagitis",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 12 jaar en 5 tot 10 kg",
+    "dosering": [
+     "5 mg/dag in 1 dosis"
+    ]
+   },
+   {
+    "indicatie": "Reflux oesophagitis",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 12 jaar en 10 tot 20 kg",
+    "dosering": [
+     "10 mg/dag in 1 dosis"
+    ]
+   },
+   {
+    "indicatie": "Reflux oesophagitis",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 12 jaar en ≥ 20 kg",
+    "dosering": [
+     "10 - 20 mg/dag in 1 dosis",
+     "Behandelduur: 8 weken",
+     "Maagsapresistente granules"
+    ]
+   },
+   {
+    "indicatie": "Reflux oesophagitis",
+    "route": "Oraal",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "40 mg/dag in 1 dosis",
+     "Behandelduur: Behandelduur 4-8 weken. Ter voorkoming van recidieven kan een onderhoudsbehandeling van 20 mg/dag in 1 dosis gevolgd worden."
+    ]
+   },
+   {
+    "indicatie": "Reflux oesophagitis",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 12 jaar en 5 tot 10 kg",
+    "dosering": [
+     "5 mg/dag in 1 dosis"
+    ]
+   },
+   {
+    "indicatie": "Reflux oesophagitis",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 12 jaar en 10 tot 20 kg",
+    "dosering": [
+     "10 mg/dag in 1 dosis"
+    ]
+   },
+   {
+    "indicatie": "Reflux oesophagitis",
+    "route": "Intraveneus",
+    "doelgroep": "1 maand tot 12 jaar en ≥ 20 kg",
+    "dosering": [
+     "10 - 20 mg/dag in 1 dosis",
+     "Infusie in 10-30 min, injectie in minimaal 3 minuten."
+    ]
+   },
+   {
+    "indicatie": "Reflux oesophagitis",
+    "route": "Intraveneus",
+    "doelgroep": "12 jaar tot 18 jaar",
+    "dosering": [
+     "40 mg/dag in 1 dosis",
+     "Infusie in 10-30 min, injectie in minimaal 3 minuten."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/521/esomeprazol"
+ },
+ "atovaquonproguanil": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Behandeling ongecompliceerde malaria",
+    "route": "Oraal",
+    "doelgroep": "5 tot 9 kg",
+    "dosering": [
+     "Atovaquon/proguanil: 125/50 mg/dag in 1 dosis",
+     "Behandelduur: 3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Behandeling ongecompliceerde malaria",
+    "route": "Oraal",
+    "doelgroep": "9 tot 11 kg",
+    "dosering": [
+     "Atovaquon/proguanil: 187,5/75 mg/dag in 1 dosis",
+     "Behandelduur: 3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Behandeling ongecompliceerde malaria",
+    "route": "Oraal",
+    "doelgroep": "11 tot 21 kg",
+    "dosering": [
+     "Atovaquon+proguanil : 250/100 mg/dag in 1 dosis",
+     "Behandelduur: 3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Behandeling ongecompliceerde malaria",
+    "route": "Oraal",
+    "doelgroep": "21 tot 31 kg",
+    "dosering": [
+     "Atovaquon/proguanil: 500/200 mg/dag in 1 dosis",
+     "Behandelduur: 3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Behandeling ongecompliceerde malaria",
+    "route": "Oraal",
+    "doelgroep": "31 tot 41 kg",
+    "dosering": [
+     "Atovaquon+proguanil: 750/300 mg/dag in 1 dosis",
+     "Behandelduur: 3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Behandeling ongecompliceerde malaria",
+    "route": "Oraal",
+    "doelgroep": "≥ 41 kg",
+    "dosering": [
+     "Atovaquon/proguanil: 1000/400 mg/dag in 1 dosis",
+     "Behandelduur: 3 dagen"
+    ]
+   },
+   {
+    "indicatie": "Profylaxe malaria",
+    "route": "Oraal",
+    "doelgroep": "5 tot 9 kg",
+    "dosering": [
+     "Atovaquon/proguanil: 31,25 /12,5 mg/dag in 1 dosis",
+     "Behandelduur: De profylaxe van malaria moet: • 24 tot 48 uur vóór het betreden van het malariarisicogebied worden gestart • gedurende de verblijfsperiode worden gebruikt • tot 7 dagen na het verlaten van het risico gebied worden gecontinueerd"
+    ]
+   },
+   {
+    "indicatie": "Profylaxe malaria",
+    "route": "Oraal",
+    "doelgroep": "9 tot 11 kg",
+    "dosering": [
+     "Atovaquon/proguanil: 46,875 /18,75 mg/dag in 1 dosis",
+     "Behandelduur: De profylaxe van malaria moet: • 24 tot 48 uur vóór het betreden van het malariarisicogebied worden gestart • gedurende de verblijfsperiode worden gebruikt • tot 7 dagen na het verlaten van het risico gebied worden gecontinueerd"
+    ]
+   },
+   {
+    "indicatie": "Profylaxe malaria",
+    "route": "Oraal",
+    "doelgroep": "11 tot 21 kg",
+    "dosering": [
+     "Atovaquon/proguanil: 62,5/25 mg/dag in 1 dosis",
+     "Behandelduur: De profylaxe van malaria moet: • 24 tot 48 uur vóór het betreden van het malariarisicogebied worden gestart • gedurende de verblijfsperiode worden gebruikt • tot 7 dagen na het verlaten van het risico gebied worden gecontinueerd"
+    ]
+   },
+   {
+    "indicatie": "Profylaxe malaria",
+    "route": "Oraal",
+    "doelgroep": "21 tot 31 kg",
+    "dosering": [
+     "Atovaquon/proguanil: 125/50 mg/dag in 1 dosis",
+     "Behandelduur: De profylaxe van malaria moet: • 24 tot 48 uur vóór het betreden van het malariarisicogebied worden gestart • gedurende de verblijfsperiode worden gebruikt • tot 7 dagen na het verlaten van het risico gebied worden gecontinueerd"
+    ]
+   },
+   {
+    "indicatie": "Profylaxe malaria",
+    "route": "Oraal",
+    "doelgroep": "31 tot 41 kg",
+    "dosering": [
+     "Atovaquon/proguanil: 187,5/75 mg/dag in 1 dosis",
+     "Behandelduur: De profylaxe van malaria moet: • 24 tot 48 uur vóór het betreden van het malariarisicogebied worden gestart • gedurende de verblijfsperiode worden gebruikt • tot 7 dagen na het verlaten van het risico gebied worden gecontinueerd"
+    ]
+   },
+   {
+    "indicatie": "Profylaxe malaria",
+    "route": "Oraal",
+    "doelgroep": "≥ 41 kg",
+    "dosering": [
+     "Atovaquon/proguanil: 250/100 mg/dag in 1 dosis",
+     "Behandelduur: De profylaxe van malaria moet: • 24 tot 48 uur vóór het betreden van het malariarisicogebied worden gestart • gedurende de verblijfsperiode worden gebruikt • tot 7 dagen na het verlaten van het risico gebied worden gecontinueerd"
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/98/atovaquonproguanil"
+ },
+ "mefloquine": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Profylaxe malaria",
+    "route": "Oraal",
+    "doelgroep": "≥ 5 kg",
+    "dosering": [
+     "5 mg/kg/dosis 1 x per week.",
+     "Behandelduur: Start 10 dagen voor vertrek naar endemisch gebied (d.w.z. 10 dagen en 3 dagen voor vertrek 1 dosis), daarna 1 x per week tot 4 weken na het verlaten van het endemische gebied. Mocht het niet mogelijk zijn om 10 dagen voor vertrek te starten, dan moet een oplaaddosis worden gegeven: de wekelijkse chemoprofylactische dosis wordt dan op 3 opeenvolgende dagen (dag 1, 2 en 3) ingenomen, op dag 8 en vervolgens wekelijks",
+     "Advies inname/toediening: De tabletten mogen worden gebroken en gesuspendeerd in een beetje water, melk of een andere drank.",
+     "Overeenkomend met: 5-20 kg: 62,5 mg/dosis > 20-30 kg: 125 mg/dosis > 30-45 kg: 187,5 mg/dosis > 45 kg: 250 mg/dosis"
+    ]
+   },
+   {
+    "indicatie": "Behandeling ongecompliceerde malaria",
+    "route": "Oraal",
+    "doelgroep": "≥ 5 kg",
+    "dosering": [
+     "Totale behandeldosis: 20 - 25 mg/kg/dag in 2 - 3 doses. Max: 1.500 mg/dag.",
+     "Behandelduur: 1 dag",
+     "Advies inname/toediening: Tabletten mogen gebroken worden en gesuspendeerd in water, melk of een andere drank.",
+     "Overeenkomend met 62,5 mg per 2,5-3 kg lichaamsgewicht of 250 mg per 10-12 kg lichaamsgewicht."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/574/mefloquine"
+ },
+ "ivermectine-oraal": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Strongyloïdiase, scabies, myiasis veroorzaakt door Hypoderma tarandi",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "0,2 mg/kg/dosis, éénmalig.",
+     "Zo nodig herhalen na 7-14 dagen. Voor zeer jonge kinderen (< 15 kg) is geen geschikte toedieningsvorm in de handel. Schrijf ivermectine daarom alleen voor als er geen alternatief is. Overleg met de apotheker over de toedieningsvorm-en wijze."
+    ]
+   },
+   {
+    "indicatie": "Microfilariëmie",
+    "route": "Oraal",
+    "doelgroep": "1 maand tot 18 jaar",
+    "dosering": [
+     "0,15 - 0,2 mg/kg/dosis 1 x per 6 maanden. Dosering verdubbelen indien de behandeling slechts éénmaal per jaar kan plaatsvinden."
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/16418/ivermectine-oraal"
+ },
+ "ketotifen-oraal": {
+  "naam": "",
+  "regels": [
+   {
+    "indicatie": "Allergische huidaandoeningen, allergische rinitis en profylaxe van allergisch astma",
+    "route": "Oraal",
+    "doelgroep": "6 maanden tot 3 jaar",
+    "dosering": [
+     "1 mg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Allergische huidaandoeningen, allergische rinitis en profylaxe van allergisch astma",
+    "route": "Oraal",
+    "doelgroep": "3 jaar tot 6 jaar",
+    "dosering": [
+     "1 - 2 mg/dag in 2 doses."
+    ]
+   },
+   {
+    "indicatie": "Allergische huidaandoeningen, allergische rinitis en profylaxe van allergisch astma",
+    "route": "Oraal",
+    "doelgroep": "6 jaar tot 18 jaar",
+    "dosering": [
+     "2 - 4 mg/dag in 2 doses.",
+     "Advies inname/toediening: Patiënten die gemakkelijk slaperig worden, dienen te beginnen met ½ tablet à 1 mg ('s avonds), dan tweemaal daags ½ tablet à 1 mg om vervolgens de gebruikelijke dagdosering in ca. 5 dagen te bereiken"
+    ]
+   }
+  ],
+  "url": "https://www.kinderformularium.nl/geneesmiddel/3131/ketotifen-oraal"
  }
 }

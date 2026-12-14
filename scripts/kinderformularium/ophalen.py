@@ -46,6 +46,22 @@ STOFFEN = [
     (149, "prednisolon"),
     (18, "ibuprofen"),
     (21, "paracetamol"),
+    # Prioriteit 2 (ids uit /geneesmiddelen.json, 14-12-2026)
+    (39, "macrogol-3350electrolyten"),
+    (38, "macrogol-4000"),
+    (257, "desloratadine"),
+    (373, "ferrofumaraat-ijzer-oraal"),
+    (95, "nystatine"),
+    (4387, "albendazol"),
+    (99, "mebendazol"),
+    (8, "cetirizine"),
+    (145, "levocetirizine"),
+    (40, "lactulose"),
+    (521, "esomeprazol"),
+    (98, "atovaquonproguanil"),
+    (574, "mefloquine"),
+    (16418, "ivermectine-oraal"),
+    (3131, "ketotifen-oraal"),
 ]
 
 
