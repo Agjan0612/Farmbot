@@ -61,6 +61,13 @@ UITBREIDING = {
 }
 # Bij ibuprofen rectaal geen vaste tabel: volgens de NHG alleen bij uitzondering (magistraal).
 
+# Bekende afwijkingen van de bijsluiter: (stof, vorm, leeftijd in maanden) -> opmerking. Geldt voor
+# de categorie waar die leeftijd in valt. Besluit AG 14-12-2026: bij 8 jaar de NHG-grens volgen.
+AFWIJKING_BIJSLUITER = {
+    ("paracetamol", "tablet", 8 * 12): "Bij 8 jaar wijkt dit af van de bijsluiter (Teva 500 mg: ½ tablet bij "
+                                       "6-9 jaar); Farmbot volgt de NHG-grens (besluit AG 14-12-2026).",
+}
+
 WAARSCHUWINGEN = {
     "paracetamol": "Niet combineren of afwisselen met een NSAID (NHG-Standaard Pijn).",
     "ibuprofen": "Geen NSAID bij waterpokken of gordelroos; niet combineren of afwisselen met "
@@ -205,7 +212,10 @@ def main():
                          lft_min_mnd=g["van"], lft_max_mnd=g["tot"],
                          gewicht_mediaan_kg=f"{fmt(g['licht'])}–{fmt(g['zwaar'])}", grenzen=grenzen,
                          doseertabel_nr=nr, doseertabel_status=regel["status"],
-                         waarschuwing=" ".join(w for w in (WAARSCHUWINGEN.get(stof), WAARSCHUWINGEN.get((stof, vorm))) if w))
+                         waarschuwing=" ".join(w for w in (
+                             WAARSCHUWINGEN.get(stof), WAARSCHUWINGEN.get((stof, vorm)),
+                             *(t for (st, vo, m), t in AFWIJKING_BIJSLUITER.items()
+                               if st == stof and vo == vorm and g["van"] <= m < g["tot"])) if w))
                 if b:
                     _, _, sterkte, mg, ml, n, markering = b
                     if ml == "½":

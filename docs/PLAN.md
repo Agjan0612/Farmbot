@@ -452,6 +452,10 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    (250 mg). ✅ Halve tablet gevalideerd.
    - **Tabletten pas vanaf 6 jaar** (besloten 13-12-2026). Jongere kinderen krijgen alleen drank
      of een zetpil. Instelling `VORM_MIN_LEEFTIJD` in het script.
+   - Vergeleken met de bijsluiter van paracetamol 500 mg (Teva): komt overeen, behalve bij 8 jaar
+     (bijsluiter ½ tablet, Farmbot 1 tablet max 3× volgens de NHG-grens). Besluit 14-12-2026: zo
+     laten, met een opmerking bij de regel. Farmbot blijft ook onder de 60 mg/kg/dag en max 4×
+     per dag, waar de bijsluiter aan de bovenkant tot 6× per dag toestaat.
    - ⏳ Valideren: paracetamol tablet 6 t/m 7 jaar (½ tablet, zelfde dosis, kortere
      leeftijdsrange) en 8 t/m 9 jaar (1 tablet 500 mg max 3×, NHG-grens).
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
