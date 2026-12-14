@@ -445,9 +445,7 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
      daarin niets, dan **de NHG-grens: tot 20 mg/kg per gift bij maximaal 3 giften per dag**
      (60 mg/kg/dag; besloten 13-12-2026). Zo'n regel is gemarkeerd met NHG-GRENS. Voorbeeld:
      9 jaar → 1 tablet 500 mg, zo nodig max 3× per dag.
-   ✅ Alle 49 regels met vaste dosis per leeftijd gevalideerd op 13-12-2026
-   (`validaties_vaste_dosis.json`). Een vaste dosis is alleen bruikbaar als de bronregel in de
-   doseertabel ook gevalideerd is.
+   Een vaste dosis is alleen bruikbaar als de bronregel in de doseertabel ook gevalideerd is.
    ✅ Sterktes bevestigd: zetpil 60, 120, 240, 500 en 1000 mg; tablet 500 mg, ook als halve tablet
    (250 mg). ✅ Halve tablet gevalideerd.
    - **Tabletten pas vanaf 6 jaar** (besloten 13-12-2026). Jongere kinderen krijgen alleen drank
@@ -456,7 +454,8 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
      (bijsluiter ½ tablet, Farmbot 1 tablet max 3× volgens de NHG-grens). Besluit 14-12-2026: zo
      laten, met een opmerking bij de regel. Farmbot blijft ook onder de 60 mg/kg/dag en max 4×
      per dag, waar de bijsluiter aan de bovenkant tot 6× per dag toestaat.
-   - ✅ Alle 49 regels met vaste dosis per leeftijd gevalideerd (laatste twee op 14-12-2026).
+   - ✅ Alle 49 regels met vaste dosis per leeftijd gevalideerd, 13 en 14-12-2026
+     (`validaties_vaste_dosis.json`).
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
    kan (regels in §4.2). ✅ Bevestigd 13-12-2026: maximaal 10% afwijking; een vaste dosis in mg wordt
    niet afgerond, een dosis per kg wel (ook zonder range, dan binnen 10% en onder de maxima).
