@@ -422,5 +422,21 @@
   "identiteit": "Ibuprofen|Oraal|tablet|120|144",
   "stof": "Ibuprofen",
   "omschrijving": "tablet 10 t/m 11 jaar: GEEN passende tablet: doseer op gewicht of kies een andere vorm"
+ },
+ "23950c8569c2": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-14",
+  "nr": 28,
+  "identiteit": "Paracetamol|Oraal|tablet|72|96",
+  "stof": "Paracetamol",
+  "omschrijving": "tablet 6 t/m 7 jaar: ½ tablet 500 mg (250 mg), zo nodig max 4x per dag"
+ },
+ "2fa96fdbc05b": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-14",
+  "nr": 29,
+  "identiteit": "Paracetamol|Oraal|tablet|96|120",
+  "stof": "Paracetamol",
+  "omschrijving": "tablet 8 t/m 9 jaar: 1 tablet 500 mg, zo nodig max 3x per dag | NHG-GRENS: bij 27 kg 18,5 mg/kg/gift, boven het KF-maximum van 15; toegestaan tot 20 mg/kg/gift bij max 3x per dag (NHG-Standaard Pijn M106 tabel 4)"
  }
 }

@@ -456,8 +456,7 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
      (bijsluiter ½ tablet, Farmbot 1 tablet max 3× volgens de NHG-grens). Besluit 14-12-2026: zo
      laten, met een opmerking bij de regel. Farmbot blijft ook onder de 60 mg/kg/dag en max 4×
      per dag, waar de bijsluiter aan de bovenkant tot 6× per dag toestaat.
-   - ⏳ Valideren: paracetamol tablet 6 t/m 7 jaar (½ tablet, zelfde dosis, kortere
-     leeftijdsrange) en 8 t/m 9 jaar (1 tablet 500 mg max 3×, NHG-grens).
+   - ✅ Alle 49 regels met vaste dosis per leeftijd gevalideerd (laatste twee op 14-12-2026).
 7. ✅ Afronding: berekenen op 0,1 ml, met een suggestie om af te ronden op 0,5 ml als dat veilig
    kan (regels in §4.2). ✅ Bevestigd 13-12-2026: maximaal 10% afwijking; een vaste dosis in mg wordt
    niet afgerond, een dosis per kg wel (ook zonder range, dan binnen 10% en onder de maxima).
