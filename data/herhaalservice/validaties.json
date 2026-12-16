@@ -3,5 +3,11 @@
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-16",
   "omschrijving": "rekenregels overbrugging herhaalservice + testgevallen A-D"
+ },
+ "e9e9c07d619d": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "onderdeel": "teksten",
+  "omschrijving": "teksten overbrugging: checklist, recept, bewijslast, notitie"
  }
 }

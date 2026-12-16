@@ -91,7 +91,7 @@ de lijst van besluiten en open punten).
 - De nazendingenlijst uit Sanday heeft **geen verzekeraar**. Farmbot toont daarom het advies voor
   Menzis, VGZ en ZK naast elkaar, plus een kolom "overige verzekeraars".
 
-### Overbrugging herhaalservice: rekenregels gevalideerd
+### Overbrugging herhaalservice: rekenregels en teksten gevalideerd
 
 - Rekenregels in `scripts/herhaalservice/overbrugging.py` (docstring), samengevat in §4.3 van het
   plan. Gevalideerd 16-12-2026 met 4 testgevallen (gebruik omhoog, gebruik omlaag, nieuw product,
@@ -102,16 +102,18 @@ de lijst van besluiten en open punten).
 - Besluiten AG 16-12-2026: startdatum overbrugging = de dag dat de voorraad op is; afronden op hele
   tabletten; zo nodig telt niet mee; wisselend schema = gemiddelde per dag; halve tabletten beoordeelt
   de apotheek zelf; andere sterkte = oude stoppen, nieuwe starten (situatie nieuw product); geen
-  marge in dagen.
+  marge in dagen; bij gebruik omlaag gaat de herhaaldatum van de regel naar de datum op, en na de
+  overbrugging terug naar de herhaaldatum van de rest.
+- Teksten in `scripts/herhaalservice/uitvoer.py`: checklist herhaalprofiel, overbruggingsrecept,
+  bewijslast (de berekening) en notitie receptcommunicatie. Gevalideerd 16-12-2026, zelfde
+  mechanisme (`uitvoer.py --valideer`).
 
 ## Open punten
 
-1. **Overbrugging herhaalservice afmaken.** Rekenregels zijn gevalideerd. Open:
-   - gebruik omlaag: zet de medewerker de herhaaldatum van de regel in Sanday op de datum op, of
-     direct op de volgende herhaaldatum van de rest?
-   - teksten opstellen en laten valideren: overbruggingsrecept, bewijslast (berekening), checklist
-     herhaalprofiel en notitie in de receptcommunicatie.
-   Daarna: de website (week 1 van het plan).
+1. **Overbrugging herhaalservice:** rekenregels en teksten gevalideerd. Nog open: welke voorschrijver
+   op het handmatige overbruggingsrecept komt (voorschrijver van het nieuwe recept of de apotheek).
+   Volgende stap: de website (week 1 van het plan) met deze module als eerste scherm; de rekenregels
+   gaan dan mee naar TypeScript, met dezelfde 4 testgevallen.
 2. Mosadex-inloggegevens instellen als geheime instelling op de server, samen met de
    projectapotheker, zodra de hosting staat.
 3. NKFK benaderen over de licentie voor het gebruik van Kinderformularium-gegevens (doet de

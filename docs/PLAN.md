@@ -298,6 +298,9 @@ Overbrugging 118 − 59                      = 59 st, start 30 jan
    hoeveelheid. Bewijslast voor de apotheker: het recept en de berekening.
 3. De patiënt informeren: een notitie in de receptcommunicatie.
 
+Bij gebruik omlaag gaat de herhaaldatum van de regel naar de datum op en na de overbrugging terug
+naar de herhaaldatum van de rest. Teksten gevalideerd 16-12-2026 (`scripts/herhaalservice/uitvoer.py`).
+
 **Herhaalprofiel in Sanday:** Herhaaldatum PAH-profiel; per regel Artikel, Dosering (met
 ingangsdatum), C (verstrekking of profielwijziging nog te controleren), Hvh, Uitgifte-periode,
 Herhaaldatum (kan per regel afwijken), Afr. (afroepbaar), Laatste uitgifte, Autorisatie t/m,

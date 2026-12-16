@@ -6,6 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts/herhaalservice"))
 
 import overbrugging  # noqa: E402
+import uitvoer  # noqa: E402
 
 
 def test_testgevallen_kloppen():
@@ -14,3 +15,7 @@ def test_testgevallen_kloppen():
 
 def test_rekenregels_gevalideerd():
     assert overbrugging.status().startswith("GEVALIDEERD")
+
+
+def test_teksten_gevalideerd():
+    assert uitvoer.status().startswith("GEVALIDEERD")

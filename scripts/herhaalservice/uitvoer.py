@@ -1,6 +1,10 @@
-"""Overbrugging herhaalservice: teksten voor de medewerker (CONCEPT, nog niet gevalideerd).
+"""Overbrugging herhaalservice: teksten voor de medewerker (gevalideerd 16-12-2026, zie validaties.json).
 
 Gebruik:  python3 scripts/herhaalservice/uitvoer.py      (toont de teksten voor de testgevallen)
+          python3 scripts/herhaalservice/uitvoer.py --valideer "<naam>" [JJJJ-MM-DD]
+                    (legt de validatie vast; alleen na expliciet akkoord van de projectapotheker)
+
+Validatie: de vingerafdruk omvat deze docstring, de functie `teksten`, VOORBEHOUD en NAMEN.
 
 De getallen komen uit overbrugging.bereken (gevalideerde rekenregels). Dit bestand maakt er alleen
 tekst van. Per casus vier blokken:
@@ -13,9 +17,13 @@ Besluit AG 16-12-2026: bij gebruik omlaag zet de medewerker de herhaaldatum van 
 datum dat de voorraad op is.
 """
 
-from datetime import date
+import datetime as dt
+import hashlib
+import inspect
+import json
+import sys
 
-from overbrugging import VOORBEELDEN, bereken, d, fmt
+from overbrugging import VALIDATIES, VOORBEELDEN, bereken, d
 
 VOORBEHOUD = "Voorstel Farmbot – controle door apotheker vereist."
 
@@ -82,7 +90,32 @@ NAMEN = {
     "D": ("Metoprolol 50 mg tablet", "1D1T", "2D1T"),
 }
 
+SLEUTEL = "teksten"
+
+
+def vingerafdruk() -> str:
+    inhoud = "\n".join([__doc__, inspect.getsource(teksten), VOORBEHOUD, repr(NAMEN)])
+    return hashlib.sha256(inhoud.encode("utf-8")).hexdigest()[:12]
+
+
+def status() -> str:
+    val = json.loads(VALIDATIES.read_text(encoding="utf-8")) if VALIDATIES.exists() else {}
+    v = val.get(vingerafdruk())
+    if v and v.get("onderdeel") == SLEUTEL:
+        return f"GEVALIDEERD ({v['door']}, {v['op']})"
+    return "OPNIEUW VALIDEREN" if any(x.get("onderdeel") == SLEUTEL for x in val.values()) else "CONCEPT"
+
+
+def valideer(door: str, op: str):
+    val = json.loads(VALIDATIES.read_text(encoding="utf-8")) if VALIDATIES.exists() else {}
+    val[vingerafdruk()] = {"door": door, "op": op, "onderdeel": SLEUTEL,
+                           "omschrijving": "teksten overbrugging: checklist, recept, bewijslast, notitie"}
+    VALIDATIES.write_text(json.dumps(val, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--valideer"]:
+        valideer(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else dt.date.today().isoformat())
     for titel, invoer, _ in VOORBEELDEN:
         artikel, oud, nieuw = NAMEN[titel[0]]
         print("=" * 80)
@@ -92,3 +125,4 @@ if __name__ == "__main__":
             for r in regels:
                 print("  " + r)
         print(f"\n  {VOORBEHOUD}\n")
+    print("Status teksten:", status())
