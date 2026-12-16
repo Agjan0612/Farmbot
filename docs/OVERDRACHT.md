@@ -110,8 +110,9 @@ de lijst van besluiten en open punten).
 
 ## Open punten
 
-1. **Overbrugging herhaalservice:** rekenregels en teksten gevalideerd. Nog open: welke voorschrijver
-   op het handmatige overbruggingsrecept komt (voorschrijver van het nieuwe recept of de apotheek).
+1. **Overbrugging herhaalservice:** rekenregels en teksten gevalideerd. Besluit 16-12-2026:
+   voorschrijver op het overbruggingsrecept = voorschrijver van het nieuwe recept (in de teksten
+   verwerkt; teksten wachten op hervalidatie).
    Volgende stap: de website (week 1 van het plan) met deze module als eerste scherm; de rekenregels
    gaan dan mee naar TypeScript, met dezelfde 4 testgevallen.
 2. Mosadex-inloggegevens instellen als geheime instelling op de server, samen met de

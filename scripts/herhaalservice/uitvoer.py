@@ -14,7 +14,8 @@ tekst van. Per casus vier blokken:
   4. Notitie in de receptcommunicatie (patiënt informeren)
 
 Besluit AG 16-12-2026: bij gebruik omlaag zet de medewerker de herhaaldatum van de regel op de
-datum dat de voorraad op is.
+datum dat de voorraad op is. Voorschrijver op het handmatige overbruggingsrecept = de voorschrijver
+van het nieuwe recept.
 """
 
 import datetime as dt
@@ -28,7 +29,7 @@ from overbrugging import VALIDATIES, VOORBEELDEN, bereken, d
 VOORBEHOUD = "Voorstel Farmbot – controle door apotheker vereist."
 
 
-def teksten(artikel, oud_dosering, nieuw_dosering, invoer):
+def teksten(artikel, oud_dosering, nieuw_dosering, invoer, voorschrijver="[voorschrijver van het recept]"):
     u = bereken(**invoer)
     omhoog = u.datum_op < invoer["synchronisatiedatum"]
     nieuw_product = invoer["oud_gebruik"] == 0
@@ -54,6 +55,7 @@ def teksten(artikel, oud_dosering, nieuw_dosering, invoer):
             f"Hoeveelheid: {u.overbrugging} st",
             f"Startdatum:  {d(u.datum_op)}",
             f"Overbrugt tot de herhaaldatum {d(u.overbruggen_tot)}",
+            f"Voorschrijver: {voorschrijver}",
         ]
     else:
         recept = ["Geen overbrugging nodig: de voorraad loopt precies tot de herhaaldatum."]
