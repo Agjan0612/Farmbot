@@ -86,8 +86,10 @@ Een ander merk van dezelfde sterkte mag vaak niet van de verzekeraar. Je zoekt d
 toegestaan alternatief.
 
 **Invoer**
-- Een foto of screenshot van de lijst met niet-binnengekomen recepten, óf een geplakte lijst.
-  Claude leest daaruit per regel product, sterkte, hoeveelheid en verzekeraar.
+- Een schermafbeelding van de lijst met niet-binnengekomen recepten (Sanday kan de lijst niet
+  exporteren; bevestigd 16-12-2026). Claude leest daaruit per regel product, sterkte en hoeveelheid.
+- Of: de gebruiker zoekt één product met leveringsproblemen op of toetst het in (naam, ZI- of
+  KNMP-nummer).
 - De gebruiker bevestigt of corrigeert de gelezen lijst voordat er iets wordt berekend.
 
 **Bronnen**
@@ -95,7 +97,7 @@ toegestaan alternatief.
 |---|---|---|
 | Preferentielijsten Menzis, VGZ, Zilveren Kruis | Welk merk is preferent, per stof en sterkte | Automatisch van de websites van de verzekeraars (`data/preferentie/`) |
 | Groothandel (Mosadex) | Actuele leverbaarheid per artikel | Live, automatisch via de groothandelswebsite (zie §6) |
-| Productgegevens (G-Standaard via Sanday-export) | Sterktes, deelbaarheid of breukstreep, toedieningsvorm, ZI/HPK | Export of beheertabel |
+| Productgegevens (Z-index-uitdraai) | Werkzame stof, ATC, toedieningsweg, sterkte, PRK/ZI | Uitdraai, zoals voor de skill alternatieven binnen dezelfde stof. Halveerbaarheid controleert de apotheek zelf (besluit 16-12-2026) |
 | Regels per verzekeraar bij niet-leverbaarheid | Wat mag je bij een tekort, en hoe declareer of documenteer je | Uitgezocht voor de drie verzekeraars (`data/preferentie/README.md`), vastgesteld door de apotheker |
 | Farmanco (KNMP) | Bekende tekorten en verwachte leverdatum | Ter info, link |
 
@@ -134,7 +136,7 @@ een kopieerbare etikettekst of notitie. De hele lijst is te exporteren als werkl
 
 *Zoekresultaten Mosadex ("Assortiment raadplegen")*
 - Zoeken kan op omschrijving (bijvoorbeeld `esomeprazol 20mg`, alle woorden moeten voorkomen) en
-  waarschijnlijk ook op artikelnummer of KNMP-nummer.
+  op KNMP-nummer (= ZI-nummer); bevestigd 16-12-2026.
 - Per artikel toont het portaal: artikelnummer, status (**P** = preferent bij één of meer
   verzekeraars), omschrijving, pictogram "er zijn alternatieven", inhoud, **voorraad (groene J =
   leverbaar, rode N = niet leverbaar; bevestigd 13-12-2026)**, categorie, leverancier, **KNMP-nummer (= ZI-nummer)** en **verwachte leverdatum**.
@@ -167,8 +169,10 @@ leverbaar. Farmbot zou hier voorstellen: (1) als de patiënt genoeg heeft tot 28
 de preferente Sun-variant; (2) anders overleggen met de voorschrijver over een tijdelijk andere
 maagzuurremmer, met een kant-en-klare tekst voor dat verzoek.
 
-> De bestaande logica uit het project "Levertekorten / alternatieven binnen dezelfde stof"
-> (Mosadex) kan hier grotendeels worden hergebruikt.
+> De logica van de skill "alternatieven binnen dezelfde stof" (project Levertekorten, regels
+> juli 2026: match op stof + ATC-4, route-poort, sterkte ×½ tot ×4, niet breken bij MGA/MSR/capsule,
+> cascade andere vorm → andere sterkte → beide → niet-uitwisselbare vorm) wordt hergebruikt voor
+> stap 1–4 van de beslisboom.
 
 ### 4.2 Kinderdosering
 
@@ -317,8 +321,8 @@ Voorschrijver. De hoeveelheid van de laatste uitgifte staat in het verstrekkinge
 | AI | Claude API (vision voor foto's, chat met tools die de modules aanroepen) | Foto's lezen, vrije tekst begrijpen, doorverwijzen |
 | Data | Database (Postgres, bijvoorbeeld Supabase, EU-regio) voor tabellen, ideeënbus en gebruikslog | Beheerbaar via een beheerscherm |
 | Groothandelskoppeling | Op de server: inloggen op het portaal en de eigen dataverzoeken van de site gebruiken; Playwright (onzichtbare browser) als terugval | Live leverbaarheid zonder handwerk (zie §6) |
-| Inloggen | Microsoft-account (Entra ID) van de Apothekersgroep | Alleen eigen medewerkers, geen apart wachtwoord; werkt vanaf elke laptop, ook in andere apotheken |
-| Hosting | EU-hosting (Vercel EU of Azure), akkoord van de Apothekersgroep/IT | AVG |
+| Inloggen | E-mail + wachtwoord (besluit 16-12-2026) | Alleen eigen medewerkers; accounts beheerd door de apotheker; werkt vanaf elke laptop |
+| Hosting | Azure (EU), samen in te richten (besluit 16-12-2026); akkoord van de Apothekersgroep/IT | AVG |
 
 **Module-anatomie** (zo voeg je later een idee toe):
 ```
@@ -370,8 +374,7 @@ reserve.
   met een korte cache van ongeveer 15 minuten. Er komt geen massale bevraging. De belasting blijft
   zo vergelijkbaar met een assistent die zelf zoekt, en het account loopt geen risico op blokkering.
 - Bij voorkeur een apart account voor Farmbot, zodat herkenbaar is welk verkeer van Farmbot komt.
-- Lees de gebruiksvoorwaarden van het portaal nog even na: het is jullie account dat op het spel
-  staat.
+- ✅ Gebruiksvoorwaarden van het portaal gelezen en akkoord (16-12-2026).
 - Een dagelijkse controle test of inloggen en zoeken nog werken. Zo niet, dan krijgt de beheerder
   een melding en toont de module dat de leverbaarheid tijdelijk niet live is.
 
@@ -433,9 +436,8 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
 ## 9. Wat ik nodig heb
 
 **Voorbeelden (geanonimiseerd)**
-1. ⏳ 2–3 screenshots of exports van een nazendingenlijst zoals jullie die nu zien.
-2. ⏳ Screenshots van de zoekflow op de groothandelssite: inlogscherm, zoeken op een artikel en hoe
-   de leverbaarheid eruitziet.
+1. ✅ Nazendingenlijst: schermafbeelding (Sanday kan niet exporteren) of één product opzoeken.
+2. ✅ Zoekflow groothandelssite bekend; zoeken op KNMP/ZI werkt; gebruiksvoorwaarden akkoord.
 3. ✅ Verzekeraars: Menzis, Zilveren Kruis en VGZ. De lijsten worden automatisch opgehaald
    (`data/preferentie/`).
 4. ✅ Overbrugging: schetsen van 3 situaties (gebruik omhoog, omlaag, nieuw product) en een

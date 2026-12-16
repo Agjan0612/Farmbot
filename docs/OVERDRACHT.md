@@ -119,6 +119,15 @@ de lijst van besluiten en open punten).
    projectapotheker, zodra de hosting staat.
 3. NKFK benaderen over de licentie voor het gebruik van Kinderformularium-gegevens (doet de
    projectapotheker).
+4. **Nazendingen (volgende focus, besluit 16-12-2026):** invoer is een schermafbeelding of één
+   product opzoeken/intoetsen; halveerbaarheid controleert de apotheek zelf; zoeken op KNMP/ZI
+   werkt; gebruiksvoorwaarden Mosadex akkoord; beslisboom per verzekeraar ter validatie voorleggen
+   met testgevallen. Hergebruik de regels van de skill "alternatieven binnen dezelfde stof"
+   (synced skill `alternatieven-mosadex-gelijke-stof`); die heeft een Z-index-uitdraai nodig.
+5. **Kinderdosering:** testgevallen voor de berekening samen doorlopen aan de hand van casussen.
+   Claude controleert het Kinderformularium eens per maand op wijzigingen.
+6. **Website:** hosting op Azure, samen inrichten. Inloggen met e-mail + wachtwoord (geen Entra ID).
+   Claude API: projectapotheker wil hulp bij het aanvragen en instellen.
 
 ## Omgeving
 
