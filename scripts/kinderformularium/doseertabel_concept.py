@@ -221,12 +221,13 @@ REGELS = [
         indicatie="Obstipatie (onderhoud)", component="macrogol 3350", lft=(1, 18 * J), type="mg/kg/dag",
         dmin=0.3 * G, dmax=0.8 * G, giften="1 of meer", max_dag_kg=1.5 * G,
         opm="KF noteert 0,3–0,8 g/kg/dag, max 1,5 g/kg/dag. Onderhoudsdosis op geleide van respons "
-            "(Bristol 4). Hoger dan 1,5 g/kg/dag: overleg kinder-MDL. Apotheker beoordeelt of de dosis "
-            "op macrogol 3350 of op de hele sachet (met elektrolyten) slaat.")),
+            "(Bristol 4). Hoger dan 1,5 g/kg/dag: overleg kinder-MDL. De dosis is gram macrogol per kg, "
+            "niet per sachet; sachets bestaan in verschillende hoeveelheden (AG 16-12-2026).")),
     ("macrogol-3350electrolyten", "Faecale impactie", "Oraal", "1 maand tot 18 jaar", dict(
         indicatie="Faecale impactie (desimpactie)", component="macrogol 3350", lft=(1, 18 * J),
         type="mg/kg/dag", dmin=1 * G, dmax=1.5 * G, giften="1 of meer", duur="max 6 dagen",
-        opm="KF noteert 1–1,5 g/kg/dag. Daarna doorgaan met de dosering voor obstipatie.")),
+        opm="KF noteert 1–1,5 g/kg/dag. Daarna doorgaan met de dosering voor obstipatie. De dosis is gram "
+            "macrogol per kg, niet per sachet (AG 16-12-2026).")),
     # ---------- Macrogol 4000 ----------
     ("macrogol-4000", "Obstipatie", "Oraal", "1 maand tot 18 jaar", dict(
         indicatie="Obstipatie (onderhoud)", lft=(1, 18 * J), type="mg/kg/dag",
@@ -253,7 +254,8 @@ REGELS = [
     ("ferrofumaraat-ijzer-oraal", "IJzergebreks anemie", "Oraal", "1 maand tot 18 jaar", dict(
         indicatie="IJzergebreksanemie", component="elementair ijzer (Fe2+)", lft=(1, 18 * J),
         type="mg/kg/dag", dosis=1, dmin=1, dmax=3, giften="1", max_dag=60,
-        opm="Dosis in mg elementair ijzer: 1 mg Fe2+ = 3 mg ferrofumaraat (KF). Start 1 mg/kg/dag, zo nodig "
+        opm="Dosis in mg elementair ijzer: 1 mg Fe2+ = 3 mg ferrofumaraat (KF). Suspensie 20 mg/ml = "
+            "20 mg ferrofumaraat per ml (AG 16-12-2026). Start 1 mg/kg/dag, zo nodig "
             "ophogen tot 3 mg/kg/dag. Tussen de maaltijden, niet met melkproducten. Totale duur in "
             "principe max 3 maanden.")),
     # ---------- Nystatine ----------

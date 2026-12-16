@@ -310,5 +310,341 @@
   "identiteit": "Paracetamol|Milde tot matige pijn; koorts|Rectaal|1|216|3|",
   "stof": "Paracetamol",
   "omschrijving": "Milde tot matige pijn; koorts"
+ },
+ "43cd8a544848": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 42,
+  "identiteit": "Macrogol 4000|Obstipatie (onderhoud)|Oraal|1|216||",
+  "stof": "Macrogol 4000",
+  "omschrijving": "Obstipatie (onderhoud)"
+ },
+ "d25978e4c072": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 43,
+  "identiteit": "Macrogol 4000|Faecale impactie (desimpactie)|Oraal|1|216||",
+  "stof": "Macrogol 4000",
+  "omschrijving": "Faecale impactie (desimpactie)"
+ },
+ "c0d3243f80b0": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 44,
+  "identiteit": "Desloratadine|Allergische rinitis, chronische urticaria|Oraal|6|12||",
+  "stof": "Desloratadine",
+  "omschrijving": "Allergische rinitis, chronische urticaria"
+ },
+ "1d54e0ecd9b8": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 45,
+  "identiteit": "Desloratadine|Allergische rinitis, chronische urticaria|Oraal|12|72||",
+  "stof": "Desloratadine",
+  "omschrijving": "Allergische rinitis, chronische urticaria"
+ },
+ "f3f3f1e6d182": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 46,
+  "identiteit": "Desloratadine|Allergische rinitis, chronische urticaria|Oraal|72|144||",
+  "stof": "Desloratadine",
+  "omschrijving": "Allergische rinitis, chronische urticaria"
+ },
+ "5698afc531b1": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 47,
+  "identiteit": "Desloratadine|Allergische rinitis, chronische urticaria|Oraal|144|216||",
+  "stof": "Desloratadine",
+  "omschrijving": "Allergische rinitis, chronische urticaria"
+ },
+ "b67ebab5d41e": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 49,
+  "identiteit": "Nystatine|Spruw (candidiasis mond/keelholte)|Oraal|0|1||",
+  "stof": "Nystatine",
+  "omschrijving": "Spruw (candidiasis mond/keelholte)"
+ },
+ "e8977992471d": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 50,
+  "identiteit": "Nystatine|Spruw (candidiasis mond/keelholte)|Oraal|1|12||",
+  "stof": "Nystatine",
+  "omschrijving": "Spruw (candidiasis mond/keelholte)"
+ },
+ "99e97d7cfce5": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 51,
+  "identiteit": "Nystatine|Spruw (candidiasis mond/keelholte)|Oraal|12|216||",
+  "stof": "Nystatine",
+  "omschrijving": "Spruw (candidiasis mond/keelholte)"
+ },
+ "97692c096edd": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 52,
+  "identiteit": "Albendazol|Ascariasis, enterobiasis, mijnworminfecties|Oraal|12|216||",
+  "stof": "Albendazol",
+  "omschrijving": "Ascariasis, enterobiasis, mijnworminfecties"
+ },
+ "d3893978a028": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 53,
+  "identiteit": "Albendazol|Trichuriasis|Oraal|12|216||",
+  "stof": "Albendazol",
+  "omschrijving": "Trichuriasis"
+ },
+ "02774eae7d28": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 54,
+  "identiteit": "Albendazol|Giardiasis|Oraal|12|216||",
+  "stof": "Albendazol",
+  "omschrijving": "Giardiasis"
+ },
+ "bf88f4552e4e": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 55,
+  "identiteit": "Albendazol|Larva migrans cutanea|Oraal|12|216||",
+  "stof": "Albendazol",
+  "omschrijving": "Larva migrans cutanea"
+ },
+ "053c72f1e3ca": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 56,
+  "identiteit": "Mebendazol|Enterobiasis (aarsmaden)|Oraal|1|216||",
+  "stof": "Mebendazol",
+  "omschrijving": "Enterobiasis (aarsmaden)"
+ },
+ "4e6994730be0": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 57,
+  "identiteit": "Mebendazol|Ascariasis, trichuriasis, toxocariasis, mijnworminfecties|Oraal|1|216||",
+  "stof": "Mebendazol",
+  "omschrijving": "Ascariasis, trichuriasis, toxocariasis, mijnworminfecties"
+ },
+ "602af53a4ff7": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 58,
+  "identiteit": "Cetirizine|Allergische rinitis, chronische urticaria, acute voedselallergie|Oraal|12|24||",
+  "stof": "Cetirizine",
+  "omschrijving": "Allergische rinitis, chronische urticaria, acute voedselallergie"
+ },
+ "60fd3322bb44": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 59,
+  "identiteit": "Cetirizine|Allergische rinitis, chronische urticaria, acute voedselallergie|Oraal|24|72||",
+  "stof": "Cetirizine",
+  "omschrijving": "Allergische rinitis, chronische urticaria, acute voedselallergie"
+ },
+ "fcf34e30b011": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 60,
+  "identiteit": "Cetirizine|Allergische rinitis, chronische urticaria, acute voedselallergie|Oraal|72|144||",
+  "stof": "Cetirizine",
+  "omschrijving": "Allergische rinitis, chronische urticaria, acute voedselallergie"
+ },
+ "8133c48d4bb4": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 61,
+  "identiteit": "Cetirizine|Allergische rinitis, chronische urticaria, acute voedselallergie|Oraal|144|216||",
+  "stof": "Cetirizine",
+  "omschrijving": "Allergische rinitis, chronische urticaria, acute voedselallergie"
+ },
+ "e9adda9444bf": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 62,
+  "identiteit": "Levocetirizine|Allergische rinitis, chronische urticaria|Oraal|12|24||",
+  "stof": "Levocetirizine",
+  "omschrijving": "Allergische rinitis, chronische urticaria"
+ },
+ "1082695b0b5e": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 63,
+  "identiteit": "Levocetirizine|Allergische rinitis, chronische urticaria|Oraal|24|72||",
+  "stof": "Levocetirizine",
+  "omschrijving": "Allergische rinitis, chronische urticaria"
+ },
+ "c211128fdb97": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 64,
+  "identiteit": "Levocetirizine|Allergische rinitis, chronische urticaria|Oraal|72|216||",
+  "stof": "Levocetirizine",
+  "omschrijving": "Allergische rinitis, chronische urticaria"
+ },
+ "e26591c21402": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 65,
+  "identiteit": "Lactulose|Obstipatie|Oraal|1|7||",
+  "stof": "Lactulose",
+  "omschrijving": "Obstipatie"
+ },
+ "64f061d76e73": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 66,
+  "identiteit": "Lactulose|Obstipatie|Oraal|7|216||",
+  "stof": "Lactulose",
+  "omschrijving": "Obstipatie"
+ },
+ "90b60727323f": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 67,
+  "identiteit": "Esomeprazol|Gastro-oesofageale refluxziekte|Oraal|1|144|5|10",
+  "stof": "Esomeprazol",
+  "omschrijving": "Gastro-oesofageale refluxziekte"
+ },
+ "7e1ec8e8dfed": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 68,
+  "identiteit": "Esomeprazol|Gastro-oesofageale refluxziekte|Oraal|1|144|10|",
+  "stof": "Esomeprazol",
+  "omschrijving": "Gastro-oesofageale refluxziekte"
+ },
+ "8c9c6bfad0e0": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 69,
+  "identiteit": "Esomeprazol|Gastro-oesofageale refluxziekte|Oraal|144|216||",
+  "stof": "Esomeprazol",
+  "omschrijving": "Gastro-oesofageale refluxziekte"
+ },
+ "96aeaf150cbc": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 70,
+  "identiteit": "Esomeprazol|Refluxoesofagitis|Oraal|1|144|5|10",
+  "stof": "Esomeprazol",
+  "omschrijving": "Refluxoesofagitis"
+ },
+ "600f3e398ad2": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 71,
+  "identiteit": "Esomeprazol|Refluxoesofagitis|Oraal|1|144|10|20",
+  "stof": "Esomeprazol",
+  "omschrijving": "Refluxoesofagitis"
+ },
+ "e37068cc49ee": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 72,
+  "identiteit": "Esomeprazol|Refluxoesofagitis|Oraal|1|144|20|",
+  "stof": "Esomeprazol",
+  "omschrijving": "Refluxoesofagitis"
+ },
+ "66a633a31405": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 73,
+  "identiteit": "Esomeprazol|Refluxoesofagitis|Oraal|144|216||",
+  "stof": "Esomeprazol",
+  "omschrijving": "Refluxoesofagitis"
+ },
+ "629f1a47aa73": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 74,
+  "identiteit": "Atovaquon/proguanil|Malariaprofylaxe|Oraal|||5|9",
+  "stof": "Atovaquon/proguanil",
+  "omschrijving": "Malariaprofylaxe"
+ },
+ "e1b170abaec5": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 75,
+  "identiteit": "Atovaquon/proguanil|Malariaprofylaxe|Oraal|||9|11",
+  "stof": "Atovaquon/proguanil",
+  "omschrijving": "Malariaprofylaxe"
+ },
+ "36e92bb4a8cf": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 76,
+  "identiteit": "Atovaquon/proguanil|Malariaprofylaxe|Oraal|||11|21",
+  "stof": "Atovaquon/proguanil",
+  "omschrijving": "Malariaprofylaxe"
+ },
+ "8c0ed3f484cc": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 77,
+  "identiteit": "Atovaquon/proguanil|Malariaprofylaxe|Oraal|||21|31",
+  "stof": "Atovaquon/proguanil",
+  "omschrijving": "Malariaprofylaxe"
+ },
+ "b73518fccc1d": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 78,
+  "identiteit": "Atovaquon/proguanil|Malariaprofylaxe|Oraal|||31|41",
+  "stof": "Atovaquon/proguanil",
+  "omschrijving": "Malariaprofylaxe"
+ },
+ "1ecba6d51177": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 79,
+  "identiteit": "Atovaquon/proguanil|Malariaprofylaxe|Oraal|||41|",
+  "stof": "Atovaquon/proguanil",
+  "omschrijving": "Malariaprofylaxe"
+ },
+ "08e78b0f311f": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 80,
+  "identiteit": "Mefloquine|Malariaprofylaxe|Oraal|||5|",
+  "stof": "Mefloquine",
+  "omschrijving": "Malariaprofylaxe"
+ },
+ "0c7a5d649d5b": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 81,
+  "identiteit": "Ivermectine|Scabiës, strongyloïdiasis|Oraal|1|216||",
+  "stof": "Ivermectine",
+  "omschrijving": "Scabiës, strongyloïdiasis"
+ },
+ "e577770b2d3e": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 82,
+  "identiteit": "Ketotifen|Allergische huidaandoeningen, allergische rinitis, profylaxe allergisch astma|Oraal|6|36||",
+  "stof": "Ketotifen",
+  "omschrijving": "Allergische huidaandoeningen, allergische rinitis, profylaxe allergisch astma"
+ },
+ "76bc10b5572d": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 83,
+  "identiteit": "Ketotifen|Allergische huidaandoeningen, allergische rinitis, profylaxe allergisch astma|Oraal|36|72||",
+  "stof": "Ketotifen",
+  "omschrijving": "Allergische huidaandoeningen, allergische rinitis, profylaxe allergisch astma"
+ },
+ "37e40fdb6090": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 84,
+  "identiteit": "Ketotifen|Allergische huidaandoeningen, allergische rinitis, profylaxe allergisch astma|Oraal|72|216||",
+  "stof": "Ketotifen",
+  "omschrijving": "Allergische huidaandoeningen, allergische rinitis, profylaxe allergisch astma"
  }
 }
