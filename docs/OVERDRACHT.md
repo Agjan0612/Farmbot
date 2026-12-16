@@ -97,14 +97,15 @@ De projectapotheker levert later 3 casussen en de velden van het herhaalprofiel 
 
 ## Open punten
 
-1. **Volgende stap:** de doseertabellen zijn compleet (prioriteit 1 en 2). Volgende stap is de
-   website (week 1 van het plan, eerste module kinderdosering). Nog te bespreken met de
-   projectapotheker.
+1. **Volgende sessie: overbrugging herhaalservice uitwerken** (besluit projectapotheker
+   16-12-2026). De doseertabellen zijn compleet (prioriteit 1 en 2). Uitgangspunt: §4.3 van het
+   plan (rekenlogica, voorbeeld metoprolol, alternatief herhaaldatum verschuiven, receptaanvraag en
+   checklist Sanday). Nodig van de projectapotheker, geanonimiseerd: 3 uitgewerkte casussen en de
+   velden van het herhaalprofiel in Sanday. Daarna: de website (week 1 van het plan).
 2. Mosadex-inloggegevens instellen als geheime instelling op de server, samen met de
    projectapotheker, zodra de hosting staat.
 3. NKFK benaderen over de licentie voor het gebruik van Kinderformularium-gegevens (doet de
    projectapotheker).
-4. Overbrugging: wachten op de casussen.
 
 ## Omgeving
 
