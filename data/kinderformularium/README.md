@@ -1,19 +1,19 @@
 # Kinderformularium: doseringen en gewicht naar leeftijd
 
 Bron: het Kinderformularium van het NKFK (<https://www.kinderformularium.nl>). Opgehaald op
-13 december 2026.
+13 december 2026 (prioriteit 1) en 14 december 2026 (prioriteit 2; prioriteit 1 toen opnieuw opgehaald, ongewijzigd).
 
 ## Bestanden
 
 | Bestand | Inhoud |
 |---|---|
-| `doseertabel_ter_validatie.xlsx` | **De doseertabel in Excel, om te lezen en te valideren.** 39 regels voor de 13 stoffen met prioriteit 1. De kolom `status` is groen (gevalideerd), geel (concept) of oranje (opnieuw valideren). |
+| `doseertabel_ter_validatie.xlsx` | **De doseertabel in Excel, om te lezen en te valideren.** 84 regels voor 28 stoffen (prioriteit 1 en 2). De kolom `status` is groen (gevalideerd), geel (concept) of oranje (opnieuw valideren). |
 | `vaste_dosis_per_leeftijd.xlsx` / `.csv` | **Vaste dosis per leeftijd** voor paracetamol (zetpil, drank, tablet) en ibuprofen (drank, tablet). Afgeleid door Farmbot, zie hieronder. |
 | `sterktes_eerste_lijn.csv` | De sterktes die Farmbot kent voor de vaste dosis per leeftijd. |
 | `validaties_vaste_dosis.json` | Validaties van de tabel met vaste dosis per leeftijd. |
 | `validaties.json` | Wie welke regel wanneer heeft gevalideerd, met de vingerafdruk van de regel op dat moment. |
 | `doseertabel.csv` | Dezelfde tabel als CSV, voor Farmbot. |
-| `doseringen_ruw.json` | Alle doseerregels uit de 13 monografieën (alle indicaties, toedieningswegen en doelgroepen), letterlijk zoals in het Kinderformularium. |
+| `doseringen_ruw.json` | Alle doseerregels uit de 28 monografieën (alle indicaties, toedieningswegen en doelgroepen), letterlijk zoals in het Kinderformularium. |
 | `gewicht_naar_leeftijd.csv` | Mediaan gewicht, lengte en lichaamsoppervlak naar leeftijd, voor jongens en meisjes (0 maanden – 18 jaar). |
 | `bronnen.json` | Welke pagina's zijn opgehaald, en wanneer. |
 
@@ -50,7 +50,7 @@ valt een wijziging in een monografie altijd op.
     dosis, maxima, opmerking en de letterlijke brontekst).
   - Verandert daarna iets, hier of in het Kinderformularium, dan wordt de status
     **OPNIEUW VALIDEREN** en rekent Farmbot niet meer met die regel.
-  - Stand 13-12-2026: alle 39 regels gevalideerd door A. Janse (projectapotheker). Ook de 49
+  - Stand 16-12-2026: alle 84 regels gevalideerd door A. Janse (projectapotheker). Ook de 49
     regels met vaste dosis per leeftijd zijn gevalideerd.
   - Validaties zijn gekoppeld aan de inhoud van een regel (vingerafdruk), niet aan het
     regelnummer. Komt er een regel bij, dan blijven de andere regels gevalideerd.

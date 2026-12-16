@@ -417,7 +417,7 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    middelen op de Menzis-lijst leveringsproblemen. Alleen een andere sterkte, vorm of stof van een
    preferent middel.
 6. 🟡 Kindermiddelen: ✅ bepaald uit 3 maanden verstrekkingen (`docs/kinderdosering-focuslijst.md`):
-   13 stoffen met prioriteit 1, 11 met prioriteit 2. ⏳ Nog per stof de indicaties vaststellen.
+   13 stoffen met prioriteit 1, 11 met prioriteit 2. ✅ Indicaties per stof vastgesteld (eerste lijn).
    Validatie: de projectapotheker ✅.
 7a. ✅ **Geschat gewicht:** Farmbot mag bij een onbekend gewicht een dosis voorstellen op basis
    van het geschatte gewicht, duidelijk gemarkeerd als GESCHAT.
@@ -425,6 +425,9 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    projectapotheker (`data/kinderformularium/validaties.json`). Regels 36–37 opnieuw gevalideerd
    na de keuze voor ibuprofen max 1200 mg/dag; regels 38–39 (paracetamol mg/kg) zijn de grens
    voor de vaste dosis per leeftijd.
+   ✅ Prioriteit 2 toegevoegd (regels 40–84, 15 monografieën) en gevalideerd op 16-12-2026. De
+   doseertabel heeft nu 84 regels voor 28 stoffen, alle gevalideerd. Besluiten: macrogol in gram
+   per kg (niet per sachet); ferrofumaraat susp 20 mg/ml = 20 mg ferrofumaraat per ml.
 7c. ✅ **Vaste dosis per leeftijd voor paracetamol en ibuprofen.** Bron gekozen: NHG
    (13-12-2026). ✅ Tabel 4 en tabel 8 uit de NHG-Standaard Pijn M106 overgenomen
    (`data/nhg/`). **Bevinding:** ook de NHG geeft alleen mg/kg, geen vaste dosis per leeftijd
@@ -435,7 +438,7 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
      mg/kg-grenzen van het Kinderformularium, het mediane gewicht (TNO/LUMC) en de beschikbare
      sterktes (`data/kinderformularium/sterktes_eerste_lijn.csv`, o.a. paracetamolzetpil 60 mg).
      Script: `scripts/kinderformularium/vaste_dosis_per_leeftijd.py`, uitvoer
-     `vaste_dosis_per_leeftijd.xlsx` (nu 52 regels).
+     `vaste_dosis_per_leeftijd.xlsx` (49 regels).
    - **Het maximum is hard, het minimum is zacht.** Als niets binnen de range past, mag de dosis tot
      10% onder het minimum, met de markering LET OP. Zo krijgt bijvoorbeeld ook een kind van 7 jaar
      een zetpil (240 mg).

@@ -1,4 +1,4 @@
-# Overdracht Farmbot (stand 14-12-2026)
+# Overdracht Farmbot (stand 16-12-2026)
 
 Dit document is voor de volgende werksessie (vorige sessie: https://claude.ai/code/session_01RU18YqYtbxLVpKAKRx4GG1). Lees het samen met `docs/PLAN.md` (het plan, met in §9
 de lijst van besluiten en open punten).
@@ -38,8 +38,18 @@ de lijst van besluiten en open punten).
 ### Kinderdosering: tabellen klaar en gevalideerd
 
 - **Doseertabel** (`data/kinderformularium/doseertabel.csv` / `doseertabel_ter_validatie.xlsx`):
-  39 regels voor de 13 stoffen met prioriteit 1, uit het Kinderformularium. Alle regels zijn
-  gevalideerd. Ibuprofen max 1200 mg/dag (NHG, keuze AG).
+  84 regels voor 28 stoffen uit het Kinderformularium (15 monografieën). Alle regels zijn gevalideerd.
+  - Regels 1–39: de 13 stoffen met prioriteit 1 (13-12-2026). Ibuprofen max 1200 mg/dag (NHG,
+    keuze AG).
+  - Regels 40–84: prioriteit 2 (16-12-2026): macrogol 3350/elektrolyten en 4000, desloratadine,
+    ferrofumaraat, nystatine, albendazol, mebendazol, cetirizine, levocetirizine, lactulose,
+    esomeprazol (oraal), atovaquon/proguanil en mefloquine (alleen profylaxe), ivermectine,
+    ketotifen. Alleen eerstelijnsindicaties; specialistische indicaties zijn bewust weggelaten.
+  - Eenheden: macrogol en lactulose in mg (KF-gram × 1000 in de code), nystatine in IE (type
+    `IE/dag`). Afronden op 0,5 ml alleen bij een dosis per kg.
+  - Besluiten AG 16-12-2026: macrogol is gram macrogol per kg, niet per sachet (sachets bestaan in
+    verschillende hoeveelheden). Ferrofumaraat susp 20 mg/ml = 20 mg ferrofumaraat per ml; de
+    dosis in de tabel is mg elementair ijzer (1 mg Fe2+ = 3 mg ferrofumaraat).
 - **Vaste dosis per leeftijd** (`vaste_dosis_per_leeftijd.csv/.xlsx`): 49 regels voor paracetamol
   (zetpil, drank, tablet) en ibuprofen (drank, tablet). Alle regels zijn gevalideerd. Farmbot
   leidt ze af uit de KF-grenzen, het mediane gewicht (TNO/LUMC) en de beschikbare sterktes
@@ -87,13 +97,9 @@ De projectapotheker levert later 3 casussen en de velden van het herhaalprofiel 
 
 ## Open punten
 
-1. **Volgende stap kiezen** (vraag aan de projectapotheker):
-   - (a) beginnen met de website (week 1 van het plan, eerste module kinderdosering), of
-   - (b) eerst de 11 stoffen met prioriteit 2 in de doseertabel (macrogol, desloratadine, ijzer,
-     nystatine, albendazol/mebendazol, (levo)cetirizine, lactulose, esomeprazol granulaat,
-     malariaprofylaxe, ivermectine, ketotifen; zie `docs/kinderdosering-focuslijst.md`). Voor
-     (b): ids opzoeken in `/geneesmiddelen.json` van het Kinderformularium, toevoegen aan
-     STOFFEN in `ophalen.py` en aan REGELS in `doseertabel_concept.py`, dan valideren.
+1. **Volgende stap:** de doseertabellen zijn compleet (prioriteit 1 en 2). Volgende stap is de
+   website (week 1 van het plan, eerste module kinderdosering). Nog te bespreken met de
+   projectapotheker.
 2. Mosadex-inloggegevens instellen als geheime instelling op de server, samen met de
    projectapotheker, zodra de hosting staat.
 3. NKFK benaderen over de licentie voor het gebruik van Kinderformularium-gegevens (doet de

@@ -311,6 +311,22 @@
   "stof": "Paracetamol",
   "omschrijving": "Milde tot matige pijn; koorts"
  },
+ "68e9594233b4": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 40,
+  "identiteit": "Macrogol 3350/elektrolyten|Obstipatie (onderhoud)|Oraal|1|216||",
+  "stof": "Macrogol 3350/elektrolyten",
+  "omschrijving": "Obstipatie (onderhoud)"
+ },
+ "09d3c52eb3b6": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 41,
+  "identiteit": "Macrogol 3350/elektrolyten|Faecale impactie (desimpactie)|Oraal|1|216||",
+  "stof": "Macrogol 3350/elektrolyten",
+  "omschrijving": "Faecale impactie (desimpactie)"
+ },
  "43cd8a544848": {
   "door": "A. Janse (projectapotheker)",
   "op": "2026-12-16",
@@ -358,6 +374,14 @@
   "identiteit": "Desloratadine|Allergische rinitis, chronische urticaria|Oraal|144|216||",
   "stof": "Desloratadine",
   "omschrijving": "Allergische rinitis, chronische urticaria"
+ },
+ "478a195e84ea": {
+  "door": "A. Janse (projectapotheker)",
+  "op": "2026-12-16",
+  "nr": 48,
+  "identiteit": "Ferrofumaraat (ijzer oraal)|IJzergebreksanemie|Oraal|1|216||",
+  "stof": "Ferrofumaraat (ijzer oraal)",
+  "omschrijving": "IJzergebreksanemie"
  },
  "b67ebab5d41e": {
   "door": "A. Janse (projectapotheker)",
