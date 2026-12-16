@@ -1,6 +1,12 @@
-"""Overbrugging herhaalservice: rekenregels (CONCEPT, nog niet gevalideerd).
+"""Overbrugging herhaalservice: rekenregels (gevalideerd 16-12-2026, zie validaties.json).
 
-Gebruik:  python3 scripts/herhaalservice/overbrugging.py          (rekent de voorbeeldcasussen door)
+Gebruik:  python3 scripts/herhaalservice/overbrugging.py                  (rekent de testgevallen door)
+          python3 scripts/herhaalservice/overbrugging.py --valideer "<naam>" [JJJJ-MM-DD]
+                    (legt de validatie vast; alleen na expliciet akkoord van de projectapotheker)
+
+Validatie: de vingerafdruk omvat deze docstring, de functie `bereken` en de testgevallen met hun
+verwachte uitkomst (data/herhaalservice/validaties.json). Verandert een van die drie, dan wordt de
+status OPNIEUW VALIDEREN.
 
 Begrippen (projectapotheker, 16-12-2026):
   - synchronisatiedatum  = de volgende herhaaldatum van het PAH-profiel (de rest van de medicatie);
@@ -31,7 +37,13 @@ Rekenregels:
   8. Wisselend schema: gemiddeld gebruik per dag.
 """
 
+import datetime as dt
+import hashlib
+import inspect
+import json
+import sys
 from dataclasses import dataclass
+from pathlib import Path
 from datetime import date, timedelta
 from fractions import Fraction
 from math import ceil, floor
@@ -100,22 +112,65 @@ def bereken(leverdatum, geleverd, oud_gebruik, datum_wijziging, nieuw_gebruik,
 VOORBEELDEN = [
     ("A. Gebruik omhoog (schets: 90 st, dag 30 van 1x1 naar 2x1)",
      dict(leverdatum=date(2027, 1, 1), geleverd=90, oud_gebruik=1, datum_wijziging=date(2027, 1, 31),
-          nieuw_gebruik=2, synchronisatiedatum=date(2027, 4, 1))),
+          nieuw_gebruik=2, synchronisatiedatum=date(2027, 4, 1)),
+     (60, date(2027, 3, 2), date(2027, 4, 1))),
     ("B. Gebruik omlaag (schets: 90 st, dag 30 van 1x1 naar 1x0,5)",
      dict(leverdatum=date(2027, 1, 1), geleverd=90, oud_gebruik=1, datum_wijziging=date(2027, 1, 31),
-          nieuw_gebruik=Fraction(1, 2), synchronisatiedatum=date(2027, 4, 1))),
+          nieuw_gebruik=Fraction(1, 2), synchronisatiedatum=date(2027, 4, 1)),
+     (15, date(2027, 5, 31), date(2027, 6, 30))),
     ("C. Nieuw product (bedacht: 30 st 1x1 aangeschreven 31-01, synchronisatie 01-04)",
      dict(leverdatum=date(2027, 1, 31), geleverd=30, oud_gebruik=0, datum_wijziging=date(2027, 1, 31),
-          nieuw_gebruik=1, synchronisatiedatum=date(2027, 4, 1))),
-    ("Plan §4.3: metoprolol 50 mg (90 st 1 dec, per 1 jan 2 dd 1, herhaling 1 mrt)",
+          nieuw_gebruik=1, synchronisatiedatum=date(2027, 4, 1)),
+     (30, date(2027, 3, 2), date(2027, 4, 1))),
+    ("D. Plan §4.3: metoprolol 50 mg (90 st 1 dec, per 1 jan 2 dd 1, herhaling 1 mrt)",
      dict(leverdatum=date(2026, 12, 1), geleverd=90, oud_gebruik=1, datum_wijziging=date(2027, 1, 1),
-          nieuw_gebruik=2, synchronisatiedatum=date(2027, 3, 1))),
+          nieuw_gebruik=2, synchronisatiedatum=date(2027, 3, 1)),
+     (59, date(2027, 1, 30), date(2027, 3, 1))),
 ]
+
+VALIDATIES = Path(__file__).resolve().parents[2] / "data/herhaalservice/validaties.json"
+
+
+def vingerafdruk() -> str:
+    inhoud = "\n".join([__doc__, inspect.getsource(bereken), repr(VOORBEELDEN)])
+    return hashlib.sha256(inhoud.encode("utf-8")).hexdigest()[:12]
+
+
+def status() -> str:
+    val = json.loads(VALIDATIES.read_text(encoding="utf-8")) if VALIDATIES.exists() else {}
+    if vingerafdruk() in val:
+        v = val[vingerafdruk()]
+        return f"GEVALIDEERD ({v['door']}, {v['op']})"
+    return "OPNIEUW VALIDEREN" if val else "CONCEPT"
+
+
+def controleer_testgevallen():
+    fouten = []
+    for titel, invoer, (aantal, start, tot) in VOORBEELDEN:
+        u = bereken(**invoer)
+        if (u.overbrugging, u.datum_op, u.overbruggen_tot) != (aantal, start, tot):
+            fouten.append(titel)
+    return fouten
+
+
+def valideer(door: str, op: str):
+    if controleer_testgevallen():
+        raise SystemExit("testgevallen kloppen niet; validatie niet vastgelegd")
+    val = json.loads(VALIDATIES.read_text(encoding="utf-8")) if VALIDATIES.exists() else {}
+    val[vingerafdruk()] = {"door": door, "op": op,
+                           "omschrijving": "rekenregels overbrugging herhaalservice + testgevallen A-D"}
+    VALIDATIES.parent.mkdir(parents=True, exist_ok=True)
+    VALIDATIES.write_text(json.dumps(val, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    for titel, invoer in VOORBEELDEN:
+    if sys.argv[1:2] == ["--valideer"]:
+        valideer(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else dt.date.today().isoformat())
+    for titel, invoer, _ in VOORBEELDEN:
         print(titel)
-        for s in bereken(**invoer).stappen:
-            print("   ", s)
+        for regel in bereken(**invoer).stappen:
+            print("   ", regel)
         print()
+    fouten = controleer_testgevallen()
+    print("Testgevallen:", "FOUT in " + ", ".join(fouten) if fouten else "alle 4 kloppen")
+    print("Status rekenregels:", status())

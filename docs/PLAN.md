@@ -260,21 +260,48 @@ een onbekend middel verwijst Farmbot naar het Kinderformularium en rekent het ze
 **Probleem:** het gebruik verandert halverwege een herhaalperiode. Je wilt een overbrugging
 aanvragen en het herhaalprofiel aanpassen, zodat alles weer tegelijk afloopt.
 
-**Invoer:** middel, datum en hoeveelheid van de laatste levering, oude dosering, nieuwe dosering
-met ingangsdatum, volgende geplande herhaaldatum en herhaalperiode.
+**Begrippen (AG, 16-12-2026):** synchronisatiedatum = de volgende herhaaldatum van het PAH-profiel;
+datum wijziging = datum van het recept; oud gebruik = dosering in het herhaalprofiel; nieuw gebruik =
+gebruik op het recept. Standaard leverperiode 90 of 84 dagen.
 
-**Rekenlogica en voorbeeld**
+**Invoer:** middel, datum en hoeveelheid van de laatste uitgifte (uit het verstrekkingenscherm),
+oud gebruik, nieuw gebruik met datum recept, synchronisatiedatum en leverperiode.
+
+**Rekenregels (gevalideerd 16-12-2026):** `scripts/herhaalservice/overbrugging.py`, met 4
+testgevallen (`tests/herhaalservice/`).
+- Dagen tellen als verschil tussen twee datums. Voorraad = geleverd − (datum recept − leverdatum) × oud gebruik.
+- Datum op = datum recept + voorraad ÷ nieuw gebruik (hele dagen, naar beneden). Dat is de startdatum
+  van het overbruggingsrecept.
+- Gebruik omhoog: overbruggen tot de synchronisatiedatum. Gebruik omlaag: herhaaldatum van de regel
+  verschuiven en, als het op is, overbruggen tot de eerstvolgende herhaaldatum van de rest
+  (synchronisatiedatum + n × leverperiode).
+- Overbrugging = (overbruggen tot − datum recept) × nieuw gebruik − voorraad, naar boven afgerond op
+  hele tabletten.
+- Nieuw product (ook een andere sterkte: oude stoppen, nieuwe starten): aanschrijfdatum en geleverde
+  hoeveelheid; einddatum eerste levering = aanschrijfdatum + geleverd ÷ daggebruik.
+- Zo-nodig-gebruik telt niet mee. Wisselend schema: gemiddeld gebruik per dag. Halve tabletten: de
+  apotheek beoordeelt zelf of dat kan.
+
 ```
-Metoprolol 50 mg – laatste levering 1 dec: 90 st, 1 dd 1
-Per 1 jan: 2 dd 1. Volgende herhaling: 1 mrt.
-Verbruikt 1 dec – 1 jan (31 d × 1)        = 31 st → nog 59 st
+Metoprolol 50 mg – laatste uitgifte 1 dec 2026: 90 st, 1 dd 1
+Recept 1 jan: 2 dd 1. Synchronisatiedatum: 1 mrt.
+Verbruikt 1 dec – 1 jan (31 d × 1)        = 31 st → voorraad 59 st
+Voorraad op vanaf 30 jan (59 ÷ 2 = 29,5 d)
 Nodig 1 jan – 1 mrt (59 d × 2)             = 118 st
-Tekort tot volgende herhaling              = 59 st → overbrugging 60 st
-Nieuw herhaalprofiel: 180 st per 90 dagen
+Overbrugging 118 − 59                      = 59 st, start 30 jan
 ```
-Farmbot laat ook het alternatief zien: de herhaaldatum verschuiven in plaats van overbruggen.
-Daarnaast maakt het een **kopieerbare receptaanvraag** voor de huisarts en een **checklist** voor
-de wijziging in het herhaalprofiel in Sanday.
+
+**Wat de medewerker doet (en Farmbot oplevert):**
+1. Het gebruik wijzigen in het herhaalprofiel (nieuwe dosering met nieuwe ingangsdatum op dezelfde
+   regel), met bewijslast en recept.
+2. De overbrugging aanschrijven als handmatig recept: juiste startdatum, product, gebruik en
+   hoeveelheid. Bewijslast voor de apotheker: het recept en de berekening.
+3. De patiënt informeren: een notitie in de receptcommunicatie.
+
+**Herhaalprofiel in Sanday:** Herhaaldatum PAH-profiel; per regel Artikel, Dosering (met
+ingangsdatum), C (verstrekking of profielwijziging nog te controleren), Hvh, Uitgifte-periode,
+Herhaaldatum (kan per regel afwijken), Afr. (afroepbaar), Laatste uitgifte, Autorisatie t/m,
+Voorschrijver. De hoeveelheid van de laatste uitgifte staat in het verstrekkingenscherm.
 
 ---
 
@@ -408,8 +435,10 @@ door de beheerder. De grootste onzekerheid is hoe het groothandelsportaal inlogg
    de leverbaarheid eruitziet.
 3. ✅ Verzekeraars: Menzis, Zilveren Kruis en VGZ. De lijsten worden automatisch opgehaald
    (`data/preferentie/`).
-4. ⏳ 3 uitgewerkte overbruggingscasussen zoals jullie ze nu doen, en welke velden het herhaalprofiel
-   in Sanday heeft.
+4. ✅ Overbrugging: schetsen van 3 situaties (gebruik omhoog, omlaag, nieuw product) en een
+   screenshot van het herhaalprofiel ontvangen. Rekenregels en 4 testgevallen gevalideerd op
+   16-12-2026 (`data/herhaalservice/validaties.json`). Afronden op hele tabletten: de overbrugging
+   in het metoprololvoorbeeld is daarom 59 st (was 60).
 
 **Kennis en afspraken**
 5. ✅ Regels bij niet-leverbaarheid: Zilveren Kruis en VGZ uitgezocht uit hun eigen documenten

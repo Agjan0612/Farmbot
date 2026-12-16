@@ -1,4 +1,4 @@
-# Overdracht Farmbot (stand 16-12-2026)
+# Overdracht Farmbot (stand 16-12-2026, avond)
 
 Dit document is voor de volgende werksessie (vorige sessie: https://claude.ai/code/session_01RU18YqYtbxLVpKAKRx4GG1). Lees het samen met `docs/PLAN.md` (het plan, met in §9
 de lijst van besluiten en open punten).
@@ -91,17 +91,27 @@ de lijst van besluiten en open punten).
 - De nazendingenlijst uit Sanday heeft **geen verzekeraar**. Farmbot toont daarom het advies voor
   Menzis, VGZ en ZK naast elkaar, plus een kolom "overige verzekeraars".
 
-### Overbrugging herhaalservice: nog niet begonnen
+### Overbrugging herhaalservice: rekenregels gevalideerd
 
-De projectapotheker levert later 3 casussen en de velden van het herhaalprofiel aan.
+- Rekenregels in `scripts/herhaalservice/overbrugging.py` (docstring), samengevat in §4.3 van het
+  plan. Gevalideerd 16-12-2026 met 4 testgevallen (gebruik omhoog, gebruik omlaag, nieuw product,
+  metoprolol), `data/herhaalservice/validaties.json`. De vingerafdruk omvat docstring, rekenfunctie
+  en testgevallen; verandert er iets, dan wordt de status OPNIEUW VALIDEREN. Vastleggen alleen na
+  akkoord: `python3 scripts/herhaalservice/overbrugging.py --valideer "<naam>" [datum]`.
+- Tests: `python3 -m pytest tests/herhaalservice`.
+- Besluiten AG 16-12-2026: startdatum overbrugging = de dag dat de voorraad op is; afronden op hele
+  tabletten; zo nodig telt niet mee; wisselend schema = gemiddelde per dag; halve tabletten beoordeelt
+  de apotheek zelf; andere sterkte = oude stoppen, nieuwe starten (situatie nieuw product); geen
+  marge in dagen.
 
 ## Open punten
 
-1. **Volgende sessie: overbrugging herhaalservice uitwerken** (besluit projectapotheker
-   16-12-2026). De doseertabellen zijn compleet (prioriteit 1 en 2). Uitgangspunt: §4.3 van het
-   plan (rekenlogica, voorbeeld metoprolol, alternatief herhaaldatum verschuiven, receptaanvraag en
-   checklist Sanday). Nodig van de projectapotheker, geanonimiseerd: 3 uitgewerkte casussen en de
-   velden van het herhaalprofiel in Sanday. Daarna: de website (week 1 van het plan).
+1. **Overbrugging herhaalservice afmaken.** Rekenregels zijn gevalideerd. Open:
+   - gebruik omlaag: zet de medewerker de herhaaldatum van de regel in Sanday op de datum op, of
+     direct op de volgende herhaaldatum van de rest?
+   - teksten opstellen en laten valideren: overbruggingsrecept, bewijslast (berekening), checklist
+     herhaalprofiel en notitie in de receptcommunicatie.
+   Daarna: de website (week 1 van het plan).
 2. Mosadex-inloggegevens instellen als geheime instelling op de server, samen met de
    projectapotheker, zodra de hosting staat.
 3. NKFK benaderen over de licentie voor het gebruik van Kinderformularium-gegevens (doet de
