@@ -32,6 +32,11 @@ de lijst van besluiten en open punten).
 6. **richtlijnen.nhg.org** weert geautomatiseerde bezoekers (Anubis). Niet omzeilen. Laat de
    projectapotheker de tekst aanleveren, bijvoorbeeld met Claude in Chrome.
 7. Commit en push op branch `claude/modest-lovelace-o7px87`.
+8. **Spoor 2 nazendingen (andere werkzame stof):** de AI mag daar een keuze voorstellen, maar altijd
+   met bronpassage (naam, versiedatum, link), altijd gemarkeerd EXPERIMENTEEL tot de projectapotheker
+   anders besluit, en de apotheker beoordeelt elk voorstel. Geen vaste tabellen met medische inhoud
+   voor spoor 2: indicaties en doseerstap komen telkens uit de actuele richtlijn (besluit 17-12-2026).
+   Voor hoeveelheden en doseringen in de andere modules blijft gelden: de code rekent.
 
 ## Stand per module
 
@@ -119,11 +124,13 @@ de lijst van besluiten en open punten).
    projectapotheker, zodra de hosting staat.
 3. NKFK benaderen over de licentie voor het gebruik van Kinderformularium-gegevens (doet de
    projectapotheker).
-4. **Nazendingen (volgende focus, besluit 16-12-2026):** invoer is een schermafbeelding of één
-   product opzoeken/intoetsen; halveerbaarheid controleert de apotheek zelf; zoeken op KNMP/ZI
-   werkt; gebruiksvoorwaarden Mosadex akkoord; beslisboom per verzekeraar ter validatie voorleggen
-   met testgevallen. Hergebruik de regels van de skill "alternatieven binnen dezelfde stof"
-   (synced skill `alternatieven-mosadex-gelijke-stof`); die heeft een Z-index-uitdraai nodig.
+4. **Nazendingen (focus):** twee sporen, zie §4.1 van het plan (besluit 17-12-2026). Spoor 1
+   (binnen dezelfde stof) is in aanbouw: `scripts/nazendingen/`. Invoer is een schermafbeelding of
+   één product opzoeken/intoetsen; halveerbaarheid controleert de apotheek zelf; zoeken op KNMP/ZI
+   werkt; gebruiksvoorwaarden Mosadex akkoord. Geen Z-index beschikbaar: kandidaten komen uit het
+   Mosadex-zoekresultaat op de stofnaam, preferentie via ZI. De skill "alternatieven binnen
+   dezelfde stof" is niet de juiste basis (alleen binnen de stof, vraagt een Z-index).
+   Spoor 2 (andere stof): wacht op testset, bronnen en eerste indicatiegebieden.
 5. **Kinderdosering:** testgevallen voor de berekening samen doorlopen aan de hand van casussen.
    Claude controleert het Kinderformularium eens per maand op wijzigingen.
 6. **Website:** hosting op Azure, samen inrichten. Inloggen met e-mail + wachtwoord (geen Entra ID).

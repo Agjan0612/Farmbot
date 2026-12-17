@@ -115,8 +115,40 @@ toegestaan alternatief.
    Zilveren Kruis ("Logistieke Noodzaak", eventueel aangewezen vervanger) en VGZ (voorgaand
    preferent middel of goedkoopste uit de Z-index). **Bij Menzis wordt deze stap altijd
    overgeslagen**, ook als het middel op de Menzis-lijst leveringsproblemen staat.
-6. Geen van de vorige stappen lukt: **overleg met de voorschrijver**. Farmbot stelt de tekst voor
-   het verzoek op. Uitwijken naar een andere werkzame stof valt bewust buiten deze module.
+6. Geen van de vorige stappen lukt: **overleg met de voorschrijver** over een andere werkzame
+   stof (spoor 2, hieronder). Farmbot stelt de tekst voor het verzoek op.
+
+**Twee sporen (besluit projectapotheker 17-12-2026)**
+
+*Spoor 1: binnen dezelfde stof (vaste logica, gevalideerd met testgevallen).* Stap 1–5 hierboven.
+Farmbot zoekt bij Mosadex alle artikelen van de stof, met leverbaarheid en KNMP/ZI-nummer, en
+bepaalt per verzekeraar de preferentie. Volgorde: zo dicht mogelijk bij het huidige product
+(zelfde product ander artikel/verpakking → andere sterkte → andere vorm die prettig is voor de
+patiënt). Halveerbaarheid controleert de apotheek zelf.
+
+*Spoor 2: andere werkzame stof (experimenteel, in schaduwmodus).* Pas als spoor 1 niets oplevert.
+- **De indicatie is meestal onbekend** (de arts geeft die niet mee). Farmbot redeneert daarom zoals
+  een apotheker: welke indicaties heeft het middel, welke stoffen komen in aanmerking (zelfde groep
+  en de stoffen die de richtlijnen bij die indicaties noemen), en hoe groot is de **overlap in
+  indicaties** per kandidaat. Hoe meer overlap, hoe hoger in de lijst; daarna farmacologische
+  nabijheid, leverbaarheid en preferentie. Voorbeeld (projectapotheker): bij metoprolol (o.a.
+  hartfalen, hypertensie) komt bisoprolol bovenaan; sotalol (vooral ritmestoornissen) in eerste
+  instantie niet. De overlap staat zichtbaar in het voorstel, zodat de keuze te beargumenteren is
+  bij de voorschrijver. Is de indicatie wel bekend, dan kan de medewerker die aanklikken.
+- **Geen vaste tabellen**, ook niet voor de dosering. Indicaties en de logische doseerstap komen bij
+  elke aanvraag uit de actuele bron (NHG, FMS en andere richtlijnen), altijd met de passage,
+  bronnaam, versiedatum en link. Zonder bronpassage geen voorstel. Wijzigt een richtlijn, dan
+  verandert het voorstel vanzelf mee.
+- **Taakverdeling:** de AI leest de bron (indicaties, doseerstap, voorwaarden); de code rekent de
+  overlap, maakt de rangorde en controleert leverbaarheid en preferentie; de mens beoordeelt en
+  overlegt met de voorschrijver.
+- **Testen:** we testen de werkwijze, niet de inhoud. Een testset van 15–20 echte tekorten met de
+  uiteindelijke keuze, en schaduwmodus: de apotheek werkt zoals nu, de apotheker beoordeelt het
+  voorstel van Farmbot (goed / bruikbaar / fout). Tot het goed genoeg is staat op elk voorstel
+  EXPERIMENTEEL. Begin met 3–5 indicatiegebieden (bijvoorbeeld pijn: NHG-Standaard Pijn staat al in
+  `data/nhg/`).
+- Nodig: testset, keuze van toegestane bronnen, de eerste indicatiegebieden. De NHG-site weert
+  geautomatiseerd verkeer; niet omzeilen (officiële koppeling uitzoeken of tekst laten aanleveren).
 
 **Uitvoer:** per regel het advies, de nieuwe hoeveelheid en dosering, de bron en de reden, plus
 een kopieerbare etikettekst of notitie. De hele lijst is te exporteren als werklijst.
