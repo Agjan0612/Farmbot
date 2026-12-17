@@ -1,6 +1,6 @@
-# Overdracht Farmbot (stand 16-12-2026, avond)
+# Overdracht Farmbot (stand 17-12-2026)
 
-Dit document is voor de volgende werksessie (vorige sessie: https://claude.ai/code/session_01RU18YqYtbxLVpKAKRx4GG1). Lees het samen met `docs/PLAN.md` (het plan, met in §9
+Dit document is voor de volgende werksessie (vorige sessie: https://claude.ai/code/session_01RU18YrNmBF7N7EqoETuSz5). Lees het samen met `docs/PLAN.md` (het plan, met in §9
 de lijst van besluiten en open punten).
 
 ## Wie en wat
@@ -112,6 +112,23 @@ de lijst van besluiten en open punten).
 - Teksten in `scripts/herhaalservice/uitvoer.py`: checklist herhaalprofiel, overbruggingsrecept,
   bewijslast (de berekening) en notitie receptcommunicatie. Gevalideerd 16-12-2026, zelfde
   mechanisme (`uitvoer.py --valideer`).
+
+## Volgende sessie: de website bouwen (besluit projectapotheker 17-12-2026)
+
+Week 1 van het plan. Begin met een korte opzet ter goedkeuring, dan bouwen en lokaal testen:
+- Next.js + TypeScript (§5 van het plan); inloggen met **e-mail + wachtwoord** (geen Entra ID),
+  accounts beheerd door de apotheker; startscherm met clusters en zoekbalk (§3).
+- Module **overbrugging herhaalservice**: rekenregels uit `scripts/herhaalservice/overbrugging.py`
+  en teksten uit `uitvoer.py` overzetten naar TypeScript. Dezelfde 4 testgevallen moeten slagen
+  (de Python-versie blijft de referentie). Invoerveld voorschrijver; resultaat met kopieerknoppen.
+- Module **nazendingen spoor 1**: beslisboom uit `scripts/nazendingen/spoor1.py` overzetten, met
+  T1–T6. Eerst met een geüpload Mosadex-Excelbestand ("Excel versie"); live zoeken pas als de
+  inloggegevens als geheime instelling op de server staan. Onbekende vormcode markeren als "vorm
+  controleren".
+- Op elk resultaat: "Voorstel Farmbot – controle door apotheker vereist" en de bron/berekening.
+- Daarna samen met de projectapotheker: Azure inrichten (zij hebben dit eerder voor een andere
+  website gedaan), Mosadex-inloggegevens en Claude API-sleutel als geheime instelling (nooit via de
+  chat), DPA/zero data retention voor de Claude API.
 
 ## Open punten
 
