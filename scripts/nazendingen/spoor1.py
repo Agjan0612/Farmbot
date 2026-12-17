@@ -1,6 +1,11 @@
-"""Nazendingen spoor 1: alternatief binnen dezelfde stof, per verzekeraar (CONCEPT, niet gevalideerd).
+"""Nazendingen spoor 1: alternatief binnen dezelfde stof, per verzekeraar (beslisboom en T1-T6 gevalideerd 17-12-2026).
 
 Gebruik:  python3 scripts/nazendingen/spoor1.py      (rekent de testgevallen door)
+          python3 scripts/nazendingen/spoor1.py --valideer "<naam>" [JJJJ-MM-DD]
+                    (legt de validatie vast; alleen na expliciet akkoord van de projectapotheker)
+
+Validatie: de vingerafdruk omvat deze docstring, de functie `advies` en de testgevallen met hun
+verwachte uitkomst (data/nazendingen/validaties.json).
 
 Invoer
   - het product met het tekort: ZI-nummer en etiketnaam (uit de nazendingenlijst van Sanday of
@@ -28,7 +33,9 @@ Beslisboom per verzekeraar (Menzis, VGZ, Zilveren Kruis), het eerste leverbare a
   6. Niets gevonden: overleg met de voorschrijver (spoor 2: andere werkzame stof).
 Overige verzekeraars: geen preferentiecheck; stap 1-4 met elk leverbaar merk.
 
-Altijd erbij: de verwachte leverdatum van het product met het tekort (wachten kan een optie zijn),
+Altijd erbij: de verwachte leverdatum van het product met het tekort, alleen ter informatie. Farmbot
+stelt niet actief "wachten" voor: de leverdatum is onvoorspelbaar en het doel is een alternatief
+(besluit AG 17-12-2026). Daarnaast
 en een waarschuwing voor preferente artikelen die niet in het zoekresultaat staan.
 Leverbaar = Voorraad J. Een onbekende waarde telt als niet leverbaar.
 """
@@ -36,6 +43,10 @@ Leverbaar = Voorraad J. Een onbekende waarde telt als niet leverbaar.
 from __future__ import annotations
 
 import csv
+import datetime as dt
+import hashlib
+import inspect
+import json
 import re
 import sys
 from dataclasses import dataclass, field
@@ -235,7 +246,34 @@ def controleer_testgevallen():
     return fouten
 
 
+VALIDATIES = ROOT / "data/nazendingen/validaties.json"
+
+
+def vingerafdruk() -> str:
+    inhoud = "\n".join([__doc__, inspect.getsource(advies), repr(TESTGEVALLEN), repr(ZK_TEST), repr(VERWACHT)])
+    return hashlib.sha256(inhoud.encode("utf-8")).hexdigest()[:12]
+
+
+def status() -> str:
+    val = json.loads(VALIDATIES.read_text(encoding="utf-8")) if VALIDATIES.exists() else {}
+    if vingerafdruk() in val:
+        v = val[vingerafdruk()]
+        return f"GEVALIDEERD ({v['door']}, {v['op']})"
+    return "OPNIEUW VALIDEREN" if val else "CONCEPT"
+
+
+def valideer(door: str, op: str):
+    if controleer_testgevallen():
+        raise SystemExit("testgevallen kloppen niet; validatie niet vastgelegd")
+    val = json.loads(VALIDATIES.read_text(encoding="utf-8")) if VALIDATIES.exists() else {}
+    val[vingerafdruk()] = {"door": door, "op": op, "omschrijving": "beslisboom spoor 1 + testgevallen T1-T6"}
+    VALIDATIES.parent.mkdir(parents=True, exist_ok=True)
+    VALIDATIES.write_text(json.dumps(val, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--valideer"]:
+        valideer(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else dt.date.today().isoformat())
     for titel, tekort, artikelen, lijst in TESTGEVALLEN:
         print(titel)
         for verz, a in advies(tekort, artikelen, PEIL, lijst, ZK_TEST).items():
@@ -243,3 +281,4 @@ if __name__ == "__main__":
         print()
     f = controleer_testgevallen()
     print("Testgevallen:", "FOUT: " + " | ".join(f) if f else "alle kloppen")
+    print("Status beslisboom:", status())

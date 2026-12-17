@@ -1,4 +1,4 @@
-"""Testgevallen nazendingen spoor 1 (CONCEPT: nog niet gevalideerd door de projectapotheker)."""
+"""Testgevallen nazendingen spoor 1 (gevalideerd door de projectapotheker, 17-12-2026)."""
 
 import csv
 import sys
@@ -21,3 +21,7 @@ def test_esomeprazol_niets_leverbaar():
     uit = spoor1.advies(dict(zi="17349737", etiketnaam="ESOMEPRAZOL SUN CAPSULE MSR 20MG"),
                         art, "2026-12-17", lijst)
     assert all(a.stap.startswith("6") for a in uit.values())
+
+
+def test_beslisboom_gevalideerd():
+    assert spoor1.status().startswith("GEVALIDEERD")

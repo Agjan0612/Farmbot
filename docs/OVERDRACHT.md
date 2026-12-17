@@ -130,6 +130,12 @@ de lijst van besluiten en open punten).
    werkt; gebruiksvoorwaarden Mosadex akkoord. Geen Z-index beschikbaar: kandidaten komen uit het
    Mosadex-zoekresultaat op de stofnaam, preferentie via ZI. De skill "alternatieven binnen
    dezelfde stof" is niet de juiste basis (alleen binnen de stof, vraagt een Z-index).
+   Beslisboom spoor 1 en testgevallen T1–T6 gevalideerd 17-12-2026 (`data/nazendingen/validaties.json`,
+   `spoor1.py --valideer`). Besluiten 17-12-2026: Farmbot stelt niet actief "wachten" voor (de
+   verwachte leverdatum is alleen informatie); andere vormcodes van Mosadex dan `ca`/`tb` zijn
+   onbekend: verzamelen zodra ze voorkomen, en een onbekende vorm markeren als "vorm controleren".
+   Live zoeken op alleen de stofnaam (zonder sterkte), anders ontbreken andere sterktes.
+   Volgende stap: één product opzoeken (naam of ZI) → Mosadex → spoor 1.
    Spoor 2 (andere stof): wacht op testset, bronnen en eerste indicatiegebieden.
 5. **Kinderdosering:** testgevallen voor de berekening samen doorlopen aan de hand van casussen.
    Claude controleert het Kinderformularium eens per maand op wijzigingen.
